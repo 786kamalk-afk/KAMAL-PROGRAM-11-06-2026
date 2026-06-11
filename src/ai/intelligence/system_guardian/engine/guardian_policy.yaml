@@ -1,0 +1,13 @@
+allow_auto_patch:
+  - import_fix
+  - missing_method_stub
+  - path_repair
+
+deny_auto_patch:
+  - money_brain
+  - strategy_brain
+  - risk_logic
+
+require_manual_approval:
+  - execution_engine
+  - broker_layer

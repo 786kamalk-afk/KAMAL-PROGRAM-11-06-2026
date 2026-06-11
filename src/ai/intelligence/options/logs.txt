@@ -1,0 +1,897 @@
+Microsoft Windows [Version 10.0.19045.6456]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\LENOVO\Desktop\algo trader>python RUN_SHARPE_AI_MAIN.py
+2026-03-21 11:56:34,288 - ============================================================
+2026-03-21 11:56:34,288 - 🚀 PRO-DESK EXPIRY & STRIKE AI INITIALIZED
+2026-03-21 11:56:34,288 - ============================================================
+2026-03-21 11:56:34,288 - Weights: Liquidity=0.35, Gamma=0.25, Delta=0.2, OI_Cluster=0.2
+2026-03-21 11:56:34,289 - Strike window: ±5 strikes
+2026-03-21 11:56:34,289 - Weekly bias: 1.1x
+2026-03-21 11:56:34,289 - Min OI: 500
+2026-03-21 11:56:34,289 - ============================================================
+⚠️ Config not found - using defaults (No module named 'trading_config')
+   ✅ Loaded session from 10:40
+
+======================================================================
+🔥 MARKET SESSION MANAGER - CENTRAL AUTHORITY
+======================================================================
+   Mode: PAPER
+   Live Data Enabled: True
+   Login status: ✅ LOGGED IN
+   📌 Paper Mode: No real trades, but LIVE DATA for scanning
+======================================================================
+✅ HolidayEventDistortionEngine v2.0_CENTRALIZED initialized
+   🔗 Connected to MarketSessionManager (CENTRAL AUTHORITY)
+✅ MarketSessionManager imported (CENTRAL AUTHORITY)
+✅ HolidayEventDistortionEngine imported
+⚠️  DeepSeek algorithms not found: cannot import name 'DeepSeekTechnicalAnalyzer' from 'src' (C:\Users\LENOVO\Desktop\algo trader\src\__init__.py)
+✅ AI ALGORITHMS PACKAGE: INTELLIGENT VERSION LOADED
+✅ DeepSeek algorithms imported successfully
+========================================================================================================================
+🔧 SYSTEM GUARDIAN - SELF-HEALING AI
+========================================================================================================================
+📌 Using Minimal System Guardian (full version not available)
+
+🔍 System Guardian: Observing system health...
+🔍 Minimal System Guardian: Observing system...
+✅ No issues found - System is healthy
+
+📊 System Guardian Health Report:
+📊 Minimal System Guardian: System is running
+   Note: Full guardian not available
+
+========================================================================================================================
+🚀 SHARPE DEEPSEEK QUANTUM AI TRADING SYSTEM (PAPER MODE)
+========================================================================================================================
+✅ MarketSessionManager imported (CENTRAL AUTHORITY)
+✅ HolidayEventDistortionEngine imported
+✅ MONEY MEMORY BRAIN PACKAGE LOADED
+🧠 AI SELF-LEARNING SYSTEM READY
+✅ MarketMemory imported for signal learning
+✅ ConfidenceEvolutionEngine imported
+✅ SelfImprovementController imported (SINGLE LEARNING BRAIN)
+✅ TradeJournal imported
+✅ PerformanceTracker imported
+✅ ConfidenceCalibrator imported
+✅ PatternRecognitionBrain imported
+✅ PlanningEngine imported
+✅ PlanningChat imported
+✅ NextDayPlanner imported
+✅ LearningReportGenerator imported
+✅ New strategies loaded (VWAP Reversal, Wyckoff Spring)
+✅ TradeHorizonEngine imported
+📂 Loaded 41 trades from file
+✅ TradeJournal initialized (saving to: C:\Users\LENOVO\Desktop\algo trader\src\data\trades.json)
+✅ PerformanceTracker initialized with capital ₹100,000.00
+
+================================================================================
+🧠 INITIALIZING SELF-IMPROVEMENT AI
+================================================================================
+📊 LOADING EXISTING MEMORY: 7 trades found
+🧩 PATTERN BRAIN: Need more data (min 10 trades)
+
+================================================================================
+📚 AI LEARNING REPORT
+================================================================================
+📊 Performance: 0.0% win rate (7 trades)
+🧠 Learning Stage: EARLY_LEARNING
+📝 Assessment: Need more data for meaningful learning
+
+🔑 KEY LEARNINGS:
+   • Best strategy: UNKNOWN (0.0% win rate)
+
+🎯 SUGGESTED IMPROVEMENTS:
+   • Need more trade data (aim for 20+ trades)
+   • Consider avoiding UNKNOWN (win rate: 0.0%)
+================================================================================
+✅ SELF-IMPROVEMENT AI INITIALIZED
+================================================================================
+
+================================================================================
+🧠 MASTER MONEY ORCHESTRATOR v3.1 - PLANNING BRAIN INTEGRATED + LEARNING TRIGGER
+================================================================================
+✅ Core Modules: 7 LOADED - TradeJournal, PerformanceTracker, ConfidenceCalibrator, PatternBrain, SelfImprover, ConfidenceEvolver, MarketMemory
+🔗 Planning Brain: 4 LOADED - PlanningEngine, PlanningChat, NextDayPlanner, LearningReportGen
+🕒 Time Regimes: 6 ACTIVE
+📊 Dynamic Thresholds: INDEX=0.48, BANKNIFTY=0.45(LIVE)/0.48(MOCK), COMMODITY=0.30
+🧠 AI Behavior: LOCKED
+🐯 'Tiger wahi shikaar karta hai jaha shikaar milta hai.'
+================================================================================
+✅ MONEY BRAIN PACKAGE LOADED - READY TO MAKE MONEY
+✅ Master Money Orchestrator imported (singleton)
+✅ Context Builder imported
+✅ Kotak Neo Adapter imported (with Smart Router)
+✅ NSE Fetcher available for MARKET AWARENESS & NEWS only
+✅ Paper Broker imported from src.ai.execution
+⚠️ IntradayMicroTimingEngine not available: cannot import name 'ExpiryIntelligence' from 'src.ai.intelligence.options.expiry_intelligence' (C:\Users\LENOVO\Desktop\algo trader\src\ai\intelligence\options\expiry_intelligence.py)
+⚠️ Gamma Exposure Engine not available: cannot import name 'ExpiryIntelligence' from 'src.ai.intelligence.options.expiry_intelligence' (C:\Users\LENOVO\Desktop\algo trader\src\ai\intelligence\options\expiry_intelligence.py)
+⚠️ Strike Selector not available: cannot import name 'ExpiryIntelligence' from 'src.ai.intelligence.options.expiry_intelligence' (C:\Users\LENOVO\Desktop\algo trader\src\ai\intelligence\options\expiry_intelligence.py)
+⚠️ ExpiryStrikeAI not available: No module named 'src.ai.options'
+✅ MONEY MEMORY BRAIN PACKAGE LOADED
+🧠 AI SELF-LEARNING SYSTEM READY
+✅ 3️⃣ WIRING: Pre-market Planning Engine imported
+
+================================================================================
+🌉 PHASE-2A: UI SIGNAL BRIDGE INITIALIZED
+================================================================================
+   📡 Mode: Live Data → AI → UI
+   🔒 Execution: DISABLED (Read-Only)
+   📊 Snapshot History: 1000 entries max
+   ⚡ Thread-Safe: Yes
+================================================================================
+✅ PHASE-2A: UI Signal Bridge available
+✅ Config loaded | Index: 0.48, BankNifty Live: 0.45
+⚠️ Gamma Exposure Engine not available: cannot import name 'ExpiryIntelligence' from 'src.ai.intelligence.options.expiry_intelligence' (C:\Users\LENOVO\Desktop\algo trader\src\ai\intelligence\options\expiry_intelligence.py)
+⚠️ OptionsMoneyBrain not available: cannot import name 'ExpiryIntelligence' from 'src.ai.intelligence.options.expiry_intelligence' (C:\Users\LENOVO\Desktop\algo trader\src\ai\intelligence\options\expiry_intelligence.py)
+✅ MasterStrategyOrchestrator imported
+⚠️ Options Intelligence Engines not available: cannot import name 'ExpiryIntelligence' from 'src.ai.intelligence.options.expiry_intelligence' (C:\Users\LENOVO\Desktop\algo trader\src\ai\intelligence\options\expiry_intelligence.py)
+⚠️  TradeIntelligenceOrchestrator not found, using fallback
+✅ ConfidenceCalculator loaded
+✅ WeightOptimizer loaded
+✅ VotingSystem loaded
+✅ RiskManager loaded
+✅ FusionContextManager loaded
+✅ FusionLogger loaded
+✅ EnhancedTradingEngine imported
+✅ TradeIntelligenceOrchestrator imported from fusion_engine
+✅ LSTM modules imported
+✅ QuantumMarketSentiment imported
+✅ MarketMemory imported
+⚠️ OrderBookDepthAnalyzer not available: cannot import name 'ExpiryIntelligence' from 'src.ai.intelligence.options.expiry_intelligence' (C:\Users\LENOVO\Desktop\algo trader\src\ai\intelligence\options\expiry_intelligence.py)
+⚠️ OptionChainObserver not available: cannot import name 'ExpiryIntelligence' from 'src.ai.intelligence.options.expiry_intelligence' (C:\Users\LENOVO\Desktop\algo trader\src\ai\intelligence\options\expiry_intelligence.py)
+⚠️ InstitutionalLiquidityEngine not available: cannot import name 'ExpiryIntelligence' from 'src.ai.intelligence.options.expiry_intelligence' (C:\Users\LENOVO\Desktop\algo trader\src\ai\intelligence\options\expiry_intelligence.py)
+⚠️ StrikeGravityEngine not available: cannot import name 'ExpiryIntelligence' from 'src.ai.intelligence.options.expiry_intelligence' (C:\Users\LENOVO\Desktop\algo trader\src\ai\intelligence\options\expiry_intelligence.py)
+✅✅✅✅✅✅ InstrumentMasterResolver imported (MASTER INSTRUMENT DATA)
+⚠️ Strike selector not available
+✅ Expiry Governor imported
+⚠️ ExpirySelector not available
+⚠️ ExpiryIntelligence not available: No module named 'src.ai.options'
+✅ Money Memory Self Improvement Controller imported
+📁 Project root: C:\Users\LENOVO\Desktop\algo trader
+📁 SRC path: C:\Users\LENOVO\Desktop\algo trader\src
+📁 Current file: C:\Users\LENOVO\Desktop\algo trader\src\ai\intelligence\debug_imports.py
+🔥 HEATMAP WITH EDGE BOOST INITIALIZED
+✅✅✅ OpportunityHeatmap initialized (120min window)
+📰 NSE Fetcher initialized for MARKET AWARENESS & NEWS only
+   📡 Using FREE RSS feeds - no paid APIs
+   🔥 COMMODITY NEWS SOURCES: Gold, Silver, Crude, Base Metals
+   📊 INDEX NEWS SOURCES: NIFTY, BANKNIFTY, FINNIFTY
+   ⚠️ NOT for live trading data - Kotak Neo provides live data
+✅ NSE Fetcher available
+✅ Scan engine imported
+✅ MONEY BRAIN: Master Money Orchestrator imported
+✅ Phase-5: Risk & Safety imported
+✅ Phase-5: Lifecycle Intelligence imported
+✅ Phase-5 STEP-3: Execution Lock imports loaded
+✅ Phase-5 STEP-4: Portfolio Manager imported
+✅ PHASE-5 STEP-5: Correlation & Regime Governor imports loaded
+✅ PHASE-5 STEP-6: Event & Expiry Governor imports loaded
+✅ ScanLoop imported successfully
+✅ ContextBuilder imported
+⚠️ Money Memory not available: No module named 'src.ai.intelligence.money_memory.confidence_evolution_engine'
+⚠️ Planning modules not available: No module named 'src.ai.intelligence.planning.planning_engine'
+✅ Master Money Orchestrator imported
+✅ Phase-5 Risk & Safety modules imported
+✅ Kotak Neo Adapter imported
+✅ Paper Broker imported
+✅ NSE Fetcher available for MARKET AWARENESS & NEWS only
+
+🕒 System Start Time: 2026-03-21 11:56:42
+⚙️ CUDA not available | Running on CPU mode
+
+🚀 Initializing AI Core Components...
+✅ Loaded: DeepSeekAlgorithms from src.ai.algorithms.deepseek.deepseek_algorithms
+✅ Loaded: DeepSeekMarketIntelligence from src.ai.algorithms.deepseek.deepseek_algorithms
+✅ Loaded: DeepSeekRiskManager from src.ai.algorithms.deepseek.deepseek_algorithms
+✅ Loaded: DeepSeekTechnicalAnalyzer from src.ai.algorithms.deepseek.deepseek_algorithms
+✅ Loaded: QuantumTradingEngine from src.ai.algorithms.deepseek.deepseek_algorithms
+✅ Loaded: datetime from src.ai.algorithms.deepseek.deepseek_algorithms
+✅ Loaded: timedelta from src.ai.algorithms.deepseek.deepseek_algorithms
+✅ Loaded: AdaptiveLSTM from src.ai.lstm_models.adaptive_lstm
+✅ Loaded: datetime from src.ai.lstm_models.adaptive_lstm
+✅ Loaded: BaseLSTM from src.ai.lstm_models.base_lstm
+✅ Loaded: ConfidenceCalculator from src.ai.fusion_engine.trading_engine
+✅ Loaded: EnhancedTradingEngine from src.ai.fusion_engine.trading_engine
+✅ Loaded: ExecutionPayloadValidator from src.ai.fusion_engine.trading_engine
+✅ Loaded: FallbackModule from src.ai.fusion_engine.trading_engine
+✅ Loaded: FusionContextManager from src.ai.fusion_engine.trading_engine
+✅ Loaded: FusionLogger from src.ai.fusion_engine.trading_engine
+✅ Loaded: RiskManager from src.ai.fusion_engine.trading_engine
+✅ Loaded: TradeIntelligenceOrchestrator from src.ai.fusion_engine.trading_engine
+✅ Loaded: TradingEngine from src.ai.fusion_engine.trading_engine
+✅ Loaded: VotingSystem from src.ai.fusion_engine.trading_engine
+✅ Loaded: WeightOptimizer from src.ai.fusion_engine.trading_engine
+✅ Loaded: dt from src.ai.fusion_engine.trading_engine
+✅ Loaded: ConfidenceCalculator from src.ai.fusion_engine.confidence_calculator
+✅ Loaded: datetime from src.ai.fusion_engine.confidence_calculator
+✅ Loaded: ConfidenceCalculator from src.ai.fusion_engine.weight_optimizer
+✅ Loaded: GeneticOptimizer from src.ai.fusion_engine.weight_optimizer
+✅ Loaded: MonteCarloBayesianOptimizer from src.ai.fusion_engine.weight_optimizer
+✅ Loaded: PPORLOptimizer from src.ai.fusion_engine.weight_optimizer
+✅ Loaded: QuantumAnnealingOptimizer from src.ai.fusion_engine.weight_optimizer
+✅ Loaded: TransformerAttentionWeights from src.ai.fusion_engine.weight_optimizer
+✅ Loaded: WeightOptimizer from src.ai.fusion_engine.weight_optimizer
+✅ Loaded: WeightOptimizerNextLevel from src.ai.fusion_engine.weight_optimizer
+✅ Loaded: datetime from src.ai.fusion_engine.weight_optimizer
+✅ Loaded: BayesianVoting from src.ai.fusion_engine.voting_system
+✅ Loaded: ConfidenceCalculator from src.ai.fusion_engine.voting_system
+✅ Loaded: Enum from src.ai.fusion_engine.voting_system
+✅ Loaded: FederatedVoting from src.ai.fusion_engine.voting_system
+✅ Loaded: GameTheoryVoting from src.ai.fusion_engine.voting_system
+✅ Loaded: NeuralAttentionVoter from src.ai.fusion_engine.voting_system
+✅ Loaded: QuantumVoting from src.ai.fusion_engine.voting_system
+✅ Loaded: SwarmVoting from src.ai.fusion_engine.voting_system
+✅ Loaded: VoteMethod from src.ai.fusion_engine.voting_system
+✅ Loaded: VotingSystem from src.ai.fusion_engine.voting_system
+✅ Loaded: VotingSystemNextLevel from src.ai.fusion_engine.voting_system
+✅ Loaded: datetime from src.ai.fusion_engine.voting_system
+✅ Loaded: QuantumMarketSentiment from src.ai.quantum.quantum_core
+✅ Loaded: QuantumPortfolioOptimizer from src.ai.quantum.quantum_core
+✅ Loaded: QuantumRiskAnalyzer from src.ai.quantum.quantum_core
+✅ Loaded: QuantumSentimentResult from src.ai.quantum.quantum_core
+✅ Loaded: QuantumSignal from src.ai.quantum.quantum_core
+✅ Loaded: SimpleQuantumAnalyzer from src.ai.quantum.quantum_core
+✅ Loaded: datetime from src.ai.quantum.quantum_core
+✅ Loaded: QuantumMarketScanner from src.ai.quantum.market_scanner
+✅ Loaded: datetime from src.ai.quantum.market_scanner
+✅ Loaded: timedelta from src.ai.quantum.market_scanner
+✅ Loaded: ZenDecisionEngine from src.ai.zen.zen_decision_engine
+✅ Loaded: ZenRiskManager from src.ai.zen.zen_decision_engine
+✅ Loaded: datetime from src.ai.zen.zen_decision_engine
+✅ Loaded: NSEFetcher from src.data_sources.nse_fetcher
+✅ Loaded: datetime from src.data_sources.nse_fetcher
+✅ Loaded: timedelta from src.data_sources.nse_fetcher
+✅ Loaded: MIMEMultipart from src.ai.alert_engine.alert_engine
+✅ Loaded: MIMEText from src.ai.alert_engine.alert_engine
+✅ Loaded: QuantumAlertEngine from src.ai.alert_engine.alert_engine
+✅ Loaded: datetime from src.ai.alert_engine.alert_engine
+
+✅ 12 modules loaded successfully.
+
+================================================================================
+🔗 INITIALIZING SCANLOOP - PHASE-5 COMPLETE + LIVE DATA
+================================================================================
+
+📋 STEP 0: Getting market status from central manager...
+   📊 NSE Market: ❌ CLOSED
+   📊 MCX Market: ❌ CLOSED
+   📊 Active Market: CLOSED
+   📊 Time until close: N/A
+   📊 Distortion Level: MEDIUM
+   📊 Trade Allowed: ✅
+
+📋 STEP 1: Setting trading flags...
+   ✅ enable_live_data = True
+   ✅ edge_threshold = 0.48
+   ✅ commodity_threshold = 0.3
+   ✅ options_threshold = 0.35
+
+📋 STEP 2: Getting Master Money Orchestrator Singleton...
+✅ Master Money Orchestrator singleton obtained
+✅ Using PerformanceTracker from Master Orchestrator (SINGLE INSTANCE)
+✅ Using TradeJournal from Master Orchestrator (SINGLE INSTANCE)
+
+📋 STEP 3: Initializing Other Core Components...
+⚠️ Strike selector not available: cannot import name 'ExpiryIntelligence' from 'src.ai.intelligence.options.expiry_intelligence' (C:\Users\LENOVO\Desktop\algo trader\src\ai\intelligence\options\expiry_intelligence.py)
+
+📋 STEP 4: Creating and logging into Live Data Adapter...
+   🔧 Creating KotakNeoTerminal adapter...
+   🔄 Logging in to Kotak Neo...
+
+🔐 PAPER MODE WITH LIVE DATA - Login required
+   (This will NOT execute real trades)
+   📡 Initializing Kotak session...
+🔑 Enter TOTP: 539124
+2026-03-21 11:56:50,181 - 📡 Step 1: tradeApiLogin
+2026-03-21 11:56:50,441 - ✅ View token: eyJhbGciOiJSUzI1NiIsInR5cCI6Ik...
+2026-03-21 11:56:50,441 - 📡 Step 2: tradeApiValidate
+2026-03-21 11:56:51,714 - 📥 Loading nse_fo from https://lapi.kotaksecurities.com/wso2-scripmaster/v1/prod/2026-03-21/transformed/nse_fo.csv
+2026-03-21 11:57:12,849 - ✅ Loaded nse_fo: 105904 instruments
+2026-03-21 11:57:16,025 - 📥 Loading mcx_fo from https://lapi.kotaksecurities.com/wso2-scripmaster/v1/prod/2026-03-21/transformed/mcx_fo.csv
+2026-03-21 11:57:24,593 - ✅ Loaded mcx_fo: 35461 instruments
+2026-03-21 11:57:24,622 - 🔇 PHASE-6.2: SilenceModeController initialized
+2026-03-21 11:57:24,623 - 🚧 PHASE-5 STEP-6: EventRiskGovernor initialized
+2026-03-21 11:57:24,624 - 🚧 PHASE-5 STEP-6: ExpiryGovernor initialized
+2026-03-21 11:57:24,628 - 🚧 PHASE-5 STEP-6: ExpiryGovernor initialized
+2026-03-21 11:57:27,774 - 🧠 MasterStrategyOrchestrator initialized in PRODUCTION mode
+2026-03-21 11:57:27,779 -    Active strategies: ['VWAP_REVERSAL', 'WYCKOFF_SPRING']
+2026-03-21 11:57:27,782 - FusionContextManager initialized with TechnicalLevelsCalculator
+2026-03-21 11:57:34,276 - FusionLogger initialized at logs\fusion
+2026-03-21 11:57:34,387 - 🔐 PHASE-5 STEP-2: Stable RiskSizingEngine initialized (Money-Making Edition v2)
+2026-03-21 11:57:34,387 -    📊 STAGE 4: Margin Aware Lot Sizing with Capital Intelligence ACTIVE
+2026-03-21 11:57:34,389 -    🧠 MONEY MEMORY INTEGRATION: Risk multiplier ACTIVE
+2026-03-21 11:57:34,392 -    🔥 CONFIDENCE EVOLUTION: Risk multiplier ACTIVE
+2026-03-21 11:57:34,393 - 🚧 PHASE-5 STEP-2: NEXT GEN INTELLIGENT ExecutionSafetyGate initialized
+2026-03-21 11:57:34,394 -    Max Risk per Trade: 2.0%
+2026-03-21 11:57:34,394 -    Max Portfolio Risk: 10.0%
+2026-03-21 11:57:34,395 -    Min Risk: ₹100
+2026-03-21 11:57:34,398 - 🔇 PHASE-6.2: SilenceModeController initialized
+2026-03-21 11:57:34,400 - 🚧 PHASE-5 STEP-6: EventRiskGovernor initialized
+2026-03-21 11:57:34,400 - 🚧 PHASE-5 STEP-6: ExpiryGovernor initialized
+   🔄 Attempting login...
+
+✅ LOGIN SUCCESSFUL!
+   Base URL: https://e22.kotaksecurities.com
+
+📥 Loading master data...
+✅ Master data loaded successfully
+   ✅ Session saved
+✅ Live data connected (PAPER MODE)
+   👤 User: Unknown
+   🕐 Login time: 2026-03-21 11:57:24
+   ✅ Login successful! Logged in as: Unknown
+   🔥🔥 LIVE MCX/NSE DATA ENABLED NOW!
+📰 NSE Fetcher initialized for MARKET AWARENESS & NEWS only
+   📡 Using FREE RSS feeds - no paid APIs
+   🔥 COMMODITY NEWS SOURCES: Gold, Silver, Crude, Base Metals
+   📊 INDEX NEWS SOURCES: NIFTY, BANKNIFTY, FINNIFTY
+   ⚠️ NOT for live trading data - Kotak Neo provides live data
+📰 NSE Fetcher initialized for MARKET AWARENESS & NEWS only
+   📡 Using FREE RSS feeds - no paid APIs
+   🔥 COMMODITY NEWS SOURCES: Gold, Silver, Crude, Base Metals
+   📊 INDEX NEWS SOURCES: NIFTY, BANKNIFTY, FINNIFTY
+   ⚠️ NOT for live trading data - Kotak Neo provides live data
+
+📊 PAPER MODE: Capital ₹100,000, Risk per trade ₹1,000
+⏱️ Cooldown: 5 min, Max concurrent trades: 3
+
+📋 STEP 5: Initializing Wiring (Pre-market Planning)...
+   ⚠️ Planning modules not available, using mocks
+
+📋 STEP 6: Initializing UI Bridge...
+⚠️ UI Bridge not available: No module named 'src.ai.intelligence.ui.ui_signal_bridge'
+
+📋 STEP 7: Initializing Execution Lock...
+
+============================================================
+🔗 PHASE-5 STEP-3: ActivePositionTracker INITIALIZED
+============================================================
+🎯 PURPOSE: Track live positions for execution lock
+🔒 BEHAVIOR: Positions > 0 → Execution Lock Active
+📊 OUTPUT: Structured position data for lifecycle management
+============================================================
+✅ NO MOCK POSITIONS - Will track only real positions
+============================================================
+✅ ActivePositionTracker initialized
+✅ PHASE-5 STEP-3: TradeLifecycleIntelligence initialized
+✅ TradeLifecycleIntelligence initialized
+✅ SilenceModeController initialized
+✅ Phase-5 STEP-3: Execution Lock systems initialized
+
+📋 STEP 8: Initializing Portfolio Manager...
+✅ Phase-5 STEP-4: Portfolio Manager initialized
+   💹 Initialized with ₹100,000.00
+
+📋 STEP 9: Initializing Correlation & Regime...
+
+============================================================
+🔗 PHASE-5 STEP-5: CORRELATION ENGINE INITIALIZED
+============================================================
+🎯 PURPOSE: Prevent correlated over-exposure
+📊 Correlation Threshold: 0.7
+📈 Asset Classes: INDEX, EQUITY, COMMODITY, CURRENCY
+🚫 Blocks: Same-direction stacking, Highly correlated instruments
+============================================================
+✅ CorrelationEngine initialized
+   🎯 PURPOSE: Prevent correlated over-exposure
+   📊 Correlation Threshold: 0.7
+
+============================================================
+🔗 PHASE-5 STEP-5: REGIME GOVERNOR INITIALIZED
+============================================================
+🎯 PHILOSOPHY: Silence is better than loss
+📊 Regime-Strategy compatibility enforced
+🚫 Blocks: Wrong regime entries, Chopping capital bleed
+✅ Allows: Regime-appropriate strategies only
+   🔥 COMMODITY STRATEGIES ADDED
+   🔥 NONE STRATEGY HANDLING ADDED
+   🔥 COMMODITY_NEUTRAL ADDED TO TRENDING_BULL
+   🔥 FIXED: Commodities now regime-independent
+============================================================
+✅ RegimeGovernor initialized
+   🎯 PHILOSOPHY: Silence is better than loss
+   🔥 COMMODITY STRATEGIES ADDED
+✅ PHASE-5 STEP-5: Correlation & Regime Governor initialized
+
+📋 STEP 10: Initializing Event & Expiry Governors...
+✅ EventRiskGovernor initialized
+✅ ExpiryGovernor initialized
+
+📋 STEP 11: Initializing Scan Engine...
+✅ ContextBuilder initialized
+✅ ContextBuilder initialized
+✅ Expiry Governor initialized
+⚠️ Gamma Exposure Engine not available - skipping gamma analysis
+
+📥 Loading instrument masters...
+✅ Loaded NSE master: 104035 rows
+   ✅ Mapped 'psymbol' → 'symbol' in nse master
+   ✅ Mapped 'pexpirydate' → 'expiry' in nse master
+   ✅ Mapped 'dstrikeprice;' → 'strike' in nse master
+   ✅ Mapped 'psymbolname' → 'symbol_name' in nse master
+   ✅ Mapped 'pOptionType' → 'option_type' in nse master
+   ✅ Mapped 'pInstType' → 'instrument_type' in nse master
+   ✅ Mapped 'pSymbol' → 'token' in nse master
+   ✅ Found expiry column: 'expiry' in nse master
+   ✅ Found symbol column: 'symbol'
+   ✅ Found strike column: 'strike'
+   ✅ Found token column: 'token'
+   📊 Normalized columns: symbol, expiry, strike, token, type
+✅ Loaded MCX master: 34473 rows
+   ✅ Mapped 'psymbol' → 'symbol' in mcx master
+   ✅ Mapped 'pexpirydate' → 'expiry' in mcx master
+   ✅ Mapped 'dstrikeprice;' → 'strike' in mcx master
+   ✅ Mapped 'psymbolname' → 'symbol_name' in mcx master
+   ✅ Mapped 'pOptionType' → 'option_type' in mcx master
+   ✅ Mapped 'pInstType' → 'instrument_type' in mcx master
+   ✅ Mapped 'pSymbol' → 'token' in mcx master
+   ✅ Found expiry column: 'expiry' in mcx master
+   ✅ Found symbol column: 'symbol'
+   ✅ Found strike column: 'strike'
+   ✅ Found token column: 'token'
+   📊 Normalized columns: symbol, expiry, strike, token, type
+✅✅✅✅✅✅ InstrumentMasterResolver initialized (MASTER INSTRUMENT DATA)
+⚠️ ExpiryIntelligence not available - using basic expiry
+⚠️ OptionsMoneyBrain not available: cannot import name 'ExpiryIntelligence' from 'src.ai.intelligence.options.expiry_intelligence' (C:\Users\LENOVO\Desktop\algo trader\src\ai\intelligence\options\expiry_intelligence.py)
+✅ VWAP strategy integrated in Index Engine
+✅ StrategyConfidenceEngine initialized in STANDARD mode
+✅ StrategyExplainabilityEngine initialized in DETAILED mode
+✅ VWAP strategy integrated in Index Engine
+✅ Loaded 2 new strategies
+✅ MasterStrategyOrchestrator initialized
+🧠 ConfidenceCalculator initialized | Version: CONFIDENCE_CALCULATOR_V5.0_BAYESIAN
+🧠 ConfidenceCalculator initialized | Version: CONFIDENCE_CALCULATOR_V5.0_BAYESIAN
+🗳️  NEXT LEVEL VotingSystem initialized | Version: VOTING_SYSTEM_V5.0_NEXT_LEVEL
+✅ Quantum Voting | ✅ Neural Attention | ✅ Bayesian Inference
+✅ Federated Learning | ✅ Game Theory | ✅ Swarm Intelligence
+🧠 ConfidenceCalculator initialized | Version: CONFIDENCE_CALCULATOR_V5.0_BAYESIAN
+🚀 NEXT LEVEL WeightOptimizer initialized | Version: WEIGHT_OPTIMIZER_V5.0_NEXT_LEVEL
+✅ Quantum Annealing | ✅ Genetic Algorithm | ✅ Transformer Attention
+✅ Monte Carlo Bayesian | ✅ PPO RL | ✅ Multi-Armed Bandit
+🧠 INTELLIGENCE-CENTRIC Trading Engine vTRADING_ENGINE_V6.0_INTELLIGENCE_CENTRIC
+   Mode: INTELLIGENT
+   Architecture: INTELLIGENCE → DECIDES | FUSION → VALIDATES/EXECUTES
+🚀 EnhancedTradingEngine ready | Risk Budget: ₹100,000.00
+✅ EnhancedTradingEngine initialized
+✅ TradeIntelligenceOrchestrator initialized
+✅ LSTMInferenceEngine initialized
+⚛️  Quantum Core Initialized – coherence tracking active.
+✅ QuantumMarketSentiment initialized
+✅ MarketMemory initialized
+
+====================================================================================================
+🚀 SCAN ENGINE INITIALIZED - COMPLETE ARCHITECTURE WITH ALL 8 ENGINES
+====================================================================================================
+   Index Options Threshold: 0.48
+   Bank Nifty Live Threshold: 0.45
+   Commodity Futures Threshold: 0.3
+   Commodity Options Threshold: 0.35
+   OptionsMoneyBrain: ❌
+   Strategy Brain: ✅
+   Options Intelligence: ❌
+   Fusion Engine: ✅
+   Trade Intelligence: ✅
+   LSTM: ✅
+   Quantum: ✅
+   Market Memory: ✅
+🔥🔥🔥 GAMMA ENGINE: ❌ (INDEX OPTIONS ONLY)
+🔥 DEPTH ANALYZER: ❌
+🔥🔥 CHAIN OBSERVER: ❌ (PATTERN DETECTOR)
+🔥🔥🔥 HEATMAP: ✅ ACTIVE (120min) (OPPORTUNITY LEARNING)
+🔥🔥🔥🔥 LIQUIDITY ENGINE: ❌ (SMART MONEY)
+2026-03-21 11:57:34,409 - 🔐 PHASE-5 STEP-2: Stable RiskSizingEngine initialized (Money-Making Edition v2)
+2026-03-21 11:57:34,409 -    📊 STAGE 4: Margin Aware Lot Sizing with Capital Intelligence ACTIVE
+2026-03-21 11:57:34,410 -    🧠 MONEY MEMORY INTEGRATION: Risk multiplier ACTIVE
+2026-03-21 11:57:34,411 -    🔥 CONFIDENCE EVOLUTION: Risk multiplier ACTIVE
+2026-03-21 11:57:34,411 - 🚧 PHASE-5 STEP-2: NEXT GEN INTELLIGENT ExecutionSafetyGate initialized
+2026-03-21 11:57:34,412 -    Max Risk per Trade: 2.0%
+2026-03-21 11:57:34,413 -    Max Portfolio Risk: 10.0%
+2026-03-21 11:57:34,418 -    Min Risk: ₹100
+🔥🔥🔥🔥🔥 GRAVITY ENGINE: ❌ (STRIKE ATTRACTION)
+🔥🔥🔥🔥🔥🔥 INSTRUMENT RESOLVER: ✅ ACTIVE (MASTER DATA)
+🔥🔥🔥🔥🔥🔥🔥 EXPIRY SELECTOR: ❌ (AI-POWERED)
+🔥🔥🔥🔥🔥🔥🔥🔥 EXPIRY INTELLIGENCE: ❌ (PRO-DESK AI)
+⚡ ULTRA FAST CHAIN FETCHER: Will init with adapter (FETCHER ROLE) - NOW 11 STRIKES
+   Expiry Governor: ✅
+   Capital Protection: MIN EDGE 0.35
+====================================================================================================
+📐 ARCHITECTURE: Master CSV → Resolver → Adapter → Fetcher(11 strikes) → Observer → Liquidity → Gravity → Gamma → Heatmap → ExpirySelector → ExpiryIntelligence → MoneyBrain → Strategy → Trade
+🔥 FINAL SYSTEM INTELLIGENCE - ALL 9 ENGINES INTEGRATED (INCLUDING PRO-DESK AI)
+====================================================================================================
+✅ Scan engine created with context
+
+📋 STEP 12: Initializing Risk & Safety...
+✅ RiskSizingEngine initialized
+   📊 STAGE 4: Margin Aware Lot Sizing ACTIVE
+   🧠 MONEY MEMORY INTEGRATION ACTIVE
+✅ ExecutionSafetyGate initialized
+   Max Risk per Trade: 2.0%
+   Max Portfolio Risk: 10.0%
+   Min Risk: ₹100
+✅ Phase-5: Risk & Safety systems loaded
+
+📋 STEP 13: Initializing Legacy Lifecycle...
+✅ Paper Broker connected
+
+📋 STEP 14: Creating ScanLoop instance (with adapter ready)...
+
+================================================================================
+🚀 SCANLOOP - READY FOR TRADING
+================================================================================
+
+📋 STEP 0: Setting trading flags...
+   ✅ enable_live_data = True
+   ✅ edge_threshold = 0.48
+   ✅ commodity_threshold = 0.3
+   ✅ options_threshold = 0.35
+
+📋 STEP 0.5: Initializing Live Tick Cache...
+⚠️ LiveTickCache not available
+
+📋 STEP 1: Getting Central Manager Status...
+   ✅ Market: CLOSED
+   ✅ Distortion: MEDIUM
+   ✅ Trade Allowed: True
+
+📋 STEP 2: Getting Master Money Orchestrator Singleton...
+✅ Master Money Orchestrator singleton obtained
+✅ Using PerformanceTracker from Master Orchestrator
+✅ Using TradeJournal from Master Orchestrator
+
+📋 STEP 3: Initializing Other Core Components...
+⚠️ Strike selector not available
+
+📋 STEP 4: Initializing Live Data Adapter...
+   ✅ Got adapter from central manager with login status: True
+   ✅ Session saved
+   ✅ Adapter registered with central manager
+📰 NSE Fetcher initialized for MARKET AWARENESS & NEWS only
+   📡 Using FREE RSS feeds - no paid APIs
+   🔥 COMMODITY NEWS SOURCES: Gold, Silver, Crude, Base Metals
+   📊 INDEX NEWS SOURCES: NIFTY, BANKNIFTY, FINNIFTY
+   ⚠️ NOT for live trading data - Kotak Neo provides live data
+✅ NSE Fetcher initialized (NEWS ONLY)
+📊 PAPER MODE: Capital ₹100,000, Risk per trade ₹1,000
+⏱️ Cooldown: 5 min, Max concurrent trades: 3
+⚡ SCAN INTERVAL: 2 second(s)
+
+📋 STEP 5: Initializing Wiring (Pre-market Planning)...
+   ℹ️ Planner initialized without journal (no trade history)
+⚠️ 3️⃣ WIRING initialization failed: 'NoneType' object has no attribute 'get_all_trades', using mocks
+   ✅ Fallback mock planner initialized with journal
+
+📋 STEP 6: Initializing UI Bridge...
+✅ PHASE-2A: UI Signal Bridge Connected
+✅ MONEY BRAIN: Tiger already connected via master_orchestrator
+
+📋 STEP 8: Initializing Execution Lock...
+
+============================================================
+🔗 PHASE-5 STEP-3: ActivePositionTracker INITIALIZED
+============================================================
+🎯 PURPOSE: Track live positions for execution lock
+🔒 BEHAVIOR: Positions > 0 → Execution Lock Active
+📊 OUTPUT: Structured position data for lifecycle management
+============================================================
+✅ NO MOCK POSITIONS - Will track only real positions
+============================================================
+✅ PHASE-5 STEP-3: TradeLifecycleIntelligence initialized
+✅ Phase-5 STEP-3: Execution Lock systems initialized
+✅ PositionTracker: will reflect real positions
+
+📋 STEP 9: Initializing Portfolio Manager...
+✅ Phase-5 STEP-4: Portfolio Manager initialized
+
+📋 STEP 10: Initializing Correlation & Regime...
+
+============================================================
+🔗 PHASE-5 STEP-5: CORRELATION ENGINE INITIALIZED
+============================================================
+🎯 PURPOSE: Prevent correlated over-exposure
+📊 Correlation Threshold: 0.7
+📈 Asset Classes: INDEX, EQUITY, COMMODITY, CURRENCY
+🚫 Blocks: Same-direction stacking, Highly correlated instruments
+============================================================
+
+============================================================
+🔗 PHASE-5 STEP-5: REGIME GOVERNOR INITIALIZED
+============================================================
+🎯 PHILOSOPHY: Silence is better than loss
+📊 Regime-Strategy compatibility enforced
+🚫 Blocks: Wrong regime entries, Chopping capital bleed
+✅ Allows: Regime-appropriate strategies only
+   🔥 COMMODITY STRATEGIES ADDED
+   🔥 NONE STRATEGY HANDLING ADDED
+   🔥 COMMODITY_NEUTRAL ADDED TO TRENDING_BULL
+   🔥 FIXED: Commodities now regime-independent
+============================================================
+✅ PHASE-5 STEP-5: Correlation & Regime Governor initialized
+
+📋 STEP 11: Initializing Event & Expiry Governors...
+✅ PHASE-5 STEP-6: EventRiskGovernor initialized
+✅ PHASE-5 STEP-6: ExpiryGovernor initialized
+
+📋 STEP 12: Initializing Scan Engine...
+✅ ContextBuilder initialized
+   ✅ Context built with ContextBuilder
+   Using existing Expiry Governor
+⚠️ Gamma Exposure Engine not available - skipping gamma analysis
+   Using existing InstrumentMasterResolver
+⚠️ ExpiryIntelligence not available - using basic expiry
+⚠️ OptionsMoneyBrain not available: cannot import name 'ExpiryIntelligence' from 'src.ai.intelligence.options.expiry_intelligence' (C:\Users\LENOVO\Desktop\algo trader\src\ai\intelligence\options\expiry_intelligence.py)
+   Using existing MasterStrategyOrchestrator
+   Using existing EnhancedTradingEngine
+   Using existing TradeIntelligenceOrchestrator
+   Using existing LSTMInferenceEngine
+   Using existing QuantumMarketSentiment
+   Using existing MarketMemory
+
+====================================================================================================
+🚀 SCAN ENGINE INITIALIZED - COMPLETE ARCHITECTURE WITH ALL 8 ENGINES
+====================================================================================================
+   Index Options Threshold: 0.48
+   Bank Nifty Live Threshold: 0.45
+   Commodity Futures Threshold: 0.3
+   Commodity Options Threshold: 0.35
+   OptionsMoneyBrain: ❌
+   Strategy Brain: ✅
+   Options Intelligence: ❌
+   Fusion Engine: ✅
+   Trade Intelligence: ✅
+   LSTM: ✅
+   Quantum: ✅
+   Market Memory: ✅
+🔥🔥🔥 GAMMA ENGINE: ❌ (INDEX OPTIONS ONLY)
+🔥 DEPTH ANALYZER: ❌
+🔥🔥 CHAIN OBSERVER: ❌ (PATTERN DETECTOR)
+🔥🔥🔥 HEATMAP: ✅ ACTIVE (120min) (OPPORTUNITY LEARNING)
+🔥🔥🔥🔥 LIQUIDITY ENGINE: ❌ (SMART MONEY)
+🔥🔥🔥🔥🔥 GRAVITY ENGINE: ❌ (STRIKE ATTRACTION)
+🔥🔥🔥🔥🔥🔥 INSTRUMENT RESOLVER: ✅ ACTIVE (MASTER DATA)
+🔥🔥🔥🔥🔥🔥🔥 EXPIRY SELECTOR: ❌ (AI-POWERED)
+🔥🔥🔥🔥🔥🔥🔥🔥 EXPIRY INTELLIGENCE: ❌ (PRO-DESK AI)
+⚡ ULTRA FAST CHAIN FETCHER: Will init with adapter (FETCHER ROLE) - NOW 11 STRIKES
+   Expiry Governor: ✅
+   Capital Protection: MIN EDGE 0.35
+====================================================================================================
+📐 ARCHITECTURE: Master CSV → Resolver → Adapter → Fetcher(11 strikes) → Observer → Liquidity → Gravity → Gamma → Heatmap → ExpirySelector → ExpiryIntelligence → MoneyBrain → Strategy → Trade
+🔥 FINAL SYSTEM INTELLIGENCE - ALL 9 ENGINES INTEGRATED (INCLUDING PRO-DESK AI)
+====================================================================================================
+✅ Scan engine created with context
+   ⚡ ChainCache initialized with 3s TTL
+   ⚡ StrikeWindowGenerator initialized (WINDOW_SIZE=5 → 11 strikes)
+   ⚡ UltraFastChainFetcher initialized (FETCHER ROLE)
+   🔥🔥🔥 ULTRA FAST CHAIN FETCHER INITIALIZED (11 STRIKES)
+   ✅ Fetcher ready for 5 index symbols
+   ✅ Fetcher ready for commodities
+   ✅ Live adapter set - ✅ LOGGED IN
+   🔥 Chain fetcher status: READY
+   ✅ Live adapter passed to scan_engine via set_live_adapter()
+
+📋 STEP 13: Initializing Risk & Safety...
+✅ Phase-5: Risk & Safety systems loaded
+
+📋 STEP 14: Initializing Legacy Lifecycle...
+✅ Paper Broker connected
+
+============================================================
+🔗 PHASE-5 STEP-3: ActivePositionTracker INITIALIZED
+============================================================
+🎯 PURPOSE: Track live positions for execution lock
+🔒 BEHAVIOR: Positions > 0 → Execution Lock Active
+📊 OUTPUT: Structured position data for lifecycle management
+============================================================
+✅ NO MOCK POSITIONS - Will track only real positions
+============================================================
+✅ PHASE-5 STEP-3: TradeLifecycleIntelligence initialized
+✅ Phase-5: Legacy Lifecycle Intelligence initialized
+
+📋 STEP 15: Initializing Expiry Intelligence...
+⚠️ ExpiryStrikeAI not available - using basic expiry selection
+================================================================================
+📊 SCANLOOP STATUS:
+   • CENTRAL MANAGERS: ✅ CONNECTED
+   • Master Orchestrator: ✅ CONNECTED
+   • Trade Journal: ✅ ACTIVE
+   • Performance Tracker: ✅ ACTIVE
+   • LiveTickCache: ✅ NOT AVAILABLE
+   • Kotak Neo Adapter: ✅ INITIALIZED
+   • GAMMA ENGINE: ✅ NOT AVAILABLE
+   • STRIKE SELECTOR: ✅ NOT AVAILABLE
+   • EXPIRY INTELLIGENCE: ✅ NOT AVAILABLE (PRO-DESK)
+   • Paper Broker: ✅ CONNECTED
+   • Paper Mode: ✅ ACTIVE
+   • LIVE Mode: 🟢 SAFE
+   • SCAN INTERVAL: ⚡ 2 second(s) (OPTIMIZED)
+   • PARALLEL SCAN: ⚡⚡ 6x WORKERS (ULTRA FAST)
+   • CHAIN CACHE: ✅ 10s TTL (AUTO-CLEANUP)
+   • CHAIN LOADING: 🔄 ROUND ROBIN (1 per scan)
+   • TRAP ZONE SAFETY: ✅ 9:15-9:25 BLOCKED
+================================================================================
+
+📋 Setting live adapter in ScanLoop...
+
+📋 Setting live adapter in ScanLoop...
+   ✅ Login state from adapter: LOGGED IN
+   ⚠️ Adapter missing get_option_quote or fetcher already exists
+   ✅ Live adapter set - ✅ LOGGED IN
+   🔥 Chain fetcher status: READY
+   ✅ Live adapter set in ScanEngine
+   ✅ Live adapter set in ChainFetcher
+   ✅ Live adapter stored in ScanLoop - LOGGED IN
+   ✅ Live adapter set in ScanLoop - LOGGED IN
+   ⚡ ChainCache initialized with 3s TTL
+   ⚡ StrikeWindowGenerator initialized (WINDOW_SIZE=5 → 11 strikes)
+   ⚡ UltraFastChainFetcher initialized (FETCHER ROLE)
+   🔥🔥🔥 ULTRA FAST CHAIN FETCHER INITIALIZED (11 STRIKES)
+   ✅ Fetcher ready for 5 index symbols
+   ✅ Fetcher ready for commodities
+   ✅ Live adapter set - ✅ LOGGED IN
+   🔥 Chain fetcher status: READY
+   ✅ Live adapter set in ScanEngine
+
+================================================================================
+📊 PHASE-5 INTEGRATION STATUS:
+================================================================================
+   • CENTRAL MANAGERS: ✅ CONNECTED
+   • Master Orchestrator: ✅ CONNECTED
+   • Core Components:
+      - Trade Journal: ✅ ACTIVE
+      - Performance Tracker: ✅ ACTIVE
+   • 3️⃣ WIRING Pre-market: ✅ ACTIVE
+   • MONEY BRAIN: ✅ ACTIVE
+   • STEP-1 Wiring: ✅ COMPLETE
+   • STEP-2 Risk Sizing: ✅ ACTIVE
+   • STEP-3 Lifecycle: ✅ ACTIVE
+   • STEP-3 Execution Lock: ✅ ACTIVE
+   • STEP-4 Portfolio Gov: ✅ ACTIVE
+   • STEP-5 Regime+Correlation: ✅ ACTIVE
+   • STEP-6 Event+Expiry: ✅ ACTIVE
+   • Kotak Neo Adapter: ✅ LOGGED IN
+   • NSE Fetcher: ✅ AVAILABLE
+   • Scan Engine: ✅ CREATED
+   • Paper Broker: ✅ CONNECTED
+   • Paper Mode: ✅ ACTIVE
+   • LIVE Mode: 🟢 SAFE
+================================================================================
+
+✅ Continuous Scan Loop initialized
+📊 Mode: PAPER (Live scanning, simulated execution)
+🛡️ Safety: All governors active (no-trade, silence-mode, safety-gate)
+⏰ Current time: 11:56
+🛡️ Safety Monitor started
+
+================================================================================
+✅ PHASE-6 IMPLEMENTATION STATUS
+================================================================================
+   Mode error                🔧 FIXED
+   Continuous scan           🔁 ACTIVE
+   Paper broker              ✅ USED
+   Central managers          ✅ ACTIVE
+   Groq / ChatGPT            🧠 EXPLAIN ONLY
+   Capital safety            🔒 LOCKED
+   No-trade governor         ✅ ACTIVE
+   Silence mode              ✅ ACTIVE
+   Safety gate               ✅ ACTIVE
+   Performance tracker       ✅ VIA MASTER ORCHESTRATOR
+   Mock trade                🚫 DISABLED
+   DeepSeek algorithms       ✅ LOADED
+
+🛡️ SAFETY GUARANTEES:
+   ❌ No over-trading
+   ❌ No expiry-day stupidity
+   ❌ No holiday distortion trades
+   ✅ Scan runs ALWAYS
+   ✅ Trade only when edge survives ALL filters
+   ✅ NO MOCK TRADES - Pure live scanning
+
+📌 This loop does not bypass:
+   • no_trade_governor
+   • silence_mode_controller
+   • execution_safety_gate
+================================================================================
+
+================================================================================
+🚀 NSE OPTIONS FOCUS MODE ACTIVATED
+================================================================================
+   ✅ Mock trade disabled
+   ✅ Continuous scan running with REAL market data
+   🎯 FOCUS: NIFTY, BANKNIFTY, FINNIFTY Options ONLY
+   ❌ Commodities (GOLD/SILVER/CRUDE) DISABLED
+   ✅ System ready for 9:15 AM market open
+   ✅ Edge threshold: 0.48 (INDEX OPTIONS)
+   ✅ Scan interval: 5 seconds
+================================================================================
+
+
+🚀 Starting Continuous Scan Loop...
+📌 Mode: PAPER (Live market scanning)
+🎯 FOCUS: NSE/BSE Options ONLY (Commodities DISABLED)
+⚠️ Press Ctrl+C to stop
+
+
+📊 Scan #1 - 11:57:34
+
+📊 Updating existing positions...
+   📈 No open positions
+
+📅 WEEKEND MODE - MARKETS CLOSED
+   Status: NO_TRADE
+   Decision: WEEKEND
+   Edge: 0.000
+
+📊 Scan #2 - 11:57:39
+
+📊 Updating existing positions...
+   📈 No open positions
+
+📅 WEEKEND MODE - MARKETS CLOSED
+   Status: NO_TRADE
+   Decision: WEEKEND
+   Edge: 0.000
+
+📊 Scan #3 - 11:57:44
+
+📊 Updating existing positions...
+   📈 No open positions
+
+📅 WEEKEND MODE - MARKETS CLOSED
+   Status: NO_TRADE
+   Decision: WEEKEND
+   Edge: 0.000
+
+📊 Scan #4 - 11:57:49
+
+📊 Updating existing positions...
+   📈 No open positions
+
+📅 WEEKEND MODE - MARKETS CLOSED
+   Status: NO_TRADE
+   Decision: WEEKEND
+   Edge: 0.000
+
+📊 Scan #5 - 11:57:54
+
+📊 Updating existing positions...
+   📈 No open positions
+
+📅 WEEKEND MODE - MARKETS CLOSED
+   Status: NO_TRADE
+   Decision: WEEKEND
+   Edge: 0.000
+
+📊 Scan #6 - 11:57:59
+
+📊 Updating existing positions...
+   📈 No open positions
+
+📅 WEEKEND MODE - MARKETS CLOSED
+   Status: NO_TRADE
+   Decision: WEEKEND
+   Edge: 0.000
+
+📊 Scan #7 - 11:58:04
+
+📊 Updating existing positions...
+   📈 No open positions
+
+📅 WEEKEND MODE - MARKETS CLOSED
+   Status: NO_TRADE
+   Decision: WEEKEND
+   Edge: 0.000
+
+📊 Scan #8 - 11:58:09
+
+📊 Updating existing positions...
+   📈 No open positions
+
+📅 WEEKEND MODE - MARKETS CLOSED
+   Status: NO_TRADE
+   Decision: WEEKEND
+   Edge: 0.000
+
+📊 Scan #9 - 11:58:14
+
+📊 Updating existing positions...
+   📈 No open positions

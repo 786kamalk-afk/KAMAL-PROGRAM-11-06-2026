@@ -1,0 +1,88 @@
+2026-01-01 10:23:38,033 - root - INFO - FusionLogger initialized at logs\fusion
+2026-01-01 11:51:07,588 - root - INFO - FusionLogger initialized at logs\fusion
+2026-01-01 12:14:54,498 - root - INFO - FusionLogger initialized at logs\fusion
+2026-01-01 17:28:20,611 - root - INFO - FusionLogger initialized at logs\fusion
+2026-01-01 20:45:25,940 - root - INFO - FusionLogger initialized at logs\fusion
+2026-01-19 19:12:11,691 - root - INFO - FusionLogger initialized at logs\fusion
+2026-01-19 19:46:23,844 - root - INFO - FusionLogger initialized at logs\fusion
+2026-01-19 20:43:58,944 - root - INFO - FusionLogger initialized at logs\fusion
+2026-01-19 20:57:45,347 - root - INFO - FusionLogger initialized at logs\fusion
+2026-01-19 21:13:42,085 - root - INFO - FusionLogger initialized at logs\fusion
+2026-01-19 21:26:28,757 - root - INFO - FusionLogger initialized at logs\fusion
+2026-01-19 21:38:16,998 - root - INFO - FusionLogger initialized at logs\fusion
+2026-01-20 09:45:14,326 - root - INFO - FusionLogger initialized at logs\fusion
+2026-01-20 17:55:40,297 - root - INFO - FusionLogger initialized at logs\fusion
+2026-01-21 20:02:31,041 - root - INFO - FusionLogger initialized at logs\fusion
+2026-01-22 09:26:03,761 - root - INFO - FusionLogger initialized at logs\fusion
+2026-01-22 10:30:30,255 - root - INFO - FusionLogger initialized at logs\fusion
+2026-01-22 12:20:37,078 - root - INFO - FusionLogger initialized at logs\fusion
+2026-01-22 12:22:10,039 - root - INFO - FusionLogger initialized at logs\fusion
+2026-01-22 12:38:57,475 - root - INFO - FusionLogger initialized at logs\fusion
+2026-01-22 13:17:27,616 - root - INFO - FusionLogger initialized at logs\fusion
+2026-01-22 13:21:53,126 - root - INFO - FusionLogger initialized at logs\fusion
+2026-01-22 13:26:25,243 - root - INFO - FusionLogger initialized at logs\fusion
+2026-01-22 13:28:39,298 - root - INFO - FusionLogger initialized at logs\fusion
+2026-01-22 13:32:36,398 - root - INFO - FusionLogger initialized at logs\fusion
+2026-01-22 13:40:39,051 - root - INFO - FusionLogger initialized at logs\fusion
+2026-01-22 14:02:17,080 - root - INFO - FusionLogger initialized at logs\fusion
+2026-01-22 14:11:37,031 - root - INFO - FusionLogger initialized at logs\fusion
+2026-01-22 14:27:19,263 - root - INFO - FusionLogger initialized at logs\fusion
+2026-01-22 14:34:11,861 - root - INFO - FusionLogger initialized at logs\fusion
+2026-01-22 15:02:44,569 - root - INFO - FusionLogger initialized at logs\fusion
+2026-01-22 18:17:43,453 - root - INFO - FusionLogger initialized at logs\fusion
+2026-01-29 21:09:44,144 - root - INFO - FusionLogger initialized at logs\fusion
+2026-01-29 21:13:51,420 - root - INFO - FusionLogger initialized at logs\fusion
+2026-01-29 21:31:29,802 - root - INFO - FusionLogger initialized at logs\fusion
+2026-01-30 17:13:26,517 - root - INFO - FusionLogger initialized at logs\fusion
+2026-01-30 18:11:28,009 - root - INFO - FusionLogger initialized at logs\fusion
+2026-01-30 18:13:46,209 - root - INFO - FusionLogger initialized at logs\fusion
+2026-01-30 18:23:58,930 - root - INFO - FusionLogger initialized at logs\fusion
+2026-01-30 18:27:16,061 - root - INFO - FusionLogger initialized at logs\fusion
+2026-01-30 18:39:13,213 - root - INFO - FusionLogger initialized at logs\fusion
+2026-01-30 20:59:42,024 - root - INFO - FusionLogger initialized at logs\fusion
+2026-02-02 19:29:05,476 - root - INFO - FusionLogger initialized at logs\fusion
+2026-02-02 19:50:15,904 - root - INFO - FusionLogger initialized at logs\fusion
+2026-02-02 19:55:42,301 - root - INFO - FusionLogger initialized at logs\fusion
+2026-02-02 21:14:46,015 - root - INFO - FusionLogger initialized at logs\fusion
+2026-02-04 11:19:07,052 - root - INFO - FusionLogger initialized at logs\fusion
+2026-02-06 20:04:40,355 - root - INFO - FusionLogger initialized at logs\fusion
+2026-02-12 17:02:16,762 - root - INFO - FusionLogger initialized at logs\fusion
+2026-02-12 17:48:51,067 - root - INFO - FusionLogger initialized at logs\fusion
+2026-02-12 17:57:49,982 - root - INFO - FusionLogger initialized at logs\fusion
+2026-02-12 18:00:14,917 - root - INFO - FusionLogger initialized at logs\fusion
+2026-02-12 18:13:33,853 - root - INFO - FusionLogger initialized at logs\fusion
+2026-02-13 20:39:10,612 - root - INFO - FusionLogger initialized at logs\fusion
+2026-02-14 11:54:34,175 - root - INFO - FusionLogger initialized at logs\fusion
+2026-02-16 15:53:13,308 - root - INFO - FusionLogger initialized at logs\fusion
+2026-02-16 16:10:09,035 - root - INFO - FusionLogger initialized at logs\fusion
+2026-03-10 19:25:20,999 - root - INFO - FusionLogger initialized at logs\fusion
+2026-03-10 19:25:21,451 - src.ai.intelligence.risk.execution_safety_gate - INFO -    Max Risk per Trade: 2.0%
+2026-03-10 19:25:21,453 - src.ai.intelligence.risk.execution_safety_gate - INFO -    Max Portfolio Risk: 10.0%
+2026-03-10 21:26:04,282 - root - INFO - FusionLogger initialized at logs\fusion
+2026-03-10 21:26:04,476 - src.ai.intelligence.risk.execution_safety_gate - INFO -    Max Risk per Trade: 2.0%
+2026-03-10 21:26:04,476 - src.ai.intelligence.risk.execution_safety_gate - INFO -    Max Portfolio Risk: 10.0%
+2026-03-10 21:35:18,933 - root - INFO - FusionLogger initialized at logs\fusion
+2026-03-10 21:35:19,113 - src.ai.intelligence.risk.execution_safety_gate - INFO -    Max Risk per Trade: 2.0%
+2026-03-10 21:35:19,114 - src.ai.intelligence.risk.execution_safety_gate - INFO -    Max Portfolio Risk: 10.0%
+2026-03-10 21:59:43,953 - root - INFO - FusionLogger initialized at logs\fusion
+2026-03-10 21:59:44,154 - src.ai.intelligence.risk.execution_safety_gate - INFO -    Max Risk per Trade: 2.0%
+2026-03-10 21:59:44,155 - src.ai.intelligence.risk.execution_safety_gate - INFO -    Max Portfolio Risk: 10.0%
+2026-03-10 21:59:44,481 - src.ai.intelligence.risk.execution_safety_gate - INFO -    Max Risk per Trade: 2.0%
+2026-03-10 21:59:44,481 - src.ai.intelligence.risk.execution_safety_gate - INFO -    Max Portfolio Risk: 10.0%
+2026-03-10 21:59:49,583 - KotakNeo - INFO - Logging in...
+2026-03-10 22:05:10,318 - root - INFO - FusionLogger initialized at logs\fusion
+2026-03-10 22:05:10,560 - src.ai.intelligence.risk.execution_safety_gate - INFO -    Max Risk per Trade: 2.0%
+2026-03-10 22:05:10,565 - src.ai.intelligence.risk.execution_safety_gate - INFO -    Max Portfolio Risk: 10.0%
+2026-03-10 22:05:10,872 - src.ai.intelligence.risk.execution_safety_gate - INFO -    Max Risk per Trade: 2.0%
+2026-03-10 22:05:10,873 - src.ai.intelligence.risk.execution_safety_gate - INFO -    Max Portfolio Risk: 10.0%
+2026-03-10 22:05:16,059 - KotakNeo - INFO - Logging in...
+2026-03-10 22:12:38,430 - root - INFO - FusionLogger initialized at logs\fusion
+2026-03-10 22:12:38,522 - src.ai.intelligence.risk.execution_safety_gate - INFO -    Max Risk per Trade: 2.0%
+2026-03-10 22:12:38,523 - src.ai.intelligence.risk.execution_safety_gate - INFO -    Max Portfolio Risk: 10.0%
+2026-03-10 22:12:38,554 - src.ai.intelligence.risk.execution_safety_gate - INFO -    Max Risk per Trade: 2.0%
+2026-03-10 22:12:38,554 - src.ai.intelligence.risk.execution_safety_gate - INFO -    Max Portfolio Risk: 10.0%
+2026-03-10 22:12:43,461 - KotakNeo - INFO - Logging in...
+2026-03-10 22:12:44,075 - KotakNeo - INFO - Login successful! Welcome: KAMAL
+2026-03-10 22:12:45,138 - KotakNeo - INFO - Loaded master from cache: 100419 instruments
+2026-03-10 22:12:45,138 - KotakNeo - INFO -    Master data already loaded for nse_fo: 100419 instruments
+2026-03-10 22:12:46,278 - KotakNeo - INFO - Loaded master from cache: 100419 instruments

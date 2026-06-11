@@ -1,0 +1,1736 @@
+audit_lifecycle.py:1:from pathlib import Path
+core\engine.py:2:    from core.orchestrator import Orchestrator
+core\orchestrator.py:4:        from src.ai.intelligence.runtime.scan_loop import ScanLoop
+full_chain_correct.py:20:    from src.ai.execution.kotak_neo_adapter import KotakNeoTerminal
+RUN.py:1:from core.engine import run_engine
+RUN_AI_TERMINAL.py:4:from PySide6.QtWidgets import QApplication
+RUN_AI_TERMINAL.py:5:from src.ai.app.ui.main_terminal import MainTerminal
+RUN_AI_TERMINAL.py:6:from src.ai.app.ui.theme import NEXT_ZEN_THEME
+RUN_AI_TERMINAL.py:7:from src.ai.app.core.state_sync import state_sync
+RUN_AI_TERMINAL.py:8:from src.ai.app.core.runtime_bridge import runtime_bridge
+RUN_AI_TERMINAL.py:20:        from src.ai.intelligence.runtime.scan_loop import ScanLoop
+RUN_SHARPE_AI_MAIN.py:28:    from trading_config import (
+RUN_SHARPE_AI_MAIN.py:83:from datetime import datetime as dt
+RUN_SHARPE_AI_MAIN.py:84:from datetime import timedelta
+RUN_SHARPE_AI_MAIN.py:85:from typing import Dict, Any, List, Optional, Tuple
+RUN_SHARPE_AI_MAIN.py:86:from collections import defaultdict
+RUN_SHARPE_AI_MAIN.py:92:    from src.ai.app.core.event_bus import event_bus
+RUN_SHARPE_AI_MAIN.py:93:    from src.ai.app.core.events import POSITION_REDUCED
+RUN_SHARPE_AI_MAIN.py:99:    print("✅ Event bus listener attached for POSITION_REDUCED (src.ai.app.core)")
+RUN_SHARPE_AI_MAIN.py:102:    print("   (Event bus will still work from scan_loop if available)")
+RUN_SHARPE_AI_MAIN.py:108:    from src.ai.app.core.state_sync import state_sync
+RUN_SHARPE_AI_MAIN.py:117:    from src.ai.execution.market_session_manager import market_session
+RUN_SHARPE_AI_MAIN.py:118:    from src.ai.execution.holiday_event_distortion import distortion_engine
+RUN_SHARPE_AI_MAIN.py:146:    from src.ai.algorithms.deepseek.deepseek_algorithms import DeepSeekTechnicalAnalyzer, DeepSeekMarketIntelligence, DeepSeekRiskManager, QuantumTradingEngine
+RUN_SHARPE_AI_MAIN.py:174:        from ai.intelligence.system_guardian.engine.system_guardian_core import SystemGuardian
+RUN_SHARPE_AI_MAIN.py:175:        print("✅ SystemGuardian loaded from: ai.intelligence.system_guardian.engine.system_guardian_core")
+RUN_SHARPE_AI_MAIN.py:178:            from system_guardian.system_guardian_core import SystemGuardian
+RUN_SHARPE_AI_MAIN.py:179:            print("✅ SystemGuardian loaded from: system_guardian.system_guardian_core")
+RUN_SHARPE_AI_MAIN.py:234:    "src.ai.algorithms.deepseek.deepseek_algorithms",
+RUN_SHARPE_AI_MAIN.py:235:    "src.ai.lstm_models.adaptive_lstm",
+RUN_SHARPE_AI_MAIN.py:236:    "src.ai.lstm_models.base_lstm",
+RUN_SHARPE_AI_MAIN.py:237:    "src.ai.fusion_engine.trading_engine",
+RUN_SHARPE_AI_MAIN.py:238:    "src.ai.fusion_engine.confidence_calculator",
+RUN_SHARPE_AI_MAIN.py:239:    "src.ai.fusion_engine.weight_optimizer",
+RUN_SHARPE_AI_MAIN.py:240:    "src.ai.fusion_engine.voting_system",
+RUN_SHARPE_AI_MAIN.py:241:    "src.ai.quantum.quantum_core",
+RUN_SHARPE_AI_MAIN.py:242:    "src.ai.quantum.market_scanner",
+RUN_SHARPE_AI_MAIN.py:243:    "src.ai.zen.zen_decision_engine",
+RUN_SHARPE_AI_MAIN.py:245:    "src.ai.alert_engine.alert_engine"
+RUN_SHARPE_AI_MAIN.py:252:    from src.ai.intelligence.runtime.scan_loop import ScanLoop, AsyncScanLoop
+RUN_SHARPE_AI_MAIN.py:257:        from src.ai.intelligence.context.context_builder import ContextBuilder
+RUN_SHARPE_AI_MAIN.py:271:    from src.ai.intelligence.money_memory.market_memory import MarketMemory
+RUN_SHARPE_AI_MAIN.py:272:    from src.ai.intelligence.money_memory.self_improvement_controller import SelfImprovementController
+RUN_SHARPE_AI_MAIN.py:273:    from src.ai.intelligence.money_memory.confidence_evolution_engine import ConfidenceEvolutionEngine
+RUN_SHARPE_AI_MAIN.py:274:    from src.ai.intelligence.money_memory.pattern_recognition_brain import PatternRecognitionBrain
+RUN_SHARPE_AI_MAIN.py:275:    from src.ai.intelligence.money_memory.trade_journal import TradeJournal
+RUN_SHARPE_AI_MAIN.py:276:    from src.ai.intelligence.money_memory.performance_tracker import PerformanceTracker
+RUN_SHARPE_AI_MAIN.py:277:    from src.ai.intelligence.money_memory.confidence_calibrator import ConfidenceCalibrator
+RUN_SHARPE_AI_MAIN.py:289:    from src.ai.intelligence.planning.planning_engine import PlanningEngine
+RUN_SHARPE_AI_MAIN.py:290:    from src.ai.intelligence.planning.planning_chat import PlanningChat
+RUN_SHARPE_AI_MAIN.py:291:    from src.ai.intelligence.planning.next_day_planner import NextDayPlanner
+RUN_SHARPE_AI_MAIN.py:292:    from src.ai.intelligence.planning.learning_report_generator import LearningReportGenerator
+RUN_SHARPE_AI_MAIN.py:303:    from src.ai.intelligence.money_brain.master_money_orchestrator import MasterMoneyOrchestrator, get_master_orchestrator
+RUN_SHARPE_AI_MAIN.py:314:    from src.ai.intelligence.risk.risk_sizing_engine import RiskSizingEngine
+RUN_SHARPE_AI_MAIN.py:315:    from src.ai.intelligence.risk.execution_safety_gate import ExecutionSafetyGate
+RUN_SHARPE_AI_MAIN.py:316:    from src.ai.intelligence.risk.correlation_engine import CorrelationEngine
+RUN_SHARPE_AI_MAIN.py:317:    from src.ai.intelligence.risk.regime_governor import RegimeGovernor
+RUN_SHARPE_AI_MAIN.py:318:    from src.ai.intelligence.risk.event_risk_governor import EventRiskGovernor
+RUN_SHARPE_AI_MAIN.py:319:    from src.ai.intelligence.risk.expiry_governor import ExpiryGovernor
+RUN_SHARPE_AI_MAIN.py:320:    from src.ai.intelligence.risk.portfolio_manager import PortfolioManager
+RUN_SHARPE_AI_MAIN.py:321:    from src.ai.intelligence.risk.active_position_tracker import ActivePositionTracker
+RUN_SHARPE_AI_MAIN.py:322:    from src.ai.intelligence.risk.trade_lifecycle_intelligence import TradeLifecycleIntelligence
+RUN_SHARPE_AI_MAIN.py:333:    from src.ai.execution.kotak_neo_adapter import KotakNeoTerminal
+RUN_SHARPE_AI_MAIN.py:344:    from src.ai.execution.paper_broker import PaperBroker
+RUN_SHARPE_AI_MAIN.py:355:    from src.data_sources.nse_fetcher import NSEFetcher
+RUN_SHARPE_AI_MAIN.py:372:                    print(f"✅ Loaded: {name} from {module_path}")
+RUN_SHARPE_AI_MAIN.py:425:        # STEP 0: CHECK MARKET STATUS FROM CENTRAL MANAGER
+RUN_SHARPE_AI_MAIN.py:427:        print(f"\n📋 STEP 0: Getting market status from central manager...")
+RUN_SHARPE_AI_MAIN.py:490:                    print("✅ Using PerformanceTracker from Master Orchestrator (SINGLE INSTANCE)")
+RUN_SHARPE_AI_MAIN.py:492:                    print("✅ Using TradeJournal from Master Orchestrator (SINGLE INSTANCE)")
+RUN_SHARPE_AI_MAIN.py:514:            from src.ai.intelligence.options.options_strike_selector import strike_selector
+RUN_SHARPE_AI_MAIN.py:527:            from src.ai.execution.kotak_neo_adapter import KotakNeoTerminal
+RUN_SHARPE_AI_MAIN.py:572:                from src.ai.intelligence.wiring.wiring_connector import WiringConnector
+RUN_SHARPE_AI_MAIN.py:602:            from src.ai.intelligence.ui.ui_signal_bridge import UISignalBridge
+RUN_SHARPE_AI_MAIN.py:628:                    from src.ai.intelligence.live.silence_mode_controller import SilenceModeController
+RUN_SHARPE_AI_MAIN.py:710:            from src.ai.intelligence.context.context_builder import ContextBuilder
+src\ai\adapters\llm_adapter.py:6:from datetime import datetime
+src\ai\adapters\llm_adapter.py:12:from typing import Dict, Any, Optional
+src\ai\adapters\llm_adapter.py:13:from loguru import logger
+src\ai\adapters\llm_adapter.py:37:                from openai import OpenAI
+src\ai\adapters\__init__.py:6:from datetime import datetime
+src\ai\adapters\__init__.py:15:from src import GroqAdapter
+src\ai\adapters\__init__.py:16:from src import LLMAdapter
+src\ai\alert_engine\alert_engine.py:14:from email.mime.text import MIMEText
+src\ai\alert_engine\alert_engine.py:15:from email.mime.multipart import MIMEMultipart
+src\ai\alert_engine\alert_engine.py:16:from datetime import datetime
+src\ai\alert_engine\alert_engine.py:17:from typing import Any, Dict, List, Optional, Tuple, Union
+src\ai\alert_engine\__init__.py:11:from datetime import datetime
+src\ai\alert_engine\__init__.py:21:from src.ai.alert_engine.alert_engine import QuantumAlertEngine
+src\ai\algorithms\deepseek\deepseek_algorithms.py:15:from datetime import datetime, timedelta
+src\ai\algorithms\deepseek\deepseek_algorithms.py:16:from typing import Dict, List, Tuple, Optional
+src\ai\algorithms\deepseek\deepseek_algorithms.py:540:        # Distance from moving averages
+src\ai\algorithms\deepseek\deepseek_algorithms.py:959:        """Generate unified trading signal from all indicators"""
+src\ai\algorithms\deepseek\deepseek_algorithms.py:1258:        max_drawdown = self._calculate_max_drawdown_from_returns(returns_array)
+src\ai\algorithms\deepseek\deepseek_algorithms.py:1393:            recovery_from_trough = (recovery_price - prices[max_dd_end]) / prices[max_dd_end]
+src\ai\algorithms\deepseek\deepseek_algorithms.py:1394:            recovery_percentage = recovery_from_trough * 100
+src\ai\algorithms\deepseek\deepseek_algorithms.py:1512:    def _calculate_max_drawdown_from_returns(self, returns):
+src\ai\algorithms\deepseek\deepseek_algorithms.py:1513:        """Calculate max drawdown from returns series"""
+src\ai\algorithms\deepseek\deepseek_algorithms.py:1548:        Analyze overall market sentiment from multiple factors
+src\ai\algorithms\deepseek\deepseek_algorithms.py:1613:        """Analyze sentiment from technical indicators"""
+src\ai\algorithms\deepseek\deepseek_algorithms.py:1656:        """Analyze sentiment from price action"""
+src\ai\algorithms\deepseek\deepseek_algorithms.py:1695:        """Analyze sentiment from volume analysis"""
+src\ai\algorithms\deepseek\deepseek_integration.py:18:from typing import Dict, List, Any, Optional
+src\ai\algorithms\deepseek\deepseek_integration.py:20:from datetime import datetime
+src\ai\algorithms\deepseek\deepseek_integration.py:25:    from src.ai.algorithms.deepseek.deepseek_algorithms import (
+src\ai\algorithms\deepseek\deepseek_integration.py:174:        """Generate trade signal from technical analysis"""
+src\ai\algorithms\deepseek\deepseek_integration.py:225:        """Assess risk from technical analysis"""
+src\ai\algorithms\deepseek\deepseek_integration.py:485:        # Get position sizes from each model
+src\ai\algorithms\deepseek\deepseek_integration.py:594:            from src.ai.quantum.quantum_core import QuantumMarketSentiment
+src\ai\algorithms\deepseek\deepseek_integration.py:595:            from src.ai.zen.zen_decision_engine import ZenDecisionEngine
+src\ai\algorithms\deepseek\deepseek_integration.py:596:            from src.ai.fusion_engine.quantum_zen.quantum_zen_fuser import QuantumZenFusionEngine
+src\ai\algorithms\deepseek\deepseek_integration.py:611:            from src.ai.fusion_engine.groq_integration import GROQIntegration
+src\ai\algorithms\deepseek\deepseek_integration.py:619:            from src.ai.lstm_models.equity_lstm import EquityLSTM
+src\ai\algorithms\deepseek\deepseek_integration.py:794:        """Generate risk warnings from all analyses"""
+src\ai\algorithms\deepseek\technical_analysis.py:4:from datetime import datetime
+src\ai\algorithms\deepseek\technical_analysis.py:16:from typing import Dict, List, Tuple
+src\ai\algorithms\deepseek\technical_analysis.py:17:from scipy import stats, signal
+src\ai\algorithms\deepseek\technical_analysis.py:201:            "distance_from_middle": ((current_price - current_sma) / current_sma * 100) if current_sma != 0 else 0
+src\ai\algorithms\deepseek\technical_analysis.py:527:            return "HOLD", 0.5, "No clear signals from technical analysis"
+src\ai\algorithms\deepseek\technical_analysis.py:530:        from collections import Counter
+src\ai\algorithms\deepseek\__init__.py:6:from datetime import datetime
+src\ai\algorithms\deepseek\__init__.py:12:from src import * 
+src\ai\algorithms\deepseek\__init__.py:13:from src import * 
+src\ai\algorithms\deepseek\__init__.py:14:from src import * 
+src\ai\algorithms\pattern_recognition\quantum_pattern.py:20:from typing import Dict, List, Tuple, Optional, Any
+src\ai\algorithms\pattern_recognition\quantum_pattern.py:21:from scipy import stats, signal, fft
+src\ai\algorithms\pattern_recognition\quantum_pattern.py:23:from dataclasses import dataclass
+src\ai\algorithms\pattern_recognition\quantum_pattern.py:24:from enum import Enum
+src\ai\algorithms\pattern_recognition\quantum_pattern.py:25:from datetime import datetime
+src\ai\algorithms\pattern_recognition\quantum_pattern.py:365:        from scipy.signal import argrelextrema
+src\ai\algorithms\pattern_recognition\quantum_pattern.py:484:            from scipy.stats import linregress
+src\ai\algorithms\pattern_recognition\__init__.py:6:from datetime import datetime
+src\ai\algorithms\pattern_recognition\__init__.py:17:from src import (
+src\ai\algorithms\risk_management\__init__.py:1:# -*- coding: utf-8 -*-"""SHARP RISK MANAGEMENT v2.0 - REAL TRADING ALGORITHMSProfessional Position Sizing, Stop Loss, Portfolio Management"""import numpy as npfrom typing import Dict, List, Tuple, Optionalfrom scipy.stats import normimport warningswarnings.filterwarnings('ignore')class RealRiskAlgorithms:    """Real Trading Risk Algorithms - Ready for Production"""    def __init__(self, capital: float = 100000):        self.capital = capital        self.positions = []        self.trade_history = []        # Risk parameters        self.risk_params = {            'max_risk_per_trade': 0.02,    # 2% per trade            'max_portfolio_risk': 0.10,    # 10% total            'max_drawdown': 0.15,          # 15% max drawdown            'kelly_fraction': 0.5,         # Half-Kelly            'var_confidence': 0.95,        # 95% VaR            'stop_loss_methods': ['atr', 'support', 'volatility']        }        print(f"🚀 Real Risk Algorithms v2.0 | Capital: {capital:,.0f}")    # ========================    # 1. POSITION SIZING ALGOS    # ========================    def kelly_criterion(self, win_rate: float, avg_win: float, avg_loss: float) -> float:        """        Kelly Criterion: Optimal bet sizing        f* = (p * b - q) / b        where b = avg_win / avg_loss        """        if avg_loss == 0:          # ✅ FIX: == instead of =            return 0.0        b = avg_win / avg_loss        p = win_rate        q = 1 - p        kelly = (p * b - q) / b        return max(0.0, min(kelly, self.risk_params['kelly_fraction']))    def optimal_position_size(self,                             entry_price: float,                             stop_loss: float,                             target_price: float,                             win_probability: float = 0.6) -> Dict:   # ✅ -> Dict        """        Calculate optimal position size for options        """        # Ensure all inputs are floats        entry_price = float(entry_price)        stop_loss = float(stop_loss)        target_price = float(target_price)        win_probability = float(win_probability)        # Risk per unit        risk_per_lot = abs(entry_price - stop_loss)        reward_per_lot = abs(target_price - entry_price)        if risk_per_lot == 0:      # ✅ == instead of =            return {"error": "Invalid stop loss"}        # Win/loss ratio        win_loss_ratio = reward_per_lot / risk_per_lot        # Kelly fraction        kelly_f = self.kelly_criterion(win_probability, reward_per_lot, risk_per_lot)        # Risk amount        max_risk_amount = self.capital * self.risk_params['max_risk_per_trade']        risk_amount = max_risk_amount * kelly_f        # Quantity        quantity = int(risk_amount / risk_per_lot)        quantity = max(1, quantity)  # Minimum 1 lot        # Actual calculations        total_risk = quantity * risk_per_lot        total_reward = quantity * reward_per_lot        return {            "quantity": quantity,            "risk_per_lot": risk_per_lot,            "reward_per_lot": reward_per_lot,            "total_risk": total_risk,            "total_reward": total_reward,            "risk_reward_ratio": win_loss_ratio,            "kelly_fraction": kelly_f,            "risk_percentage": (total_risk / self.capital) * 100,            "max_loss_percentage": (total_risk / self.capital) * 100        }    # ========================    # 2. STOP LOSS ALGORITHMS    # ========================    def calculate_stop_loss(self,                           entry_price: float,                           option_type: str,                           current_volatility: float,                           method: str = 'volatility') -> float:      # ✅ -> float        """        Smart stop loss calculation - FIXED VERSION        """        try:            # Handle entry_price - ensure it's a float, not a sequence            if hasattr(entry_price, '__len__'):                # If it's an array/list, take the last value                if len(entry_price) > 0:                    entry_price = float(entry_price[-1])                elif hasattr(entry_price, '__getitem__') and len(entry_price) > 0:                    entry_price = float(entry_price[0])                else:                    entry_price = 0.0            elif hasattr(entry_price, 'item'):                # For numpy scalars                entry_price = float(entry_price.item())            else:                entry_price = float(entry_price)            # Handle option_type - ensure it's a string            if not isinstance(option_type, str):                option_type = str(option_type)            option_type = option_type.upper()            current_volatility = float(current_volatility)            # Calculate stop percentage based on method            if method == 'volatility':                # Volatility-based stop                if current_volatility < 0.15:  # Low volatility                    stop_percent = 0.15  # 15%                elif current_volatility < 0.30:  # Medium volatility                    stop_percent = 0.20  # 20%                else:  # High volatility                    stop_percent = 0.30  # 30%            elif method == 'atr':                # ATR-based stop (simplified)                stop_percent = current_volatility * 1.5            elif method == 'support':                # Support/resistance based                stop_percent = 0.25  # 25% default            else:                stop_percent = 0.20  # 20% default            # Calculate stop price            if option_type in ['CE', 'CALL']:                stop_price = entry_price * (1 - stop_percent)                # Don't allow stop loss more than 5% below entry                stop_price = max(stop_price, entry_price * 0.95)            else:  # PE, PUT                stop_price = entry_price * (1 + stop_percent)                # Don't allow stop loss more than 5% above entry                stop_price = min(stop_price, entry_price * 1.05)            # Round to nearest 0.05            stop_price = round(stop_price / 0.05) * 0.05            stop_price = max(0.05, stop_price)  # Minimum 0.05            return stop_price        except Exception as e:            print(f"⚠️ Error in calculate_stop_loss: {e}")            # Default fallback            if isinstance(option_type, str) and option_type.upper() in ['CE', 'CALL']:                return entry_price * 0.95            else:                return entry_price * 1.05    def calculate_target(self,                        entry_price: float,                        stop_loss: float,                        risk_reward_ratio: float = 2.0) -> float:     # ✅ -> float        """        Calculate target based on risk-reward ratio        """        try:            # Ensure both are floats            entry_price = float(entry_price)            stop_loss = float(stop_loss)            risk_reward_ratio = float(risk_reward_ratio)            # Calculate risk amount            risk_amount = abs(entry_price - stop_loss)            reward_amount = risk_amount * risk_reward_ratio            # Determine direction based on option type            # If stop_loss < entry_price, it's a CALL (stop below entry)            if stop_loss < entry_price:                  target = entry_price + reward_amount            else:  # For PUTs, stop_loss > entry_price                target = entry_price - reward_amount            # Round to nearest 0.05            target = round(target / 0.05) * 0.05            return target        except Exception as e:            print(f"⚠️ Error in calculate_target: {e}")            # Default fallback            return entry_price * 1.1  # 10% target    # ========================    # 3. PORTFOLIO MANAGEMENT    # ========================    def portfolio_risk_assessment(self, positions: List[Dict]) -> Dict:    # ✅ -> Dict        """        Assess overall portfolio risk        """        if not positions:            return {"total_risk": 0, "within_limits": True}        total_risk = sum(pos.get('risk_amount', 0) for pos in positions)        total_investment = sum(pos.get('investment', 0) for pos in positions)        total_positions = len(positions)        # Risk metrics        portfolio_risk_pct = (total_risk / self.capital) * 100        investment_pct = (total_investment / self.capital) * 100        # Check limits        within_limits = True        risk_flags = []        if portfolio_risk_pct > self.risk_params['max_portfolio_risk'] * 100:            risk_flags.append(f"Portfolio risk {portfolio_risk_pct:.1f}% > {self.risk_params['max_portfolio_risk']*100:.0f}% limit")            within_limits = False        if investment_pct > 50:  # More than 50% capital deployed            risk_flags.append(f"High capital utilization: {investment_pct:.1f}%")        if total_positions > 10:  # Too many positions            risk_flags.append(f"Too many positions: {total_positions}")        # Diversification score        option_types = [pos.get('option_type', '') for pos in positions]        unique_types = set(option_types)        diversification = len(unique_types) / max(total_positions, 1)        return {            "total_positions": total_positions,            "total_risk": total_risk,            "total_investment": total_investment,            "portfolio_risk_percentage": portfolio_risk_pct,            "investment_percentage": investment_pct,            "diversification_score": diversification,            "risk_flags": risk_flags,            "within_limits": within_limits,            "can_add_more_positions": within_limits and total_positions < 5        }    # ========================    # 4. MARGIN CALCULATION    # ========================    def calculate_margin(self,                        option_price: float,                        quantity: int,                        option_type: str,                        underlying_price: float) -> float:            # ✅ -> float        """        Calculate margin requirement for options        Simplified NSE/SEBI margin calculation        """        # Ensure option_price is float        option_price = float(option_price)        underlying_price = float(underlying_price)        # Lot sizes        if "BANKNIFTY" in str(option_type).upper():            lot_size = 15        elif "NIFTY" in str(option_type).upper():            lot_size = 50        else:            lot_size = 1  # Stock options        total_units = quantity * lot_size        # Premium margin        premium_margin = option_price * total_units        # Additional margin (SPAN + Exposure)        if str(option_type).upper() in ['CE', 'CALL']:            additional = premium_margin * 0.15  # 15% for calls        else:            additional = premium_margin * 0.20  # 20% for puts        # Volatility adjustment        volatility_adjustment = premium_margin * 0.10  # 10% for volatility        total_margin = premium_margin + additional + volatility_adjustment        return total_margin    # ========================    # 5. RISK ANALYTICS    # ========================    def calculate_var(self, returns: List[float], confidence: float = 0.95) -> Dict:    # ✅ -> Dict        """        Value at Risk calculation        """        if len(returns) < 20:            return {"var": 0, "es": 0, "confidence": confidence}        returns_array = np.array(returns)        # Historical VaR        var = -np.percentile(returns_array, (1 - confidence) * 100)        # Expected Shortfall (CVaR)        es = -np.mean(returns_array[returns_array <= -var])   # ✅ <= instead of =        # Convert to monetary value        var_amount = var * self.capital        es_amount = es * self.capital        return {            "var": var,            "var_amount": var_amount,            "expected_shortfall": es,            "es_amount": es_amount,            "confidence_level": confidence,            "data_points": len(returns)        }    def calculate_drawdown(self, equity_curve: List[float]) -> Dict:   # ✅ -> Dict        """        Calculate maximum drawdown        """        if len(equity_curve) < 2:            return {"max_drawdown": 0, "current_drawdown": 0}        equity = np.array(equity_curve)        peak = np.maximum.accumulate(equity)        drawdown = (peak - equity) / peak        max_dd = np.max(drawdown) * 100        current_dd = drawdown[-1] * 100        return {            "max_drawdown_percent": max_dd,            "current_drawdown_percent": current_dd,            "within_limit": max_dd < self.risk_params['max_drawdown'] * 100        }    # ========================    # 6. TRADE MANAGEMENT    # ========================    def add_position(self, position: Dict) -> bool:                    # ✅ -> bool        """        Add new position with risk checks        """        # Check portfolio limits        portfolio_check = self.portfolio_risk_assessment(self.positions)        if not portfolio_check['within_limits']:            print(f"❌ Cannot add position: Portfolio limits exceeded")            return False        if not portfolio_check['can_add_more_positions']:            print(f"❌ Cannot add position: Maximum positions reached")            return False        # Add position        self.positions.append(position)        self.trade_history.append({            'timestamp': np.datetime64('now'),            'action': 'ADD',            'position': position        })        print(f"✅ Position added: {position.get('symbol', 'Unknown')}")        return True    def close_position(self, symbol: str, exit_price: float) -> Dict:   # ✅ -> Dict        """        Close a position        """        for i, pos in enumerate(self.positions):            if pos.get('symbol') == symbol:                entry_price = pos.get('entry_price', 0)                quantity = pos.get('quantity', 0)                # Calculate P&L                pnl = (exit_price - entry_price) * quantity                pnl_percent = (exit_price / entry_price - 1) * 100 if entry_price > 0 else 0                # Remove position                closed_position = self.positions.pop(i)                # Record trade                self.trade_history.append({                    'timestamp': np.datetime64('now'),                    'action': 'CLOSE',                    'position': closed_position,                    'exit_price': exit_price,                    'pnl': pnl,                    'pnl_percent': pnl_percent                })                print(f"🔒 Position closed: {symbol}")                print(f"   P&L: {pnl:,.2f} ({pnl_percent:+.1f}%)")                return {                    "success": True,                    "symbol": symbol,                    "entry_price": entry_price,                    "exit_price": exit_price,                    "quantity": quantity,                    "pnl": pnl,                    "pnl_percent": pnl_percent                }        return {"success": False, "error": "Position not found"}    # ========================    # 7. UTILITY FUNCTIONS    # ========================    def get_portfolio_summary(self) -> Dict:                           # ✅ -> Dict        """        Get complete portfolio summary        """        portfolio_check = self.portfolio_risk_assessment(self.positions)        total_pnl = sum(trade.get('pnl', 0) for trade in self.trade_history if trade['action'] == 'CLOSE')        return {            "capital": self.capital,            "active_positions": len(self.positions),            "total_trades": len([t for t in self.trade_history if t['action'] == 'CLOSE']),            "total_pnl": total_pnl,            "pnl_percentage": (total_pnl / self.capital) * 100 if self.capital > 0 else 0,            "portfolio_risk": portfolio_check,            "positions": self.positions[:10],  # First 10 positions            "recent_trades": self.trade_history[-5:] if self.trade_history else []        }    # ========================    # 8. COMPATIBILITY METHODS    # ========================    def calculate_position(self, entry_price, stop_loss, target_price, win_rate):        """Compatibility method for main_integrated.py"""        return self.optimal_position_size(entry_price, stop_loss, target_price, win_rate)# ========================# TEST FUNCTIONS# ========================def test_real_risk_algorithms():    """Test the real risk algorithms"""    print("\n🧪 TESTING REAL RISK ALGORITHMS")    print("=" * 60)    # Initialize with 1,00,000    risk_mgr = RealRiskAlgorithms(capital=100000)    # Test 1: Position Sizing    print("\n1. 📊 POSITION SIZING TEST")    print("-" * 40)    position = risk_mgr.optimal_position_size(        entry_price=150.0,        stop_loss=120.0,        target_price=210.0,        win_probability=0.65    )    print(f"Entry: ₹150.00 | Stop: ₹120.00 | Target: ₹210.00")    print(f"Quantity: {position['quantity']} lots")    print(f"Risk: ₹{position['total_risk']:.2f}")    print(f"Reward: ₹{position['total_reward']:.2f}")    print(f"Risk/Reward: 1:{position['risk_reward_ratio']:.2f}")    print(f"Capital at Risk: {position['risk_percentage']:.1f}%")    # Test 2: Stop Loss Calculation    print("\n2. 🛑 STOP LOSS CALCULATION")    print("-" * 40)    stop_loss = risk_mgr.calculate_stop_loss(        entry_price=150.0,        option_type="CE",        current_volatility=0.22,        method="volatility"    )    target = risk_mgr.calculate_target(        entry_price=150.0,        stop_loss=stop_loss,        risk_reward_ratio=2.0    )    print(f"Entry: ₹150.00")    print(f"Stop Loss: ₹{stop_loss:.2f}")    print(f"Target: ₹{target:.2f}")    print(f"Risk: ₹{150 - stop_loss:.2f}")    print(f"Reward: ₹{target - 150:.2f}")    # Test 3: Portfolio Risk    print("\n3. 📈 PORTFOLIO RISK ASSESSMENT")    print("-" * 40)    sample_positions = [        {"symbol": "NIFTY_CE_22000", "risk_amount": 3000, "investment": 15000, "option_type": "CE"},        {"symbol": "BANKNIFTY_PE_48000", "risk_amount": 2500, "investment": 12500, "option_type": "PE"}    ]    portfolio_check = risk_mgr.portfolio_risk_assessment(sample_positions)    print(f"Positions: {portfolio_check['total_positions']}")    print(f"Total Risk: ₹{portfolio_check['total_risk']:.2f}")    print(f"Portfolio Risk: {portfolio_check['portfolio_risk_percentage']:.1f}%")    print(f"Diversification: {portfolio_check['diversification_score']:.2f}")    if portfolio_check['risk_flags']:        print(f"\n⚠️ RISK FLAGS:")        for flag in portfolio_check['risk_flags']:            print(f"   ⚠️ {flag}")    # Test 4: Margin Calculation    print("\n4. 💰 MARGIN CALCULATION")    print("-" * 40)    margin = risk_mgr.calculate_margin(        option_price=150.0,        quantity=10,        option_type="NIFTY_CE_22000",        underlying_price=22150.0    )    print(f"Option: NIFTY CE 22000")    print(f"Price: ₹150.00 | Quantity: 10 lots")    print(f"Margin Required: ₹{margin:,.2f}")    # Test 5: VaR Calculation    print("\n5. 📉 VALUE AT RISK (VaR)")    print("-" * 40)    # Generate sample returns    np.random.seed(42)    returns = np.random.normal(0.0005, 0.02, 100)  # 100 days    var_result = risk_mgr.calculate_var(returns.tolist(), confidence=0.95)    print(f"95% VaR: {var_result['var']*100:.2f}%")    print(f"VaR Amount: ₹{var_result['var_amount']:,.2f}")    print(f"Expected Shortfall: ₹{var_result['es_amount']:,.2f}")    print("\n" + "=" * 60)    print("✅ REAL RISK ALGORITHMS - READY FOR PRODUCTION")    print("=" * 60)    return risk_mgr# ========================# CONNECTION FUNCTIONS# ========================def connect_all_modules():    """Connect Risk Management with all other modules"""    connections = {}    # Connect with Pattern Recognition    try:        from src import QuantumPatternRecognizer        connections['pattern'] = QuantumPatternRecognizer()        print("✅ Connected: Pattern Recognition")    except Exception as e:        print(f"⚠️ Pattern Recognition: {e}")    # Connect with Quantum Module    try:        from src import QuantumAnalyzer        connections['quantum'] = QuantumAnalyzer()        print("✅ Connected: Quantum Module")    except Exception as e:        print(f"⚠️ Quantum Module: {e}")    # Connect with LSTM Models    try:        from src import LSTMPredictor        connections['lstm'] = LSTMPredictor()        print("✅ Connected: LSTM Models")    except Exception as e:        print(f"⚠️ LSTM Models: {e}")    # Connect with Zen Engine    try:        from src import ZenDecisionEngine        connections['zen'] = ZenDecisionEngine()        print("✅ Connected: Zen Engine")    except Exception as e:        print(f"⚠️ Zen Engine: {e}")    # Connect with Fusion Engine    try:        from src import FusionEngine        connections['fusion'] = FusionEngine()        print("✅ Connected: Fusion Engine")    except Exception as e:        print(f"⚠️ Fusion Engine: {e}")    return connectionsif __name__ == "__main__":    test_real_risk_algorithms()src\ai\algorithms\__init__.py:22:    from src import (
+src\ai\algorithms\__init__.py:44:            from datetime import datetime
+src\ai\algorithms\__init__.py:145:            from scipy import stats
+src\ai\algorithms\__init__.py:196:            from collections import Counter
+src\ai\algorithms\__init__.py:221:    from src import PatternRecognition
+src\ai\algorithms\__init__.py:230:    from src import RiskManagement
+src\ai\algorithms\__init__.py:239:    from src import TechnicalAnalysis
+src\ai\analyzer\core.py:7:from typing import Dict, List, Tuple
+src\ai\analyzer\core.py:8:from datetime import datetime
+src\ai\analyzer\core.py:12:from src.analyzer.models import IPOAnalysis, Recommendation
+src\ai\analyzer\core.py:13:from src.data_sources.fetcher import IPOMarketDataFetcher   # adjust if needed
+src\ai\analyzer\core.py:14:from sqlalchemy import create_engine
+src\ai\analyzer\core.py:15:from sqlalchemy.orm import sessionmaker
+src\ai\analyzer\core.py:40:    # (Your original code from lines ~662-1050)
+src\ai\analyzer\fetcher.py:12:Market data fetcher from all sources
+src\ai\analyzer\fetcher.py:15:from bs4 import BeautifulSoup
+src\ai\analyzer\fetcher.py:18:from concurrent.futures import ThreadPoolExecutor
+src\ai\analyzer\fetcher.py:19:from selenium import webdriver
+src\ai\analyzer\fetcher.py:20:from typing import Dict, List, Optional
+src\ai\analyzer\fetcher.py:21:from datetime import datetime
+src\ai\analyzer\fetcher.py:27:    """Fetches IPO data from various Indian market sources"""
+src\ai\analyzer\models.py:14:from dataclasses import dataclass, field
+src\ai\analyzer\models.py:15:from typing import Dict, List, Optional, Tuple
+src\ai\analyzer\models.py:16:from datetime import datetime
+src\ai\analyzer\models.py:17:from enum import Enum
+src\ai\app\core\app_state.py:1:from dataclasses import dataclass, field
+src\ai\app\core\app_state.py:2:from typing import Dict, List, Any
+src\ai\app\core\event_bus.py:1:from collections import defaultdict
+src\ai\app\core\runtime_bridge.py:7:from src.ai.app.core.event_bus import (
+src\ai\app\core\runtime_bridge.py:11:from src.ai.app.core.events import (
+src\ai\app\core\runtime_bridge.py:21:from src.ai.app.core.system_logger import (
+src\ai\app\core\runtime_bridge.py:25:from src.ai.app.core.app_state import (
+src\ai\app\core\runtime_bridge.py:334:        Returns a SNAPSHOT COPY of active positions from app_state.
+src\ai\app\core\runtime_bridge.py:335:        This prevents UI from accidentally mutating the live runtime state.
+src\ai\app\core\state_sync.py:1:from src.ai.app.core.event_bus import (
+src\ai\app\core\state_sync.py:5:from src.ai.app.core.events import (
+src\ai\app\core\state_sync.py:12:from src.ai.app.core.app_state import (
+src\ai\app\core\system_logger.py:1:from datetime import datetime
+src\ai\app\core\system_logger.py:3:from src.ai.app.core.app_state import (
+src\ai\app\ui\ai_feed_panel.py:1:from PySide6.QtWidgets import (
+src\ai\app\ui\ai_feed_panel.py:8:from PySide6.QtCore import QTimer
+src\ai\app\ui\ai_feed_panel.py:10:from src.ai.app.core.app_state import app_state
+src\ai\app\ui\live_event_feed.py:1:from PySide6.QtWidgets import (
+src\ai\app\ui\live_event_feed.py:8:from PySide6.QtCore import Qt, QTimer
+src\ai\app\ui\live_event_feed.py:10:from src.ai.app.core.app_state import app_state
+src\ai\app\ui\main_terminal.py:1:from PySide6.QtWidgets import (
+src\ai\app\ui\main_terminal.py:10:from PySide6.QtCore import Qt
+src\ai\app\ui\main_terminal.py:16:from src.ai.app.ui.runtime_status_bar import (
+src\ai\app\ui\main_terminal.py:20:from src.ai.app.ui.live_event_feed import (
+src\ai\app\ui\main_terminal.py:24:from src.ai.app.ui.positions_panel import (
+src\ai\app\ui\main_terminal.py:28:from src.ai.app.ui.ai_feed_panel import (
+src\ai\app\ui\main_terminal.py:32:from src.ai.app.ui.system_console_panel import (
+src\ai\app\ui\panels\layout.py:1:from ai.app.ui.panels.top_bar import top_bar
+src\ai\app\ui\panels\layout.py:2:from ai.app.ui.panels.watchlist import watchlist
+src\ai\app\ui\panels\layout.py:3:from ai.app.ui.panels.chart_panel import chart_panel
+src\ai\app\ui\panels\layout.py:7:from ai.app.ui.panels.ai_explain_panel import ai_explain_panel
+src\ai\app\ui\panels\layout.py:8:from ai.app.ui.panels.performance_stub import performance_stub
+src\ai\app\ui\panels\layout.py:9:from ai.app.ui.panels.performance_dashboard import performance_dashboard
+src\ai\app\ui\panels\ui_main.py:2:from ai.app.ui.layout import render_layout
+src\ai\app\ui\panels\ui_main.py:3:from ai.app.ui_orchestrator import UIOrchestrator
+src\ai\app\ui\positions_panel.py:1:from PySide6.QtWidgets import (
+src\ai\app\ui\positions_panel.py:8:from PySide6.QtCore import QTimer, Qt
+src\ai\app\ui\positions_panel.py:10:from src.ai.app.core.runtime_bridge import runtime_bridge   # ✅ single authority
+src\ai\app\ui\positions_panel.py:12:from src.ai.app.ui.position_card import PositionCard
+src\ai\app\ui\positions_panel.py:18:    Refreshes every second → recreates cards from fresh snapshot.
+src\ai\app\ui\positions_panel.py:72:        # ✅ Get a fresh snapshot from runtime bridge (copy inside bridge)
+src\ai\app\ui\positions_panel.py:87:        # Create new cards from snapshot data
+src\ai\app\ui\position_card.py:1:from PySide6.QtWidgets import (
+src\ai\app\ui\position_card.py:7:from PySide6.QtCore import Qt
+src\ai\app\ui\position_card.py:13:    No internal timer – all updates come from parent panel via full recreation.
+src\ai\app\ui\position_card.py:114:        # All updates happen by destroying and recreating cards from fresh datasrc\ai\app\ui\runtime_status_bar.py:1:from PySide6.QtWidgets import (
+src\ai\app\ui\runtime_status_bar.py:8:from PySide6.QtCore import Qt
+src\ai\app\ui\system_console_panel.py:1:from PySide6.QtWidgets import (
+src\ai\app\ui\system_console_panel.py:8:from PySide6.QtCore import (
+src\ai\app\ui\system_console_panel.py:13:from src.ai.app.core.app_state import (
+src\ai\broker\broker_execution_connector.py:8:from datetime import datetime
+src\ai\broker\broker_execution_connector.py:39:            from src.ai.execution.broker_execution_connector import broker_execution_connector
+src\ai\cognition\ai_reasoning_engine.py:1:from src.ai.cognition.ai_router import ai
+src\ai\cognition\ai_reasoning_engine.py:3:from src.ai.app.core.event_bus import (
+src\ai\cognition\ai_reasoning_engine.py:7:from src.ai.app.core.events import (
+src\ai\cognition\ai_reasoning_engine.py:13:from src.ai.app.core.app_state import (
+src\ai\cognition\ai_reasoning_engine.py:17:from src.ai.app.core.system_logger import (
+src\ai\cognition\ai_router.py:3:from dotenv import load_dotenv
+src\ai\cognition\ai_router.py:5:from groq import Groq
+src\ai\cognition\groq_cognitive_layer.py:1:from typing import Dict, Any, List
+src\ai\cognition\groq_cognitive_layer.py:2:from datetime import datetime
+src\ai\cognition\groq_cognitive_layer.py:10:from src.ai.master.master_ai_governor import (
+src\ai\cognition\groq_cognitive_layer.py:18:from src.ai.governance.execution_governance_hub import (
+src\ai\cognition\groq_cognitive_layer.py:22:from src.ai.governance.capital_engine import (
+src\ai\cognition\groq_cognitive_layer.py:26:from src.ai.governance.margin_engine import (
+src\ai\cognition\groq_cognitive_layer.py:30:from src.ai.governance.cost_model_engine import (
+src\ai\cognition\groq_cognitive_layer.py:38:from src.ai.position.position_lifecycle_governor import (
+src\ai\cognition\groq_cognitive_layer.py:46:from src.ai.app.core.runtime_bridge import (
+src\ai\cognition\multi_ai_council.py:1:from typing import Dict, Any, List
+src\ai\cognition\multi_ai_council.py:2:from datetime import datetime
+src\ai\cognition\multi_ai_council.py:9:from src.ai.master.master_ai_governor import (
+src\ai\cognition\multi_ai_council.py:17:from src.ai.cognition.groq_cognitive_layer import (
+src\ai\cognition\multi_ai_council.py:25:from src.ai.memory.structured_memory_engine import (
+src\ai\cognition\multi_ai_council.py:33:from src.ai.research.strategy_research_lab import (
+src\ai\cognition\multi_ai_council.py:41:from src.ai.governance.execution_governance_hub import (
+src\ai\cognition\multi_ai_council.py:49:from src.ai.intelligence.risk.regime_governor import (
+src\ai\cognition\multi_ai_council.py:53:from src.ai.intelligence.risk.event_risk_governor import (
+src\ai\cognition\multi_ai_council.py:57:from src.ai.intelligence.risk.correlation_engine import (
+src\ai\cognition\multi_ai_council.py:61:from src.ai.intelligence.risk.expiry_governor import (
+src\ai\cognition\multi_ai_council.py:69:from src.ai.app.core.runtime_bridge import (
+src\ai\core\ai_operating_system.py:1:from typing import Dict, Any
+src\ai\core\ai_operating_system.py:2:from datetime import datetime
+src\ai\core\ai_operating_system.py:13:from src.ai.master.master_ai_governor import (
+src\ai\core\ai_operating_system.py:23:    from src.ai.central_brain.central_brain import (
+src\ai\core\ai_operating_system.py:35:    from src.ai.options.options_money_brain import (
+src\ai\core\ai_operating_system.py:47:    from src.ai.scan.scan_engine import (
+src\ai\core\ai_operating_system.py:59:    from src.ai.scan.scan_loop import (
+src\ai\core\ai_operating_system.py:71:from src.ai.governance.execution_governance_hub import (
+src\ai\core\ai_operating_system.py:79:from src.ai.memory.structured_memory_engine import (
+src\ai\core\ai_operating_system.py:87:from src.ai.cognition.groq_cognitive_layer import (
+src\ai\core\ai_operating_system.py:91:from src.ai.cognition.multi_ai_council import (
+src\ai\core\ai_operating_system.py:99:from src.ai.research.strategy_research_lab import (
+src\ai\core\ai_operating_system.py:103:from src.ai.research.strategy_promotion_engine import (
+src\ai\core\ai_operating_system.py:107:from src.ai.research.live_execution_promotion_bridge import (
+src\ai\core\ai_operating_system.py:115:from src.ai.paper.paper_trading_arena import (
+src\ai\core\ai_operating_system.py:123:from src.ai.evolution.autonomous_evolution_cycle import (
+src\ai\core\ai_operating_system.py:131:from src.ai.trader.trader_ai_desk import (
+src\ai\core\ai_operating_system.py:139:from src.ai.position.position_lifecycle_governor import (
+src\ai\core\ai_operating_system.py:147:from src.ai.app.core.runtime_bridge import (
+src\ai\equity_analysis\ipo_analyzer.py:15:from typing import Dict, List, Optional, Tuple, Any
+src\ai\equity_analysis\ipo_analyzer.py:16:from datetime import datetime, timedelta
+src\ai\equity_analysis\ipo_analyzer.py:18:from dataclasses import dataclass, asdict
+src\ai\equity_analysis\ipo_analyzer.py:20:from bs4 import BeautifulSoup
+src\ai\equity_analysis\ipo_analyzer.py:24:from concurrent.futures import ThreadPoolExecutor, as_completed
+src\ai\equity_analysis\ipo_analyzer.py:25:from enum import Enum
+src\ai\equity_analysis\ipo_analyzer.py:29:from selenium import webdriver
+src\ai\equity_analysis\ipo_analyzer.py:30:from selenium.webdriver.common.by import By
+src\ai\equity_analysis\ipo_analyzer.py:31:from selenium.webdriver.support.ui import WebDriverWait
+src\ai\equity_analysis\ipo_analyzer.py:32:from selenium.webdriver.support import expected_conditions as EC
+src\ai\equity_analysis\ipo_analyzer.py:33:from selenium.webdriver.chrome.options import Options
+src\ai\equity_analysis\ipo_analyzer.py:36:from sqlalchemy import create_engine, Column, Integer, String, Float, DateTime, Text
+src\ai\equity_analysis\ipo_analyzer.py:37:from sqlalchemy.ext.declarative import declarative_base
+src\ai\equity_analysis\ipo_analyzer.py:38:from sqlalchemy.orm import sessionmaker
+src\ai\equity_analysis\ipo_analyzer.py:40:from plotly.subplots import make_subplots
+src\ai\equity_analysis\ipo_analyzer.py:43:from transformers import pipeline
+src\ai\equity_analysis\ipo_analyzer.py:44:from textblob import TextBlob
+src\ai\equity_analysis\ipo_analyzer.py:138:    # Raw data from sources
+src\ai\equity_analysis\ipo_analyzer.py:146:    """Fetches IPO data from various Indian market sources"""
+src\ai\equity_analysis\ipo_analyzer.py:186:    def fetch_from_nse(self, symbol: str = None) -> Dict:
+src\ai\equity_analysis\ipo_analyzer.py:187:        """Fetch IPO data from NSE India"""
+src\ai\equity_analysis\ipo_analyzer.py:222:            'price_band_low': float(ipo_data.get('priceBandFrom', 0)),
+src\ai\equity_analysis\ipo_analyzer.py:232:    def fetch_from_bse(self, symbol: str = None) -> Dict:
+src\ai\equity_analysis\ipo_analyzer.py:233:        """Fetch IPO data from BSE"""
+src\ai\equity_analysis\ipo_analyzer.py:266:            'price_band_low': float(ipo_data.get('PRICE_BAND_FROM', 0)),
+src\ai\equity_analysis\ipo_analyzer.py:274:    def fetch_from_moneycontrol(self, company_name: str) -> Dict:
+src\ai\equity_analysis\ipo_analyzer.py:275:        """Fetch detailed IPO data from Moneycontrol"""
+src\ai\equity_analysis\ipo_analyzer.py:342:    def fetch_from_economictimes(self, company_name: str) -> Dict:
+src\ai\equity_analysis\ipo_analyzer.py:343:        """Fetch IPO data from Economic Times"""
+src\ai\equity_analysis\ipo_analyzer.py:400:    def fetch_from_screener(self, company_name: str) -> Dict:
+src\ai\equity_analysis\ipo_analyzer.py:401:        """Fetch detailed financials from Screener.in"""
+src\ai\equity_analysis\ipo_analyzer.py:477:    def fetch_from_chittorgarh(self) -> Dict:
+src\ai\equity_analysis\ipo_analyzer.py:478:        """Fetch comprehensive IPO data from Chittorgarh"""
+src\ai\equity_analysis\ipo_analyzer.py:507:                'price_band_low': float(item.get('PriceBandFrom', 0)),
+src\ai\equity_analysis\ipo_analyzer.py:569:                # Try to determine industry from Screener
+src\ai\equity_analysis\ipo_analyzer.py:570:                screener_data = self.fetch_from_screener(company_name)
+src\ai\equity_analysis\ipo_analyzer.py:615:        """Fetch data from all sources concurrently"""
+src\ai\equity_analysis\ipo_analyzer.py:618:                executor.submit(self.fetch_from_nse, company_name): 'nse',
+src\ai\equity_analysis\ipo_analyzer.py:619:                executor.submit(self.fetch_from_bse, company_name): 'bse',
+src\ai\equity_analysis\ipo_analyzer.py:620:                executor.submit(self.fetch_from_moneycontrol, company_name): 'moneycontrol',
+src\ai\equity_analysis\ipo_analyzer.py:621:                executor.submit(self.fetch_from_economictimes, company_name): 'economictimes',
+src\ai\equity_analysis\ipo_analyzer.py:622:                executor.submit(self.fetch_from_screener, company_name): 'screener',
+src\ai\equity_analysis\ipo_analyzer.py:635:                    logger.error(f"Error fetching from {source}: {e}")
+src\ai\equity_analysis\ipo_analyzer.py:640:        """Extract number from text string"""
+src\ai\equity_analysis\ipo_analyzer.py:721:        # Step 1: Fetch data from all sources
+src\ai\equity_analysis\ipo_analyzer.py:795:        """Consolidate data from multiple sources"""
+src\ai\equity_analysis\ipo_analyzer.py:1420:        SELECT * FROM ipo_records 
+src\ai\equity_analysis\portfolio_builder.py:13:from typing import Dict, List, Optional, Tuple, Any
+src\ai\equity_analysis\portfolio_builder.py:14:from datetime import datetime, timedelta
+src\ai\equity_analysis\portfolio_builder.py:16:from dataclasses import dataclass
+src\ai\equity_analysis\stock_analyzer.py:13:from typing import Dict, List, Optional, Tuple, Any
+src\ai\equity_analysis\stock_analyzer.py:14:from datetime import datetime, timedelta
+src\ai\equity_analysis\stock_analyzer.py:16:from dataclasses import dataclass
+src\ai\equity_analysis\stock_analyzer.py:18:from bs4 import BeautifulSoup
+src\ai\equity_analysis\stock_analyzer.py:66:        self.data_pipeline = None  # Will be initialized from main
+src\ai\equity_analysis\stock_analyzer.py:624:        """Get news sentiment from various sources"""
+src\ai\evolution\autonomous_evolution_cycle.py:1:from typing import Dict, Any, List
+src\ai\evolution\autonomous_evolution_cycle.py:2:from datetime import datetime
+src\ai\evolution\autonomous_evolution_cycle.py:12:from src.ai.research.strategy_research_lab import (
+src\ai\evolution\autonomous_evolution_cycle.py:20:from src.ai.paper.paper_trading_arena import (
+src\ai\evolution\autonomous_evolution_cycle.py:28:from src.ai.research.strategy_promotion_engine import (
+src\ai\evolution\autonomous_evolution_cycle.py:36:from src.ai.research.live_execution_promotion_bridge import (
+src\ai\evolution\autonomous_evolution_cycle.py:44:from src.ai.master.master_ai_governor import (
+src\ai\evolution\autonomous_evolution_cycle.py:52:from src.ai.cognition.multi_ai_council import (
+src\ai\evolution\autonomous_evolution_cycle.py:60:from src.ai.memory.structured_memory_engine import (
+src\ai\evolution\autonomous_evolution_cycle.py:68:from src.ai.governance.execution_governance_hub import (
+src\ai\evolution\autonomous_evolution_cycle.py:76:from src.ai.intelligence.risk.regime_governor import (
+src\ai\evolution\autonomous_evolution_cycle.py:80:from src.ai.intelligence.risk.event_risk_governor import (
+src\ai\evolution\autonomous_evolution_cycle.py:84:from src.ai.intelligence.risk.correlation_engine import (
+src\ai\evolution\autonomous_evolution_cycle.py:92:from src.ai.app.core.runtime_bridge import (
+src\ai\execution\base_broker.py:5:from abc import ABC, abstractmethod
+src\ai\execution\base_broker.py:6:from typing import Dict, List, Any
+src\ai\execution\base_fetcher.py:15:from datetime import datetime
+src\ai\execution\base_fetcher.py:16:from typing import Dict
+src\ai\execution\broker_execution_connector.py:6:from typing import Dict, Any
+src\ai\execution\broker_execution_connector.py:14:        from src.ai.execution.paper_broker import PaperBroker
+src\ai\execution\broker_execution_connector.py:24:        from src.ai.governance.execution_governance_hub import execution_governance_hub
+src\ai\execution\broker_execution_connector.py:80:                from src.ai.app.core.event_bus import get_event_bus
+src\ai\execution\broker_execution_connector.py:92:                from src.ai.app.core.runtime_bridge import runtime_bridge
+src\ai\execution\broker_execution_connector.py:104:                from src.ai.intelligence.risk.portfolio_manager import get_portfolio_manager
+src\ai\execution\broker_execution_connector.py:179:                    from datetime import datetime
+src\ai\execution\broker_execution_connector.py:192:                from datetime import datetime
+src\ai\execution\factory.py:6:from datetime import datetime
+src\ai\execution\factory.py:15:from typing import Dict, Any, Optional
+src\ai\execution\factory.py:16:from src\1 import IDataFetcher
+src\ai\execution\factory.py:17:from src\1 import NSEFetcher
+src\ai\execution\factory.py:18:from src\1 import BSEFetcher
+src\ai\execution\factory.py:19:from src\1 import ScreenerFetcher
+src\ai\execution\holiday_event_distortion.py:12:from dataclasses import dataclass
+src\ai\execution\holiday_event_distortion.py:13:from typing import List, Dict, Optional
+src\ai\execution\holiday_event_distortion.py:14:from datetime import date, datetime
+src\ai\execution\holiday_event_distortion.py:19:    from src.ai.execution.market_session_manager import market_session
+src\ai\execution\holiday_event_distortion.py:71:        # 🔥 GET BASE FROM CENTRAL MANAGER
+src\ai\execution\instrument_master_resolver.py:3:from datetime import datetime
+src\ai\execution\instrument_master_resolver.py:4:from pathlib import Path
+src\ai\execution\kotak_neo_adapter old.py:25:from datetime import datetime, timedelta
+src\ai\execution\kotak_neo_adapter old.py:28:from threading import Lock
+src\ai\execution\kotak_neo_adapter old.py:29:from typing import Optional, Dict, List, Any
+src\ai\execution\kotak_neo_adapter old.py:32:from collections import deque
+src\ai\execution\kotak_neo_adapter old.py:303:    def _get_iv_from_opposite_side(self, symbol, strike, option_type, expiry, spot, days_to_expiry):
+src\ai\execution\kotak_neo_adapter old.py:315:        iv = self._calculate_iv_from_option(quote['ltp'], spot, strike, days_to_expiry, opp_type, expiry)
+src\ai\execution\kotak_neo_adapter old.py:323:    def _calculate_iv_from_option(self, option_price: float, spot: float, strike: float, 
+src\ai\execution\kotak_neo_adapter old.py:374:                        alt_iv = self._get_iv_from_opposite_side(None, strike, option_type, expiry, spot, days_to_expiry)
+src\ai\execution\kotak_neo_adapter old.py:646:        print(f"   📡 Fetching from: {csv_url[:50]}...")
+src\ai\execution\kotak_neo_adapter old.py:942:            iv = self._calculate_iv_from_option(ltp, spot, strike, days_to_expiry, option_type, expiry)
+src\ai\execution\kotak_neo_adapter old.py:1125:            print(f"   📊 Straddle IV (from mibian): {avg_iv:.2f}% (CE: {ce_iv:.1f}%, PE: {pe_iv:.1f}%)")
+src\ai\execution\kotak_neo_adapter old.py:1314:            # Find ATM strike from valid strikes
+src\ai\execution\kotak_neo_adapter.py:17:from datetime import datetime, timedelta
+src\ai\execution\kotak_neo_adapter.py:20:from threading import Lock
+src\ai\execution\kotak_neo_adapter.py:21:from typing import Optional, Dict, List, Any
+src\ai\execution\kotak_neo_adapter.py:24:from collections import deque
+src\ai\execution\kotak_neo_adapter.py:295:    def _get_iv_from_opposite_side(self, symbol, strike, option_type, expiry, spot, days_to_expiry):
+src\ai\execution\kotak_neo_adapter.py:307:        iv = self._calculate_iv_from_option(quote['ltp'], spot, strike, days_to_expiry, opp_type, expiry)
+src\ai\execution\kotak_neo_adapter.py:315:    def _calculate_iv_from_option(self, option_price: float, spot: float, strike: float, 
+src\ai\execution\kotak_neo_adapter.py:366:                        alt_iv = self._get_iv_from_opposite_side(None, strike, option_type, expiry, spot, days_to_expiry)
+src\ai\execution\kotak_neo_adapter.py:652:        print(f"   📡 Fetching from: {csv_url[:50]}...")
+src\ai\execution\kotak_neo_adapter.py:953:            iv = self._calculate_iv_from_option(ltp, spot, strike, days_to_expiry, option_type, expiry)
+src\ai\execution\kotak_neo_adapter.py:1136:            print(f"   📊 Straddle IV (from mibian): {avg_iv:.2f}% (CE: {ce_iv:.1f}%, PE: {pe_iv:.1f}%)")
+src\ai\execution\kotak_neo_adapter.py:1331:            # Find ATM strike from valid strikes
+src\ai\execution\manager.py:11:from datetime import datetime
+src\ai\execution\manager.py:15:from typing import Dict, Any, Optional, List
+src\ai\execution\manager.py:20:from src.ai.execution.broker_execution_connector import ExecutionGovernanceHub
+src\ai\execution\manager.py:21:from src.ai.intelligence.money_brain.trade_journal import TradeJournal
+src\ai\execution\manager.py:22:from src.ai.intelligence.money_brain.master_money_orchestrator import MasterMoneyOrchestrator
+src\ai\execution\manager.py:52:    def fetch_from_source(self, source: str, identifier: str = None) -> Dict:
+src\ai\execution\manager.py:53:        """Fetch data from specific source"""
+src\ai\execution\manager.py:60:    def fetch_from_all_sources(self, identifier: str = None) -> Dict[str, Dict]:
+src\ai\execution\manager.py:61:        """Fetch data from all sources concurrently"""
+src\ai\execution\market_session_manager.py:18:from datetime import datetime, timedelta, date
+src\ai\execution\market_session_manager.py:19:from typing import Dict, Optional, Tuple, Any, List
+src\ai\execution\market_session_manager.py:24:    from config.trading_config import MODE, PAPER_STARTING_CAPITAL, ENABLE_LIVE_DATA
+src\ai\execution\market_session_manager.py:112:        """Load saved session from file"""
+src\ai\execution\market_session_manager.py:123:                        self.login_time = datetime.fromtimestamp(session_time)
+src\ai\execution\market_session_manager.py:124:                        print(f"   ✅ Loaded session from {self.login_time.strftime('%H:%M')}")
+src\ai\execution\market_session_manager.py:157:    # 🔥 NEW: GET ADAPTER METHOD - FOR ACCESS FROM OTHER CLASSES
+src\ai\execution\market_session_manager.py:242:            from src.ai.execution.kotak_neo_adapter import KotakNeoTerminal
+src\ai\execution\paper_broker.py:3:from datetime import datetime
+src\ai\execution\test.py:11:✅ FIX 4: Skip far OTM strikes (>5% away from spot)
+src\ai\execution\test.py:28:from datetime import datetime, timedelta
+src\ai\execution\test.py:31:from threading import Lock
+src\ai\execution\test.py:32:from typing import Optional, Dict, List, Any
+src\ai\execution\test.py:35:from collections import deque
+src\ai\execution\test.py:291:    def _calculate_iv_from_option(self, option_price: float, spot: float, strike: float, 
+src\ai\execution\test.py:592:        print(f"   📡 Fetching from: {csv_url[:50]}...")
+src\ai\execution\test.py:869:            iv = self._calculate_iv_from_option(ltp, spot, strike, days_to_expiry, option_type, expiry)
+src\ai\execution\test.py:1069:            print(f"   📊 Straddle IV (from mibian): {avg_iv:.2f}% (CE: {ce_iv:.1f}%, PE: {pe_iv:.1f}%)")
+src\ai\execution\test.py:1243:            # 🔥 FIX: ATM selection from valid strikes
+src\ai\fusion_engine\backtest_fusion.py:13:from typing import Dict, List, Tuple, Optional, Any, Union
+src\ai\fusion_engine\backtest_fusion.py:15:from datetime import datetime, timedelta
+src\ai\fusion_engine\backtest_fusion.py:16:from pathlib import Path
+src\ai\fusion_engine\backtest_fusion.py:19:from dataclasses import dataclass, field
+src\ai\fusion_engine\backtest_fusion.py:20:from enum import Enum
+src\ai\fusion_engine\backtest_fusion.py:27:from src\1 import DecisionFuser, ModelSource, ModelSignal, SignalType, FusedDecision
+src\ai\fusion_engine\backtest_fusion.py:28:from src\1 import FusionContextManager, MarketRegime
+src\ai\fusion_engine\backtest_fusion.py:29:from src\1 import RegimeAdapter
+src\ai\fusion_engine\backtest_fusion.py:30:from src\1 import FusionLogger
+src\ai\fusion_engine\backtest_fusion.py:31:from src\1 import ConfidenceCalculator
+src\ai\fusion_engine\backtest_fusion.py:32:from src\1 import WeightOptimizer
+src\ai\fusion_engine\backtest_fusion.py:283:            # Try to load from file
+src\ai\fusion_engine\backtest_fusion.py:521:            # Calculate market metrics from all symbols
+src\ai\fusion_engine\backtest_fusion.py:596:            'rsi': 50.0,  # Would be calculated from market data
+src\ai\fusion_engine\backtest_fusion.py:630:            # Generate mock signals (in real implementation, these would come from actual models)
+src\ai\fusion_engine\backtest_fusion.py:953:        # Deduct from cash
+src\ai\fusion_engine\backtest_fusion.py:1074:        # Remove from active positions
+src\ai\fusion_engine\commodity_fno_adapter.py:12:from typing import Dict, List, Optional, Any
+src\ai\fusion_engine\commodity_fno_adapter.py:13:from datetime import datetime, timedelta
+src\ai\fusion_engine\commodity_fno_adapter.py:15:from enum import Enum
+src\ai\fusion_engine\commodity_fno_adapter.py:124:        # Extract commodity type from symbol
+src\ai\fusion_engine\commodity_fno_adapter.py:332:        """Extract commodity type from symbol"""
+src\ai\fusion_engine\commodity_fno_adapter.py:356:        # This would parse expiry from symbol like NIFTY25JANFUT
+src\ai\fusion_engine\commodity_fno_adapter.py:359:            # Try to extract expiry from symbol
+src\ai\fusion_engine\commodity_fno_adapter.py:384:            logger.debug(f"Could not parse expiry from {symbol}: {e}")
+src\ai\fusion_engine\commodity_fno_adapter.py:428:        # In production, you'd get spot price from different source
+src\ai\fusion_engine\commodity_fno_adapter.py:448:            from scipy.stats import norm
+src\ai\fusion_engine\confidence_calculator.py:14:from typing import Dict, List, Any, Optional
+src\ai\fusion_engine\confidence_calculator.py:15:from datetime import datetime
+src\ai\fusion_engine\confidence_calculator.py:102:            edge: Raw edge from scan engine (0-1)
+src\ai\fusion_engine\confidence_calculator.py:133:            volume_factor = min(volume_trend * 0.5, 0.5)  # Max 0.5 from volume
+src\ai\fusion_engine\data_aggregator.py:9:Aggregate data from multiple sources
+src\ai\fusion_engine\data_aggregator.py:13:from typing import Dict, List, Optional, Tuple, Any
+src\ai\fusion_engine\data_aggregator.py:14:from datetime import datetime, timedelta
+src\ai\fusion_engine\data_aggregator.py:16:from scipy import stats
+src\ai\fusion_engine\data_aggregator.py:21:    """Aggregate and fuse data from multiple sources"""
+src\ai\fusion_engine\data_aggregator.py:38:        Aggregate OHLCV data from multiple sources
+src\ai\fusion_engine\data_aggregator.py:111:        multi_df.columns = pd.MultiIndex.from_tuples(multi_df.columns)
+src\ai\fusion_engine\data_pipeline.py:13:from typing import Dict, List, Optional, Any, Tuple, Callable
+src\ai\fusion_engine\data_pipeline.py:14:from datetime import datetime, timedelta
+src\ai\fusion_engine\data_pipeline.py:18:from dataclasses import dataclass, field
+src\ai\fusion_engine\data_pipeline.py:19:from enum import Enum
+src\ai\fusion_engine\data_pipeline.py:22:from pathlib import Path
+src\ai\fusion_engine\data_pipeline.py:26:from threading import Thread, Event
+src\ai\fusion_engine\data_pipeline.py:28:from sqlalchemy import create_engine, Column, Integer, Float, String, DateTime, MetaData, Table
+src\ai\fusion_engine\data_pipeline.py:29:from sqlalchemy.orm import sessionmaker
+src\ai\fusion_engine\data_pipeline.py:32:from dotenv import load_dotenv
+src\ai\fusion_engine\data_pipeline.py:34:from bs4 import BeautifulSoup
+src\ai\fusion_engine\data_pipeline.py:42:from config.settings import data_source_config, pipeline_config
+src\ai\fusion_engine\data_pipeline.py:123:    # API keys (from environment)
+src\ai\fusion_engine\data_pipeline.py:241:        """Load historical data from database"""
+src\ai\fusion_engine\data_pipeline.py:271:    """Fetcher for Indian market data from various sources"""
+src\ai\fusion_engine\data_pipeline.py:280:        """Fetch data from NSE India"""
+src\ai\fusion_engine\data_pipeline.py:321:        """Fetch data from BSE India"""
+src\ai\fusion_engine\data_pipeline.py:332:                'fromdate': start_date.strftime('%d/%m/%Y'),
+src\ai\fusion_engine\data_pipeline.py:364:        """Fetch data from MoneyControl"""
+src\ai\fusion_engine\data_pipeline.py:418:        """Fetch company data from Economic Times"""
+src\ai\fusion_engine\data_pipeline.py:479:        """Fetch data from Polygon.io"""
+src\ai\fusion_engine\data_pipeline.py:525:        """Fetch data from Alpha Vantage"""
+src\ai\fusion_engine\data_pipeline.py:596:        """Fetch data from IEX Cloud"""
+src\ai\fusion_engine\data_pipeline.py:634:        """Fetch data from MarketStack"""
+src\ai\fusion_engine\data_pipeline.py:644:                'date_from': start_date.strftime('%Y-%m-%d'),
+src\ai\fusion_engine\data_pipeline.py:683:        """Fetch economic data from FRED"""
+src\ai\fusion_engine\data_pipeline.py:909:        Get historical data from best available source
+src\ai\fusion_engine\data_pipeline.py:920:            cached_data = self._load_from_cache(cache_key)
+src\ai\fusion_engine\data_pipeline.py:940:                data = self._fetch_from_source(primary_source, symbol, start_date, end_date)
+src\ai\fusion_engine\data_pipeline.py:947:                        fallback_data = self._fetch_from_source(source, symbol, start_date, end_date)
+src\ai\fusion_engine\data_pipeline.py:986:        """Fetch data from Indian market sources"""
+src\ai\fusion_engine\data_pipeline.py:999:                    logger.info(f"Successfully fetched {symbol} from {source_type.value}")
+src\ai\fusion_engine\data_pipeline.py:1003:                logger.error(f"Error fetching from {source_type.value}: {e}")
+src\ai\fusion_engine\data_pipeline.py:1023:            logger.error(f"Error fetching {symbol} from yfinance: {e}")
+src\ai\fusion_engine\data_pipeline.py:1027:    def _fetch_from_source(self, source: Dict, symbol: str, start_date: datetime, end_date: datetime) -> pd.DataFrame:
+src\ai\fusion_engine\data_pipeline.py:1028:        """Fetch data from a specific source"""
+src\ai\fusion_engine\data_pipeline.py:1052:            logger.error(f"Error fetching from {source.get('name', 'unknown')}: {e}")
+src\ai\fusion_engine\data_pipeline.py:1057:        """Fetch data from Yahoo Finance"""
+src\ai\fusion_engine\data_pipeline.py:1098:        """Fetch data from Alpaca"""
+src\ai\fusion_engine\data_pipeline.py:1183:        """Detect market from symbol"""
+src\ai\fusion_engine\data_pipeline.py:1200:    def _load_from_cache(self, cache_key: str) -> Optional[pd.DataFrame]:
+src\ai\fusion_engine\data_pipeline.py:1201:        """Load from cache"""
+src\ai\fusion_engine\data_pipeline.py:1209:                mtime = datetime.fromtimestamp(cache_file.stat().st_mtime)
+src\ai\fusion_engine\data_pipeline.py:1213:                    logger.debug(f"Loaded from cache: {cache_key}")
+src\ai\fusion_engine\data_validator.py:13:from typing import Dict, List, Any, Tuple
+src\ai\fusion_engine\data_validator.py:14:from datetime import datetime, timedelta
+src\ai\fusion_engine\data_validator.py:16:from scipy import stats
+src\ai\fusion_engine\data_validator.py:29:        """Load validation rules from config"""
+src\ai\fusion_engine\data_validator.py:310:        from scipy import stats
+src\ai\fusion_engine\decision_fuser old.py:12:from typing
+src\ai\fusion_engine\decision_fuser old.py:16:from datetime
+src\ai\fusion_engine\decision_fuser old.py:18:from dataclasses
+src\ai\fusion_engine\decision_fuser old.py:20:from enum
+src\ai\fusion_engine\decision_fuser old.py:23:from scipy
+src\ai\fusion_engine\decision_fuser old.py:445:from Q-learning table"""
+src\ai\fusion_engine\decision_fuser old.py:650:from src\1
+src\ai\fusion_engine\decision_fuser old.py:655:from src\1
+src\ai\fusion_engine\decision_fuser old.py:660:from src\1
+src\ai\fusion_engine\decision_fuser old.py:665:from src\1
+src\ai\fusion_engine\decision_fuser old.py:670:from src\1
+src\ai\fusion_engine\decision_fuser old.py:675:from src\1
+src\ai\fusion_engine\decision_fuser old.py:750:from {signal.source.value}:
+src\ai\fusion_engine\decision_fuser old.py:778:from {signal.source.value}:
+src\ai\fusion_engine\decision_fuser old.py:908:from {signal.source.value}:
+src\ai\fusion_engine\decision_fuser old.py:1026:from confidence    base_size = confidence * self.config["max_position_size_pct"] / 100    # Reduce
+src\ai\fusion_engine\decision_fuser old.py:1047:from signals    price_targets = [s.price_target
+src\ai\fusion_engine\decision_fuser old.py:1057:from first signal
+src\ai\fusion_engine\decision_fuser old.py:1116:from model contributions    action = decision.model_contributions.copy()
+src\ai\fusion_engine\decision_fuser old.py:1186:from the original code    # (fuse_with_trading_context, _generate_trading_signal, etc.)
+src\ai\fusion_engine\decision_fuser.py:20:from enum import Enum
+src\ai\fusion_engine\decision_fuser.py:21:from dataclasses import dataclass, field
+src\ai\fusion_engine\decision_fuser.py:22:from typing import Dict, List, Tuple, Optional, Any
+src\ai\fusion_engine\decision_fuser.py:23:from datetime import datetime, timedelta
+src\ai\fusion_engine\decision_fuser.py:24:from scipy.stats import norm
+src\ai\fusion_engine\decision_fuser.py:90:        """Compute rolling volatility from indicators."""
+src\ai\fusion_engine\decision_fuser.py:273:        """Compact state encoding from context."""
+src\ai\fusion_engine\decision_fuser.py:346:        """Compute Sharpe ratio from simulated profit/loss."""
+src\ai\fusion_engine\decision_fuser.py:443:                reasoning_summary=f"Veto signal from {veto.source.value}",
+src\ai\fusion_engine\decision_fuser.py:539:        """Compute expected return from model probabilities."""
+src\ai\fusion_engine\economic_calendar.py:14:from typing import Dict, List, Optional, Any
+src\ai\fusion_engine\economic_calendar.py:15:from datetime import datetime, timedelta
+src\ai\fusion_engine\economic_calendar.py:17:from bs4 import BeautifulSoup
+src\ai\fusion_engine\economic_calendar.py:42:                self._fetch_from_fxstreet,
+src\ai\fusion_engine\economic_calendar.py:43:                self._fetch_from_investing,
+src\ai\fusion_engine\economic_calendar.py:44:                self._fetch_from_forexfactory
+src\ai\fusion_engine\economic_calendar.py:54:                    logger.debug(f"Failed to fetch from {source.__name__}: {e}")
+src\ai\fusion_engine\economic_calendar.py:76:    def _fetch_from_fxstreet(self, country: str, days_ahead: int) -> List[Dict]:
+src\ai\fusion_engine\economic_calendar.py:77:        """Fetch from FXStreet"""
+src\ai\fusion_engine\economic_calendar.py:111:    def _fetch_from_investing(self, country: str, days_ahead: int) -> List[Dict]:
+src\ai\fusion_engine\economic_calendar.py:112:        """Fetch from Investing.com"""
+src\ai\fusion_engine\economic_calendar.py:116:    def _fetch_from_forexfactory(self, country: str, days_ahead: int) -> List[Dict]:
+src\ai\fusion_engine\economic_calendar.py:117:        """Fetch from ForexFactory"""
+src\ai\fusion_engine\economic_calendar.py:122:        """Parse date from element"""
+src\ai\fusion_engine\economic_calendar.py:127:        """Parse country from element"""
+src\ai\fusion_engine\economic_calendar.py:131:        """Parse event name from element"""
+src\ai\fusion_engine\economic_calendar.py:155:        # Adjust based on deviation from forecast
+src\ai\fusion_engine\economic_calendar.py:217:        # This would normally come from a database or API
+src\ai\fusion_engine\entry_exit_signals.py:13:from typing import Dict, List, Tuple, Optional, Any
+src\ai\fusion_engine\entry_exit_signals.py:14:from datetime import datetime, timedelta
+src\ai\fusion_engine\entry_exit_signals.py:16:from enum import Enum
+src\ai\fusion_engine\fusion_context_manager.py:4:from typing import Dict, List, Tuple, Optional, Any
+src\ai\fusion_engine\fusion_context_manager.py:5:from datetime import datetime, timedelta
+src\ai\fusion_engine\fusion_context_manager.py:7:from dataclasses import dataclass
+src\ai\fusion_engine\fusion_context_manager.py:8:from enum import Enum
+src\ai\fusion_engine\fusion_context_manager.py:12:    from src.ai.fusion_engine.technical_levels import TechnicalLevelsCalculator
+src\ai\fusion_engine\fusion_context_manager.py:244:        # Collect data from all sources
+src\ai\fusion_engine\fusion_context_manager.py:375:        """Collect context data from all sources"""
+src\ai\fusion_engine\fusion_logger.py:11:from datetime import datetime, timedelta
+src\ai\fusion_engine\fusion_logger.py:12:from pathlib import Path
+src\ai\fusion_engine\fusion_logger.py:13:from typing import Dict, Any, List, Optional
+src\ai\fusion_engine\fusion_logger.py:16:from dataclasses import dataclass, asdict
+src\ai\fusion_engine\fusion_logger.py:18:from enum import Enum
+src\ai\fusion_engine\fusion_logger.py:192:        """Get recent decisions from buffer"""
+src\ai\fusion_engine\fusion_logger.py:269:            # Extract signal type from fused_decision
+src\ai\fusion_engine\fusion_logger.py:312:            # Extract regime from fused_decision
+src\ai\fusion_engine\fusion_logger.py:443:        """Calculate Sharpe ratio from PnL series"""
+src\ai\fusion_engine\fusion_logger.py:479:                        entry_date = datetime.fromisoformat(entry.get('timestamp', '').replace('Z', '+00:00'))
+src\ai\fusion_engine\fusion_logger.py:526:                            entry_date = datetime.fromisoformat(entry.get('timestamp', '').replace('Z', '+00:00'))
+src\ai\fusion_engine\fusion_strategies.py:5:from datetime import datetime
+src\ai\fusion_engine\fusion_strategies.py:15:from typing import Dict, List, Tuple, Optional, Any
+src\ai\fusion_engine\fusion_strategies.py:17:from enum import Enum
+src\ai\fusion_engine\fusion_strategies.py:85:        from src\1 import VoteType, ModelVote
+src\ai\fusion_engine\fusion_strategies.py:96:        from src\1 import VotingSystem
+src\ai\fusion_engine\fusion_strategies.py:416:        from src\1 import SignalType
+src\ai\fusion_engine\fusion_strategies.py:445:        from src\1 import SignalType
+src\ai\fusion_engine\fusion_strategies.py:460:        from src\1 import VoteType
+src\ai\fusion_engine\fusion_strategies.py:461:        from src\1 import SignalType
+src\ai\fusion_engine\instrument_fuser.py:6:from datetime import datetime
+src\ai\fusion_engine\instrument_fuser.py:14:from typing import Dict, List, Optional, Any
+src\ai\fusion_engine\instrument_fuser.py:16:from src\1 import CommodityFNOAdapter, InstrumentType
+src\ai\fusion_engine\instrument_fuser.py:17:from src\1 import EnhancedDecisionFuser
+src\ai\fusion_engine\instrument_fuser.py:75:        """Detect instrument type from symbol"""
+src\ai\fusion_engine\instrument_fuser.py:154:        from src\1 import ModelSignal, ModelSource, SignalType
+src\ai\fusion_engine\live_fusion_handler.py:17:from typing import Dict, List, Optional, Any, Callable
+src\ai\fusion_engine\live_fusion_handler.py:19:from datetime import datetime, timedelta
+src\ai\fusion_engine\live_fusion_handler.py:20:from dataclasses import dataclass
+src\ai\fusion_engine\live_fusion_handler.py:24:from src\1 import DecisionFuser, ModelSignal, SignalType, ModelSource
+src\ai\fusion_engine\live_fusion_handler.py:25:from src\1 import FusionContextManager
+src\ai\fusion_engine\live_fusion_handler.py:26:from src\1 import FusionLogger
+src\ai\fusion_engine\live_fusion_handler.py:27:from src\1 import RegimeAdapter
+src\ai\fusion_engine\live_fusion_handler.py:28:from src\1 import WeightOptimizer
+src\ai\fusion_engine\live_fusion_handler.py:242:        """Collect live market data from data sources"""
+src\ai\fusion_engine\live_fusion_handler.py:246:            # Collect data from all registered data sources
+src\ai\fusion_engine\live_fusion_handler.py:253:                    logger.warning(f"Error collecting data from {source_id}: {e}")
+src\ai\fusion_engine\live_fusion_handler.py:277:        # This would calculate indicators from live data
+src\ai\fusion_engine\live_fusion_handler.py:351:            # Try to get data from registered data sources
+src\ai\fusion_engine\live_fusion_handler.py:376:        """Collect signals from all registered models"""
+src\ai\fusion_engine\live_fusion_handler.py:391:                logger.error(f"Error getting signal from model {model_id}: {e}")
+src\ai\fusion_engine\live_fusion_handler.py:436:            logger.error(f"Error converting signal from {model_id}: {e}")
+src\ai\fusion_engine\live_fusion_handler.py:440:        """Process signals from queue"""
+src\ai\fusion_engine\live_fusion_handler.py:445:                # Get signal from queue (with timeout)
+src\ai\fusion_engine\live_fusion_handler.py:555:        # Base position size from config
+src\ai\fusion_engine\live_fusion_handler.py:630:        # This would use account equity from broker
+src\ai\fusion_engine\live_fusion_handler.py:642:        """Process orders from queue"""
+src\ai\fusion_engine\live_fusion_handler.py:647:                # Get order from queue
+src\ai\fusion_engine\live_fusion_handler.py:660:                            self._update_positions_from_order(order, result)
+src\ai\fusion_engine\live_fusion_handler.py:688:    def _update_positions_from_order(self, 
+src\ai\fusion_engine\lstm_pipeline_bridge.py:14:from typing import Dict, List, Optional, Any, Tuple
+src\ai\fusion_engine\lstm_pipeline_bridge.py:16:from datetime import datetime, timedelta
+src\ai\fusion_engine\lstm_pipeline_bridge.py:19:from pathlib import Path
+src\ai\fusion_engine\lstm_pipeline_bridge.py:26:# Import from your existing LSTM models
+src\ai\fusion_engine\lstm_pipeline_bridge.py:28:    from src\1 import BaseLSTM
+src\ai\fusion_engine\lstm_pipeline_bridge.py:29:    from src\1 import EquityLSTM
+src\ai\fusion_engine\lstm_pipeline_bridge.py:30:    from src\1 import CommodityLSTM
+src\ai\fusion_engine\lstm_pipeline_bridge.py:31:    from src\1 import OptionsLSTM
+src\ai\fusion_engine\lstm_pipeline_bridge.py:32:    from src\1 import AdaptiveLSTM
+src\ai\fusion_engine\lstm_pipeline_bridge.py:33:    from src\1 import InferenceEngine
+src\ai\fusion_engine\lstm_pipeline_bridge.py:34:    from src\1 import MarketRegimeDetector
+src\ai\fusion_engine\lstm_pipeline_bridge.py:35:    from src\1 import CorrelationEngine
+src\ai\fusion_engine\lstm_pipeline_bridge.py:36:    from src\1 import AnomalyDetector
+src\ai\fusion_engine\lstm_pipeline_bridge.py:37:    from src\1 import PerformanceAnalyzer
+src\ai\fusion_engine\lstm_pipeline_bridge.py:44:from src\1 import DecisionFuser, ModelSignal, SignalType, ModelSource
+src\ai\fusion_engine\lstm_pipeline_bridge.py:45:from src\1 import ConfidenceCalculator
+src\ai\fusion_engine\lstm_pipeline_bridge.py:46:from src\1 import FusionContextManager
+src\ai\fusion_engine\lstm_pipeline_bridge.py:170:        Get predictions from all LSTM models for a symbol
+src\ai\fusion_engine\lstm_pipeline_bridge.py:203:                    logger.error(f"Error getting prediction from {model_type}: {e}")
+src\ai\fusion_engine\lstm_pipeline_bridge.py:208:        """Get prediction from Equity LSTM"""
+src\ai\fusion_engine\lstm_pipeline_bridge.py:241:        """Get prediction from Commodity LSTM"""
+src\ai\fusion_engine\lstm_pipeline_bridge.py:274:        """Get prediction from Options LSTM"""
+src\ai\fusion_engine\lstm_pipeline_bridge.py:307:        """Get prediction from Adaptive LSTM"""
+src\ai\fusion_engine\lstm_pipeline_bridge.py:340:        """Get prediction from any LSTM model"""
+src\ai\fusion_engine\lstm_pipeline_bridge.py:371:        # This would extract features from data
+src\ai\fusion_engine\lstm_pipeline_bridge.py:597:            # Get predictions from all LSTM models
+src\ai\fusion_engine\minimal_components.py:16:from typing import Dict, List, Any, Optional
+src\ai\fusion_engine\minimal_components.py:17:from datetime import datetime, timedelta
+src\ai\fusion_engine\minimal_components.py:37:        from collections import Counter
+src\ai\fusion_engine\minimal_components.py:62:    def optimize_weights_from_performance(self, *args, **kwargs):
+src\ai\fusion_engine\position_manager.py:13:from typing import Dict, List, Optional, Any
+src\ai\fusion_engine\position_manager.py:14:from datetime import datetime, timedelta
+src\ai\fusion_engine\position_manager.py:16:from dataclasses import dataclass
+src\ai\fusion_engine\position_manager.py:17:from enum import Enum
+src\ai\fusion_engine\position_manager.py:114:        # Deduct position value from capital
+src\ai\fusion_engine\position_manager.py:234:        # Calculate win rate from history
+src\ai\fusion_engine\quantum_zen\quantum_zen_fuser.py:14:from datetime import datetime
+src\ai\fusion_engine\quantum_zen\quantum_zen_fuser.py:15:from typing import Dict, List, Optional
+src\ai\fusion_engine\quantum_zen\quantum_zen_fuser.py:20:        from src\1 import QuantumMarketAnalyzer
+src\ai\fusion_engine\quantum_zen\quantum_zen_fuser.py:21:        from src\1 import ZenDecisionEngine
+src\ai\fusion_engine\quantum_zen\__init__.py:6:from datetime import datetime
+src\ai\fusion_engine\regime_adapter.py:5:from datetime import datetime
+src\ai\fusion_engine\regime_adapter.py:15:from typing import Dict, List, Tuple, Optional, Any
+src\ai\fusion_engine\regime_adapter.py:17:from dataclasses import dataclass
+src\ai\fusion_engine\regime_adapter.py:18:from enum import Enum
+src\ai\fusion_engine\risk_manager.py:13:from typing import Any, Dict, List, Optional, Tuple
+src\ai\fusion_engine\risk_manager.py:14:from datetime import datetime, timedelta
+src\ai\fusion_engine\risk_manager.py:159:        # Base target from risk:reward
+src\ai\fusion_engine\streaming_manager.py:16:from typing import Dict, List, Optional, Callable, Any
+src\ai\fusion_engine\streaming_manager.py:17:from datetime import datetime
+src\ai\fusion_engine\streaming_manager.py:19:from threading import Thread, Event
+src\ai\fusion_engine\streaming_manager.py:161:            # Get data from pipeline
+src\ai\fusion_engine\streaming_manager.py:177:            logger.error(f"Polling error for {symbol} from {source}: {e}")
+src\ai\fusion_engine\streaming_manager.py:199:        """Unsubscribe from symbol updates"""
+src\ai\fusion_engine\streaming_manager.py:334:        """Disconnect from WebSocket"""
+src\ai\fusion_engine\technical_levels.py:8:from typing import Dict, List, Any, Optional, Tuple
+src\ai\fusion_engine\technical_levels.py:9:from scipy.signal import argrelextrema
+src\ai\fusion_engine\technical_levels.py:10:from datetime import datetime
+src\ai\fusion_engine\technical_levels.py:279:        """Combine and filter levels from different methods"""
+src\ai\fusion_engine\trading_engine.py:1:from __future__ import annotations
+src\ai\fusion_engine\trading_engine.py:10:from typing import Dict, List, Optional, Any, Tuple
+src\ai\fusion_engine\trading_engine.py:12:from datetime import datetime as dt
+src\ai\fusion_engine\trading_engine.py:31:    from src.ai.fusion_engine.confidence_calculator import ConfidenceCalculator
+src\ai\fusion_engine\trading_engine.py:40:    from src.ai.fusion_engine.weight_optimizer import WeightOptimizer
+src\ai\fusion_engine\trading_engine.py:49:    from src.ai.fusion_engine.voting_system import VotingSystem
+src\ai\fusion_engine\trading_engine.py:58:    from src.ai.fusion_engine.risk_manager import RiskManager
+src\ai\fusion_engine\trading_engine.py:67:    from src.ai.fusion_engine.fusion_context_manager import FusionContextManager
+src\ai\fusion_engine\trading_engine.py:76:    from src.ai.fusion_engine.fusion_logger import FusionLogger
+src\ai\fusion_engine\trading_engine.py:172:    # 🔥 NEW MAIN METHOD: receives trade_plan from governance layers
+src\ai\fusion_engine\trading_engine.py:185:            "note": "Final approval must come from MasterAI + MultiCouncil + GovernanceHub",
+src\ai\fusion_engine\trading_engine.py:333:        # Mock trade plan (from MoneyBrain / MasterAI)
+src\ai\fusion_engine\voting_system.py:22:from typing import Dict, List, Tuple, Optional
+src\ai\fusion_engine\voting_system.py:23:from typing import Any  # EXPLICIT ANY IMPORT
+src\ai\fusion_engine\voting_system.py:24:from datetime import datetime
+src\ai\fusion_engine\voting_system.py:25:from enum import Enum
+src\ai\fusion_engine\voting_system.py:28:from scipy import stats
+src\ai\fusion_engine\voting_system.py:29:from scipy.special import softmax
+src\ai\fusion_engine\voting_system.py:32:from src.ai.fusion_engine.confidence_calculator import ConfidenceCalculator
+src\ai\fusion_engine\voting_system.py:66:        quantum_state[0] = 1.0  # Start from |000⟩
+src\ai\fusion_engine\voting_system.py:430:        # Final decision from global best
+src\ai\fusion_engine\voting_system.py:540:        """Extract feature matrix from signals"""
+src\ai\fusion_engine\weight_optimizer.py:27:from typing import Dict, List, Tuple, Optional
+src\ai\fusion_engine\weight_optimizer.py:28:from typing import Any  # EXPLICIT ANY IMPORT
+src\ai\fusion_engine\weight_optimizer.py:29:from datetime import datetime
+src\ai\fusion_engine\weight_optimizer.py:32:from scipy.optimize import differential_evolution
+src\ai\fusion_engine\weight_optimizer.py:33:from scipy import stats
+src\ai\fusion_engine\weight_optimizer.py:36:from src.ai.fusion_engine.confidence_calculator import ConfidenceCalculator
+src\ai\fusion_engine\weight_optimizer.py:201:        # Sample from posterior
+src\ai\fusion_engine\weight_optimizer.py:265:        """Get action (weights) from policy"""
+src\ai\fusion_engine\weight_optimizer.py:400:        """Extract feature matrix from signals"""
+src\ai\fusion_engine\__init__.py:4:# from .trading_engine import TradingEngine
+src\ai\fusion_engine\__init__.py:5:# from .risk_manager import RiskManager
+src\ai\fusion_engine\__init__.py:6:# from .confidence_calculator import ConfidenceCalculator
+src\ai\fusion_engine\__init__.py:7:# from .weight_optimizer import WeightOptimizer
+src\ai\fusion_engine\__init__.py:8:# from .voting_system import VotingSystem
+src\ai\fusion_engine\__init__.py:11:from .fusion_context_manager import FusionContextManager
+src\ai\fusion_engine\__init__.py:12:from .technical_levels import TechnicalLevelsCalculator
+src\ai\governance\capital_engine.py:1:from dataclasses import dataclass
+src\ai\governance\capital_engine.py:2:from typing import Dict, Any
+src\ai\governance\cost_model_engine.py:1:from dataclasses import dataclass
+src\ai\governance\cost_model_engine.py:2:from typing import Dict, Any
+src\ai\governance\execution_audit_layer.py:1:from datetime import datetime
+src\ai\governance\execution_audit_layer.py:2:from typing import Dict, Any, List
+src\ai\governance\execution_governance_hub.py:5:# ✅ NO IMPORT from execution/*
+src\ai\governance\margin_engine.py:1:from dataclasses import dataclass
+src\ai\governance\margin_engine.py:2:from typing import Dict, Any
+src\ai\intelligence\agents\agents_research\nasa_options_agent.py:6:from .structure_decision_engine import StructureDecisionEngine
+src\ai\intelligence\agents\agents_research\nasa_options_agent.py:7:from .strike_selection_agent import StrikeSelectionAgent
+src\ai\intelligence\agents\agents_research\nasa_options_agent.py:8:from .nasa_options_algorithms import NASAGradeOptionsAlgorithms
+src\ai\intelligence\agents\agents_research\strike_selection_agent.py:5:from datetime import datetime, timedelta
+src\ai\intelligence\agents\agents_research\strike_selection_agent.py:6:from typing import Dict, List, Optional, Tuple
+src\ai\intelligence\agents\agents_research\strike_selection_agent.py:7:from dataclasses import dataclass
+src\ai\intelligence\agents\agents_research\strike_selection_agent.py:8:from enum import Enum
+src\ai\intelligence\agents\agents_research\strike_selection_agent.py:9:from scipy.stats import norm, linregress
+src\ai\intelligence\agents\agents_research\strike_selection_agent.py:37:from datetime import datetime, timedelta
+src\ai\intelligence\agents\agents_research\strike_selection_agent.py:38:from typing import Dict, List, Optional, Tuple, Any
+src\ai\intelligence\agents\agents_research\strike_selection_agent.py:39:from dataclasses import dataclass
+src\ai\intelligence\agents\agents_research\strike_selection_agent.py:40:from enum import Enum
+src\ai\intelligence\agents\agents_research\strike_selection_agent.py:41:from scipy.stats import norm, linregress, percentileofscore
+src\ai\intelligence\agents\agents_research\strike_selection_agent.py:45:from .base_agent import BaseAgent
+src\ai\intelligence\agents\agents_research\strike_selection_agent.py:220:        # In production, this would load from database
+src\ai\intelligence\agents\agents_research\strike_selection_agent.py:784:            'correlation_benefit': 0.15,  # 15% reduction in risk from diversification
+src\ai\intelligence\agents\agents_research\strike_selection_agent.py:881:    print("  from agents import StrikeSelectionAgent")
+src\ai\intelligence\agents\agents_research\strike_selection_agent.py:922:    from agents import StrikeSelectionAgent
+src\ai\intelligence\agents\agents_research\__init__.py:1:from .nasa_options_agent import NASAOptionsAgent
+src\ai\intelligence\agents\agents_research\__init__.py:2:from .nasa_options_algorithms import *
+src\ai\intelligence\agents\base_agent.py:6:from abc import ABC, abstractmethod
+src\ai\intelligence\agents\nasa_options_algorithms.py:8:from typing import Dict, List, Tuple, Optional, Callable
+src\ai\intelligence\agents\nasa_options_algorithms.py:9:from scipy import optimize, stats, interpolate, linalg
+src\ai\intelligence\agents\nasa_options_algorithms.py:10:from scipy.stats import norm
+src\ai\intelligence\agents\nasa_options_algorithms.py:12:from numba import jit, float64, int64
+src\ai\intelligence\agents\nasa_options_algorithms.py:13:from datetime import datetime, timedelta
+src\ai\intelligence\agents\nasa_options_algorithms.py:19:from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
+src\ai\intelligence\agents\nasa_options_algorithms.py:22:from sklearn.gaussian_process import GaussianProcessRegressor
+src\ai\intelligence\agents\nasa_options_algorithms.py:23:from sklearn.gaussian_process.kernels import RBF, Matern, RationalQuadratic
+src\ai\intelligence\agents\nasa_options_algorithms.py:25:from scipy.optimize import minimize, Bounds, LinearConstraint, NonlinearConstraint
+src\ai\intelligence\agents\nasa_options_algorithms.py:236:        Extracts instantaneous volatility from option prices
+src\ai\intelligence\agents\nasa_options_algorithms.py:713:        Calculate implied moments (variance, skewness, kurtosis) from options
+src\ai\intelligence\agents\nasa_options_algorithms.py:750:            # Calculate moments from RND
+src\ai\intelligence\agents\strike_selection_agent.py:8:from typing import Dict, Any, List, Optional
+src\ai\intelligence\agents\strike_selection_agent.py:9:from .base_agent import BaseAgent
+src\ai\intelligence\agents\strike_selection_agent.py:13:    from scipy.stats import norm
+src\ai\intelligence\agents\strike_selection_agent.py:147:        Input: enriched context from OptionsMoneyBrain
+src\ai\intelligence\agents\strike_selection_agent.py:231:            # Distance from spot (normalized)
+src\ai\intelligence\agents\structure_decision_engine.py:11:from typing import Dict, Any, List, Tuple
+src\ai\intelligence\agents\structure_decision_engine.py:12:from enum import Enum
+src\ai\intelligence\agents\structure_decision_engine.py:14:from dataclasses import dataclass
+src\ai\intelligence\agents\structure_decision_engine.py:15:from ai.intelligence.agents.base_agent import BaseAgent
+src\ai\intelligence\agents\structure_decision_engine.py:207:            from .nasa_options_algorithms import NASAOptionsAlgorithms
+src\ai\intelligence\agents\structure_decision_engine.py:271:                avg_win *= 1.15  # Premium selling benefits from high IV
+src\ai\intelligence\agents\structure_decision_engine.py:351:        # Get regime from context
+src\ai\intelligence\agents\structure_decision_engine.py:409:        # REAL DECISION LOGIC FROM TECHNICAL INTELLIGENCE
+src\ai\intelligence\agents\structure_decision_engine.py:1025:                structure = self._select_structure_from_expiry_structures(
+src\ai\intelligence\agents\structure_decision_engine.py:1031:                    "reason": "STRUCTURE_SELECTED_FROM_EXPIRY_MAP"
+src\ai\intelligence\agents\structure_decision_engine.py:1062:    def _select_structure_from_expiry_structures(self, technical_bias: str, context: dict):
+src\ai\intelligence\agents\structure_decision_engine.py:1063:        """Select appropriate structure from expiry_structures dict"""
+src\ai\intelligence\agents\technical_agent.py:8:from typing import Dict, Any
+src\ai\intelligence\agents\technical_agent.py:14:from .base_agent import BaseAgent
+src\ai\intelligence\agents\technical_agent.py:32:            from src.ai.algorithms.deepseek.deepseek_algorithms import DeepSeekAlgorithms
+src\ai\intelligence\agents\technical_agent.py:33:            from src.ai.algorithms.technical_analysis import TechnicalAnalysis
+src\ai\intelligence\agents\technical_agent.py:34:            from src.ai.algorithms.pattern_recognition.quantum_pattern import QuantumPattern
+src\ai\intelligence\agents\test_agents.py:9:        from .base_agent import BaseAgent
+src\ai\intelligence\agents\test_agents.py:10:        from .nasa_options_algorithms import NASAOptionsAlgorithms
+src\ai\intelligence\agents\test_agents.py:11:        from .strike_selection_agent import StrikeSelectionAgent
+src\ai\intelligence\agents\test_agents.py:12:        from .structure_decision_engine import StructureDecisionEngine
+src\ai\intelligence\agents\test_agents.py:13:        from .technical_agent import TechnicalAgent
+src\ai\intelligence\agents\__init__.py:1:from .base_agent import BaseAgent
+src\ai\intelligence\agents\__init__.py:2:from .technical_agent import TechnicalAgent
+src\ai\intelligence\agents\__init__.py:3:from .strike_selection_agent import StrikeSelectionAgent
+src\ai\intelligence\agents\__init__.py:4:from .structure_decision_engine import StructureDecisionEngine
+src\ai\intelligence\agents\__init__.py:5:from .nasa_options_algorithms import NASAOptionsAlgorithms
+src\ai\intelligence\ai_orchestrator\ai_orchestrator.py:1:from ai.intelligence.ai_orchestrator.groq_fast_reasoner import GroqFastReasoner
+src\ai\intelligence\ai_orchestrator\ai_orchestrator.py:2:from ai.intelligence.options.planning_conversation_engine import PlanningConversationEngine
+src\ai\intelligence\ai_orchestrator\ai_orchestrator.py:3:from ai.intelligence.ai_orchestrator.ai_response_validator import AIResponseValidator
+src\ai\intelligence\ai_orchestrator\ai_response_validator.py:5:    PREVENTS AI FROM BECOMING TRADER
+src\ai\intelligence\central_brain.py:23:from datetime import datetime
+src\ai\intelligence\central_brain.py:24:from typing import Dict, Any, Optional, List
+src\ai\intelligence\central_brain.py:195:            from src.ai.app.core.runtime_bridge import runtime_bridge
+src\ai\intelligence\context\context_builder.py:3:# 🔥 REAL FLOW FROM RAW DATA
+src\ai\intelligence\context\context_builder.py:7:# 🔥 FIXED: flow, momentum, gamma calculated from chain
+src\ai\intelligence\context\context_builder.py:22:from datetime import datetime
+src\ai\intelligence\context\context_builder.py:23:from typing import Dict, Any, List, Optional
+src\ai\intelligence\context\context_builder.py:30:    🔥 REAL FLOW FROM RAW DATA
+src\ai\intelligence\context\live_news_context_engine.py:1:from dataclasses import dataclass
+src\ai\intelligence\context\live_news_context_engine.py:2:from typing import Dict, List, Optional
+src\ai\intelligence\context\live_news_context_engine.py:3:from datetime import datetime, timedelta
+src\ai\intelligence\context\__init__.py:1:from .context_builder import ContextBuilder, build_context, build_index_context 
+src\ai\intelligence\copilot\trader_copilot.py:1:from typing import List, Dict, Any, Optional, Tuple
+src\ai\intelligence\copilot\trader_copilot.py:2:from datetime import datetime
+src\ai\intelligence\copilot\trader_copilot.py:31:            from ai.intelligence.copilot.intent_router import IntentRouter
+src\ai\intelligence\copilot\trader_copilot.py:80:            # Extract components from decision payload
+src\ai\intelligence\copilot\trader_copilot.py:241:        """Extract reasoning from structure decision"""
+src\ai\intelligence\copilot\trader_copilot.py:246:        # Generate reasoning from context
+src\ai\intelligence\core\agent_router.py:1:from ai.intelligence.agents.technical_agent import TechnicalAgent
+src\ai\intelligence\core\agent_router.py:2:from ai.intelligence.agents.strike_selection_agent import StrikeSelectionAgent
+src\ai\intelligence\core\agent_router.py:3:from ai.intelligence.agents.structure_decision_engine import StructureDecisionEngine
+src\ai\intelligence\core\segment_adapters\equity_liquidity_filter.py:10:from typing import Dict, List, Tuple, Optional
+src\ai\intelligence\core\segment_adapters\equity_liquidity_filter.py:11:from dataclasses import dataclass
+src\ai\intelligence\core\segment_adapters\equity_liquidity_filter.py:12:from datetime import date, datetime
+src\ai\intelligence\core\segment_adapters\equity_liquidity_filter.py:77:        # In production, this would be from a database
+src\ai\intelligence\core\segment_adapters\equity_liquidity_filter.py:167:        # OI concentration analysis from option chain
+src\ai\intelligence\core\trade_intelligence_orchestrator.py:1:from ai.intelligence.options_money_brain import OptionsMoneyBrain
+src\ai\intelligence\core\trade_intelligence_orchestrator.py:2:from ai.intelligence.core.agent_router import AgentRouter
+src\ai\intelligence\core\trade_intelligence_orchestrator.py:3:from ai.intelligence.trade_governor import TradeGovernor
+src\ai\intelligence\core\trade_intelligence_orchestrator.py:4:from ai.intelligence.execution.execution_payload_builder import ExecutionPayloadBuilder
+src\ai\intelligence\core\trade_intelligence_orchestrator.py:5:from dataclasses import dataclass
+src\ai\intelligence\core\trade_intelligence_orchestrator.py:6:from typing import Dict, Optional, List, Any
+src\ai\intelligence\core\trade_intelligence_orchestrator.py:117:        execution_payload = ExecutionPayloadBuilder.from_intelligence_output(
+src\ai\intelligence\core\trade_intelligence_orchestrator.py:240:        # Extract H-4 components from context
+src\ai\intelligence\core\trade_intelligence_orchestrator.py:424:        # Build context from inputs
+src\ai\intelligence\core\__init__.py:1:from .trade_intelligence_orchestrator import TradeIntelligenceOrchestrator
+src\ai\intelligence\interface\interaction_controller.py:7:from typing import Dict, Any, Optional, Tuple
+src\ai\intelligence\interface\interaction_controller.py:8:from datetime import datetime
+src\ai\intelligence\interface\interaction_controller.py:32:            from ai.intelligence.live.mode_governor import AIModeGovernor
+src\ai\intelligence\interface\interaction_controller.py:33:            from ai.intelligence.voice.intent_classifier import IntentClassifier
+src\ai\intelligence\interface\interaction_controller.py:177:        # Get explanation from copilot if available
+src\ai\intelligence\interface\interaction_controller.py:387:        Extract trade ID from content (basic)
+src\ai\intelligence\interface\interaction_controller.py:431:            exp_time = datetime.fromisoformat(exp_data["timestamp"])
+src\ai\intelligence\interface\voice_interface.py:1:from ai.intelligence.runtime.ai_mode_governor import AIModeGovernor
+src\ai\intelligence\interface\voice_interface.py:2:from ai.intelligence.interface.intent_classifier import IntentClassifier
+src\ai\intelligence\live\execution_safety_gate.py:3:from datetime import datetime, time
+src\ai\intelligence\live\execution_safety_gate.py:4:from typing import Dict
+src\ai\intelligence\live\execution_safety_gate.py:103:            start = time.fromisoformat(window["start"])
+src\ai\intelligence\live\execution_safety_gate.py:104:            end = time.fromisoformat(window["end"])
+src\ai\intelligence\live\live_market_conversation_controller.py:3:from datetime import datetime
+src\ai\intelligence\live\live_market_conversation_controller.py:4:from typing import Dict, List
+src\ai\intelligence\live\live_position_intelligence.py:7:from ai.intelligence.options.live_position_intelligence import *
+src\ai\intelligence\live\live_trade_support_facade.py:3:from datetime import datetime
+src\ai\intelligence\live\live_trade_support_facade.py:4:from typing import Dict, Optional
+src\ai\intelligence\live\live_trade_support_facade.py:6:from ai.intelligence.live.execution_safety_gate import ExecutionSafetyGate
+src\ai\intelligence\live\live_trade_support_facade.py:7:from ai.intelligence.live.live_market_conversation_controller import LiveMarketConversationController
+src\ai\intelligence\live\live_trade_support_facade.py:8:from ai.intelligence.live.live_position_intelligence import LivePositionIntelligence
+src\ai\intelligence\live\live_trade_support_facade.py:9:from ai.intelligence.options.expiry_day_killer_mode import ExpiryDayKillerMode
+src\ai\intelligence\live\position_aware_interference.py:1:from dataclasses import dataclass
+src\ai\intelligence\live\position_aware_interference.py:2:from typing import Dict, Optional
+src\ai\intelligence\live\position_aware_interference.py:3:from datetime import datetime
+src\ai\intelligence\live\silence_mode_controller.py:1:from typing import Optional, Dict, List
+src\ai\intelligence\live\silence_mode_controller.py:2:from datetime import datetime
+src\ai\intelligence\live\silence_mode_controller.py:3:from dataclasses import dataclass
+src\ai\intelligence\live\silence_mode_controller.py:186:        """Activate silence mode from UI"""
+src\ai\intelligence\live\silence_mode_controller.py:197:        """Deactivate silence mode from UI"""
+src\ai\intelligence\live\voice_morning_brief.py:2:from datetime import datetime
+src\ai\intelligence\master\context_snapshot.py:12:from dataclasses import dataclass
+src\ai\intelligence\master\context_snapshot.py:13:from typing import Dict, List
+src\ai\intelligence\master\signal_consensus_engine.py:12:from dataclasses import dataclass
+src\ai\intelligence\master\signal_consensus_engine.py:13:from typing import Dict, List
+src\ai\intelligence\memory\post_trade_memory_writer.py:3:from datetime import datetime
+src\ai\intelligence\memory\post_trade_memory_writer.py:4:from typing import Dict, List, Optional
+src\ai\intelligence\money_brain\confidence_evolution.py:4:    Learns from real performance.
+src\ai\intelligence\money_brain\market_selection_brain.py:6:from typing import Dict, Any, Optional, List
+src\ai\intelligence\money_brain\market_selection_brain.py:31:            time_regime: Output from TimeRegimeGovernor
+src\ai\intelligence\money_brain\market_selection_brain.py:64:            time_regime: From TimeRegimeGovernor.get_time_regime()
+src\ai\intelligence\money_brain\master_money_orchestrator.py:3:from datetime import datetime, timedelta
+src\ai\intelligence\money_brain\master_money_orchestrator.py:28:    from src.ai.intelligence.money_memory.market_memory import MarketMemory
+src\ai\intelligence\money_brain\master_money_orchestrator.py:37:    from src.ai.intelligence.money_brain.confidence_evolution import ConfidenceEvolutionEngine
+src\ai\intelligence\money_brain\master_money_orchestrator.py:46:    from src.ai.intelligence.money_memory.self_improvement_controller import SelfImprovementController
+src\ai\intelligence\money_brain\master_money_orchestrator.py:54:# ==================== DIRECT IMPORTS - ALL FROM SAME DIRECTORY ====================
+src\ai\intelligence\money_brain\master_money_orchestrator.py:56:    from src.ai.intelligence.money_brain.trade_journal import TradeJournal
+src\ai\intelligence\money_brain\master_money_orchestrator.py:63:    from src.ai.intelligence.money_brain.performance_tracker import PerformanceTracker
+src\ai\intelligence\money_brain\master_money_orchestrator.py:70:    from src.ai.intelligence.money_brain.confidence_calibrator import ConfidenceCalibrator
+src\ai\intelligence\money_brain\master_money_orchestrator.py:77:    from src.ai.intelligence.money_brain.pattern_recognition_brain import PatternRecognitionBrain
+src\ai\intelligence\money_brain\master_money_orchestrator.py:84:    from src.ai.intelligence.money_brain.planning_engine import PlanningEngine
+src\ai\intelligence\money_brain\master_money_orchestrator.py:91:    from src.ai.intelligence.money_brain.planning_chat import PlanningChat
+src\ai\intelligence\money_brain\master_money_orchestrator.py:98:    from src.ai.intelligence.money_brain.next_day_planner import NextDayPlanner
+src\ai\intelligence\money_brain\master_money_orchestrator.py:105:    from src.ai.intelligence.money_brain.learning_report_generator import LearningReportGenerator
+src\ai\intelligence\money_brain\master_money_orchestrator.py:113:    from src.ai.intelligence.strategy_brain.trade_horizon_engine import TradeHorizonEngine
+src\ai\intelligence\money_brain\master_money_orchestrator.py:344:        """Determine asset class from symbol - CLEAN ROUTING"""
+src\ai\intelligence\money_brain\master_money_orchestrator.py:904:        """Perform AI learning from trade using SINGLE learning brain"""
+src\ai\intelligence\money_brain\money_edge_brain.py:8:🔥 FIXED: Direction now properly passed from analysis to return (CALL/PUT, not NEUTRAL)
+src\ai\intelligence\money_brain\money_edge_brain.py:11:from typing import Dict, Any, Tuple, Optional
+src\ai\intelligence\money_brain\money_edge_brain.py:93:        # Extract bias and trend from context
+src\ai\intelligence\money_brain\money_edge_brain.py:131:            # Need to determine flow direction from context
+src\ai\intelligence\money_brain\money_edge_brain.py:247:        Changes from previous version:
+src\ai\intelligence\money_brain\money_edge_brain.py:254:        # Get market state from context (handle both dict and object)
+src\ai\intelligence\money_brain\money_edge_brain.py:289:                # Extract penalty value from string like "NEUTRAL_BIAS(-0.2)"
+src\ai\intelligence\money_brain\next_day_planner.py:7:from src.ai.intelligence.money_brain.planning_chat import PlanningChat
+src\ai\intelligence\money_brain\performance_tracker.py:12:from typing import Dict, Any, List, Optional
+src\ai\intelligence\money_brain\performance_tracker.py:13:from datetime import datetime
+src\ai\intelligence\money_brain\performance_tracker.py:77:    def _calculate_drawdown_from_curve(self) -> float:
+src\ai\intelligence\money_brain\performance_tracker.py:79:        Calculate maximum drawdown from equity curve
+src\ai\intelligence\money_brain\performance_tracker.py:108:        max_dd_from_curve = self._calculate_drawdown_from_curve()
+src\ai\intelligence\money_brain\performance_tracker.py:113:            "max_drawdown_from_curve": round(max_dd_from_curve, 2),
+src\ai\intelligence\money_brain\performance_tracker.py:279:        max_dd_from_curve = self._calculate_drawdown_from_curve()
+src\ai\intelligence\money_brain\performance_tracker.py:284:            "max_drawdown_from_curve": round(max_dd_from_curve, 2),
+src\ai\intelligence\money_brain\performance_tracker.py:294:            from src.config.trading_config import (
+src\ai\intelligence\money_brain\planning_engine.py:6:from src.ai.intelligence.money_brain.planning_chat import PlanningChatEngine
+src\ai\intelligence\money_brain\self_improvement_controller.py:8:from typing import Dict, Any, List
+src\ai\intelligence\money_brain\self_improvement_controller.py:10:from datetime import datetime
+src\ai\intelligence\money_brain\self_improvement_controller.py:12:from .trade_memory_store import TradeMemoryStore, TradeMemory
+src\ai\intelligence\money_brain\self_improvement_controller.py:13:from .trade_journal_engine import TradeJournalEngine
+src\ai\intelligence\money_brain\self_improvement_controller.py:14:from .pattern_learning_brain import PatternLearningBrain
+src\ai\intelligence\money_brain\self_improvement_controller.py:15:from .strategy_performance_tracker import StrategyPerformanceTracker
+src\ai\intelligence\money_brain\self_improvement_controller.py:16:from .time_segment_memory import TimeSegmentMemory
+src\ai\intelligence\money_brain\self_improvement_controller.py:17:from .confidence_calibration_engine import ConfidenceCalibrationEngine
+src\ai\intelligence\money_brain\self_improvement_controller.py:23:        from src.ai.memory.structured_memory_engine import StructuredMemoryEngine
+src\ai\intelligence\money_brain\self_improvement_controller.py:62:        """Initialize learning from existing data"""
+src\ai\intelligence\money_brain\self_improvement_controller.py:175:        Called from scan_engine.py for Injection #1 and #2
+src\ai\intelligence\money_brain\self_improvement_controller.py:184:        # Collect advice from all modules
+src\ai\intelligence\money_brain\self_improvement_controller.py:213:        # Get risk multiplier from confidence engine (for Injection #2)
+src\ai\intelligence\money_brain\self_improvement_controller.py:283:        # Get data from all modules
+src\ai\intelligence\money_brain\self_improvement_controller.py:331:        """Extract key learning points from all modules"""
+src\ai\intelligence\money_brain\self_improvement_controller.py:334:        # From pattern brain
+src\ai\intelligence\money_brain\self_improvement_controller.py:340:        # From time memory
+src\ai\intelligence\money_brain\self_improvement_controller.py:345:        # From strategy tracker
+src\ai\intelligence\money_brain\time_regime_governor.py:6:from datetime import datetime, time
+src\ai\intelligence\money_brain\time_regime_governor.py:7:from typing import Dict, Any, Optional
+src\ai\intelligence\money_brain\__init__.py:6:from .time_regime_governor import TimeRegimeGovernor
+src\ai\intelligence\money_brain\__init__.py:7:from .market_selection_brain import MarketSelectionBrain
+src\ai\intelligence\money_brain\__init__.py:8:from .money_edge_brain import MoneyEdgeBrain
+src\ai\intelligence\money_brain\__init__.py:9:from .strategy_selection_brain import StrategySelectionBrain
+src\ai\intelligence\money_brain\__init__.py:10:from .strike_price_brain import StrikePriceBrain
+src\ai\intelligence\money_brain\__init__.py:11:from .risk_quantity_brain import RiskQuantityBrain
+src\ai\intelligence\money_brain\__init__.py:12:from .explainability_brain import ExplainabilityBrain
+src\ai\intelligence\money_brain\__init__.py:13:from .master_money_orchestrator import MasterMoneyOrchestrator
+src\ai\intelligence\money_brain\__init__.py:14:from .confidence_calibrator import ConfidenceCalibrator
+src\ai\intelligence\money_brain\__init__.py:15:from .pattern_recognition_brain import PatternRecognitionBrain
+src\ai\intelligence\money_brain\__init__.py:16:from .planning_chat import PlanningChat
+src\ai\intelligence\money_brain\__init__.py:17:from .self_improvement_engine import SelfImprovementEngine
+src\ai\intelligence\money_memory\archive\trade_journal_engine.py:6:from typing import Dict, Any
+src\ai\intelligence\money_memory\archive\trade_journal_engine.py:7:from datetime import datetime
+src\ai\intelligence\money_memory\archive\trade_memory_store.py:11:from datetime import datetime
+src\ai\intelligence\money_memory\archive\trade_memory_store.py:12:from typing import Dict, Any, List
+src\ai\intelligence\money_memory\archive\trade_memory_store.py:13:from dataclasses import dataclass, asdict
+src\ai\intelligence\money_memory\archive\trade_memory_store.py:17:    """Navigate up from this file to find the project root (where 'src' lives)."""
+src\ai\intelligence\money_memory\archive\trade_memory_store.py:140:        """Get all trades from memory"""
+src\ai\intelligence\money_memory\archive\trade_memory_store.py:145:        cursor.execute('SELECT * FROM trades ORDER BY timestamp DESC')
+src\ai\intelligence\money_memory\archive\trade_memory_store.py:185:            'SELECT * FROM trades WHERE segment = ? ORDER BY timestamp DESC',
+src\ai\intelligence\money_memory\archive\trade_memory_store.py:200:            'SELECT * FROM trades WHERE strategy = ? ORDER BY timestamp DESC',
+src\ai\intelligence\money_memory\archive\trade_memory_store.py:239:        cursor.execute('SELECT COUNT(*) FROM trades')
+src\ai\intelligence\money_memory\archive\trade_memory_store.py:242:        cursor.execute('SELECT COUNT(*) FROM trades WHERE result = "WIN"')
+src\ai\intelligence\money_memory\archive\trade_memory_store.py:245:        cursor.execute('SELECT COUNT(*) FROM trades WHERE result = "LOSS"')
+src\ai\intelligence\money_memory\archive\trade_memory_store.py:248:        cursor.execute('SELECT COUNT(DISTINCT strategy) FROM trades')
+src\ai\intelligence\money_memory\archive\trade_memory_store.py:251:        cursor.execute('SELECT COUNT(DISTINCT segment) FROM trades')
+src\ai\intelligence\money_memory\capital_mood_governor.py:5:Mood is derived from recent performance, volatility regime, and trade success rate.
+src\ai\intelligence\money_memory\capital_mood_governor.py:9:from datetime import datetime, timedelta
+src\ai\intelligence\money_memory\confidence_calibration_engine.py:6:from typing import Dict, Any, List
+src\ai\intelligence\money_memory\confidence_calibration_engine.py:7:from collections import deque
+src\ai\intelligence\money_memory\market_memory.py:3:from datetime import datetime
+src\ai\intelligence\money_memory\msb_core.py:3:from enum import Enum
+src\ai\intelligence\money_memory\msb_core.py:4:from dataclasses import dataclass
+src\ai\intelligence\money_memory\msb_core.py:5:from typing import Dict, Any
+src\ai\intelligence\money_memory\pattern_learning_brain.py:7:from collections import defaultdict
+src\ai\intelligence\money_memory\pattern_learning_brain.py:8:from typing import Dict, Any, List, Tuple
+src\ai\intelligence\money_memory\pattern_learning_brain.py:67:        """Extract hour from timestamp"""
+src\ai\intelligence\money_memory\pattern_learning_brain.py:69:            from datetime import datetime
+src\ai\intelligence\money_memory\pattern_learning_brain.py:70:            dt = datetime.fromisoformat(timestamp.replace('Z', '+00:00'))
+src\ai\intelligence\money_memory\pattern_learning_brain.py:78:            from datetime import datetime
+src\ai\intelligence\money_memory\pattern_learning_brain.py:79:            dt = datetime.fromisoformat(timestamp.replace('Z', '+00:00'))
+src\ai\intelligence\money_memory\pattern_learning_brain.py:117:                # Create hour_group from hour column
+src\ai\intelligence\money_memory\self_improvement_controller.py:8:from typing import Dict, Any, List
+src\ai\intelligence\money_memory\self_improvement_controller.py:10:from datetime import datetime
+src\ai\intelligence\money_memory\self_improvement_controller.py:12:from .trade_memory_store import TradeMemoryStore, TradeMemory
+src\ai\intelligence\money_memory\self_improvement_controller.py:13:from .trade_journal_engine import TradeJournalEngine
+src\ai\intelligence\money_memory\self_improvement_controller.py:14:from .pattern_learning_brain import PatternLearningBrain
+src\ai\intelligence\money_memory\self_improvement_controller.py:15:from .strategy_performance_tracker import StrategyPerformanceTracker
+src\ai\intelligence\money_memory\self_improvement_controller.py:16:from .time_segment_memory import TimeSegmentMemory
+src\ai\intelligence\money_memory\self_improvement_controller.py:17:from .confidence_calibration_engine import ConfidenceCalibrationEngine
+src\ai\intelligence\money_memory\self_improvement_controller.py:23:        from src.ai.memory.structured_memory_engine import StructuredMemoryEngine
+src\ai\intelligence\money_memory\self_improvement_controller.py:62:        """Initialize learning from existing data"""
+src\ai\intelligence\money_memory\self_improvement_controller.py:175:        Called from scan_engine.py for Injection #1 and #2
+src\ai\intelligence\money_memory\self_improvement_controller.py:184:        # Collect advice from all modules
+src\ai\intelligence\money_memory\self_improvement_controller.py:213:        # Get risk multiplier from confidence engine (for Injection #2)
+src\ai\intelligence\money_memory\self_improvement_controller.py:283:        # Get data from all modules
+src\ai\intelligence\money_memory\self_improvement_controller.py:331:        """Extract key learning points from all modules"""
+src\ai\intelligence\money_memory\self_improvement_controller.py:334:        # From pattern brain
+src\ai\intelligence\money_memory\self_improvement_controller.py:340:        # From time memory
+src\ai\intelligence\money_memory\self_improvement_controller.py:345:        # From strategy tracker
+src\ai\intelligence\money_memory\strategy_performance_tracker.py:6:from typing import Dict, Any, List
+src\ai\intelligence\money_memory\strategy_performance_tracker.py:7:from collections import defaultdict
+src\ai\intelligence\money_memory\time_segment_memory.py:6:from typing import Dict, Any, List
+src\ai\intelligence\money_memory\time_segment_memory.py:7:from datetime import datetime, time
+src\ai\intelligence\money_memory\time_segment_memory.py:138:            dt = datetime.fromisoformat(timestamp.replace('Z', '+00:00'))
+src\ai\intelligence\money_memory\trade_journal_engine.py:6:from typing import Dict, Any
+src\ai\intelligence\money_memory\trade_journal_engine.py:7:from datetime import datetime
+src\ai\intelligence\money_memory\trade_memory_store.py:11:from datetime import datetime
+src\ai\intelligence\money_memory\trade_memory_store.py:12:from typing import Dict, Any, List
+src\ai\intelligence\money_memory\trade_memory_store.py:13:from dataclasses import dataclass, asdict
+src\ai\intelligence\money_memory\trade_memory_store.py:17:    """Navigate up from this file to find the project root (where 'src' lives)."""
+src\ai\intelligence\money_memory\trade_memory_store.py:140:        """Get all trades from memory"""
+src\ai\intelligence\money_memory\trade_memory_store.py:145:        cursor.execute('SELECT * FROM trades ORDER BY timestamp DESC')
+src\ai\intelligence\money_memory\trade_memory_store.py:185:            'SELECT * FROM trades WHERE segment = ? ORDER BY timestamp DESC',
+src\ai\intelligence\money_memory\trade_memory_store.py:200:            'SELECT * FROM trades WHERE strategy = ? ORDER BY timestamp DESC',
+src\ai\intelligence\money_memory\trade_memory_store.py:239:        cursor.execute('SELECT COUNT(*) FROM trades')
+src\ai\intelligence\money_memory\trade_memory_store.py:242:        cursor.execute('SELECT COUNT(*) FROM trades WHERE result = "WIN"')
+src\ai\intelligence\money_memory\trade_memory_store.py:245:        cursor.execute('SELECT COUNT(*) FROM trades WHERE result = "LOSS"')
+src\ai\intelligence\money_memory\trade_memory_store.py:248:        cursor.execute('SELECT COUNT(DISTINCT strategy) FROM trades')
+src\ai\intelligence\money_memory\trade_memory_store.py:251:        cursor.execute('SELECT COUNT(DISTINCT segment) FROM trades')
+src\ai\intelligence\money_memory\__init__.py:3:AI that learns from every trade, builds experience
+src\ai\intelligence\money_memory\__init__.py:5:from .market_memory import MarketMemory
+src\ai\intelligence\money_memory\__init__.py:6:from .trade_memory_store import TradeMemoryStore, TradeMemory
+src\ai\intelligence\money_memory\__init__.py:7:from .trade_journal_engine import TradeJournalEngine
+src\ai\intelligence\money_memory\__init__.py:8:from .pattern_learning_brain import PatternLearningBrain
+src\ai\intelligence\money_memory\__init__.py:9:from .strategy_performance_tracker import StrategyPerformanceTracker
+src\ai\intelligence\money_memory\__init__.py:10:from .time_segment_memory import TimeSegmentMemory
+src\ai\intelligence\money_memory\__init__.py:11:from .confidence_calibration_engine import ConfidenceCalibrationEngine
+src\ai\intelligence\money_memory\__init__.py:12:from .self_improvement_controller import SelfImprovementController
+src\ai\intelligence\options\chart_context_engine.py:1:from dataclasses import dataclass
+src\ai\intelligence\options\chart_context_engine.py:2:from typing import Dict, List
+src\ai\intelligence\options\commodity_contract_guard.py:1:from dataclasses import dataclass
+src\ai\intelligence\options\commodity_contract_guard.py:2:from datetime import date
+src\ai\intelligence\options\commodity_contract_guard.py:3:from typing import Optional
+src\ai\intelligence\options\commodity_contract_guard.py:16:    Guards commodity option trades from delivery,
+src\ai\intelligence\options\deep_chart_reader.py:1:from dataclasses import dataclass
+src\ai\intelligence\options\deep_chart_reader.py:2:from typing import List, Dict
+src\ai\intelligence\options\equity_liquidity_filter.py:1:from dataclasses import dataclass
+src\ai\intelligence\options\equity_liquidity_filter.py:2:from typing import Dict
+src\ai\intelligence\options\expiry_day_killer_mode.py:3:from datetime import datetime, time
+src\ai\intelligence\options\expiry_day_killer_mode.py:4:from typing import Dict, List, Optional, Any
+src\ai\intelligence\options\expiry_day_playbook_engine.py:3:from typing import Dict, List
+src\ai\intelligence\options\expiry_day_playbook_engine.py:4:from datetime import time
+src\ai\intelligence\options\expiry_day_playbook_engine.py:126:            self.notes.append("Away from pain = avoid gambling")
+src\ai\intelligence\options\expiry_day_playbook_engine.py:198:        # 4. Additional checks from market structure
+src\ai\intelligence\options\expiry_intelligence.py:24:from datetime import datetime, date, timedelta
+src\ai\intelligence\options\expiry_intelligence.py:25:from typing import Dict, Any, List, Optional, Tuple
+src\ai\intelligence\options\expiry_intelligence.py:471:                # Find spot from context or estimate
+src\ai\intelligence\options\expiry_intelligence.py:882:    from datetime import datetime, timedelta
+src\ai\intelligence\options\expiry_mode_governor.py:9:from typing import Dict, Any, List, Optional
+src\ai\intelligence\options\expiry_mode_governor.py:10:from dataclasses import dataclass
+src\ai\intelligence\options\expiry_mode_governor.py:11:from datetime import datetime, time
+src\ai\intelligence\options\expiry_strategy_filter.py:13:from dataclasses import dataclass
+src\ai\intelligence\options\expiry_strategy_filter.py:14:from typing import List, Dict, Any
+src\ai\intelligence\options\expiry_strategy_filter.py:15:from datetime import datetime, timedelta
+src\ai\intelligence\options\expiry_strategy_filter.py:120:        # 2. DEFAULT BAN (LEARNED FROM LOSSES)
+src\ai\intelligence\options\expiry_strategy_filter.py:360:⚠️ DO NOT TRADE - System is protecting you from:
+src\ai\intelligence\options\expiry_strike_gravity.py:13:from dataclasses import dataclass
+src\ai\intelligence\options\expiry_strike_gravity.py:14:from typing import Dict, List, Any
+src\ai\intelligence\options\false_breakout_detector.py:12:from dataclasses import dataclass
+src\ai\intelligence\options\false_breakout_detector.py:13:from typing import Dict, List
+src\ai\intelligence\options\gamma_exposure_engine.py:31:from datetime import datetime, timedelta
+src\ai\intelligence\options\gamma_exposure_engine.py:32:from typing import Dict, List, Optional, Tuple, Any, Union
+src\ai\intelligence\options\gamma_exposure_engine.py:33:from dataclasses import dataclass, field
+src\ai\intelligence\options\gamma_exposure_engine.py:34:from enum import Enum
+src\ai\intelligence\options\gamma_exposure_engine.py:36:from scipy import stats
+src\ai\intelligence\options\gamma_exposure_engine.py:37:from scipy.optimize import brentq
+src\ai\intelligence\options\gamma_exposure_engine.py:41:from collections import defaultdict
+src\ai\intelligence\options\gamma_exposure_engine.py:107:    distance_from_spot: float = 0.0
+src\ai\intelligence\options\gamma_exposure_engine.py:125:            'distance': round(self.distance_from_spot, 2),
+src\ai\intelligence\options\gamma_exposure_engine.py:622:                distance_from_spot=distance,
+src\ai\intelligence\options\institutional_liquidity_engine.py:16:from typing import Dict, Any, List, Optional, Tuple
+src\ai\intelligence\options\institutional_liquidity_engine.py:17:from dataclasses import dataclass
+src\ai\intelligence\options\institutional_liquidity_engine.py:18:from enum import Enum
+src\ai\intelligence\options\institutional_liquidity_engine.py:20:from collections import deque
+src\ai\intelligence\options\intraday_micro_timing_engine.py:3:from datetime import time, datetime, timedelta
+src\ai\intelligence\options\intraday_micro_timing_engine.py:4:from typing import Dict, Optional, Any, List
+src\ai\intelligence\options\intraday_micro_timing_engine.py:9:    from src.ai.intelligence.core.market_session_manager import market_session
+src\ai\intelligence\options\intraday_micro_timing_engine.py:36:    🔧 FIXED: TRAP_ZONE double-message issue - now checks minutes_from_open explicitly
+src\ai\intelligence\options\intraday_micro_timing_engine.py:38:    Windows based on minutes from market open (9:15 AM):
+src\ai\intelligence\options\intraday_micro_timing_engine.py:121:            "default_action": "SCALP",  # Default changed from AVOID to SCALP
+src\ai\intelligence\options\intraday_micro_timing_engine.py:136:    def _get_minutes_from_open(self, now: Optional[time] = None) -> float:
+src\ai\intelligence\options\intraday_micro_timing_engine.py:147:            Minutes from market open (float)
+src\ai\intelligence\options\intraday_micro_timing_engine.py:166:        minutes_from_open = diff_seconds / 60.0
+src\ai\intelligence\options\intraday_micro_timing_engine.py:168:        return minutes_from_open
+src\ai\intelligence\options\intraday_micro_timing_engine.py:172:        Get current trading window based on minutes from market open
+src\ai\intelligence\options\intraday_micro_timing_engine.py:186:        minutes_from_open = self._get_minutes_from_open(now)
+src\ai\intelligence\options\intraday_micro_timing_engine.py:189:        if minutes_from_open < 0:
+src\ai\intelligence\options\intraday_micro_timing_engine.py:192:                "minutes_from_open": round(minutes_from_open, 1),
+src\ai\intelligence\options\intraday_micro_timing_engine.py:208:            if min_start <= minutes_from_open < min_end:
+src\ai\intelligence\options\intraday_micro_timing_engine.py:211:                    "minutes_from_open": round(minutes_from_open, 1),
+src\ai\intelligence\options\intraday_micro_timing_engine.py:227:            "minutes_from_open": round(minutes_from_open, 1),
+src\ai\intelligence\options\intraday_micro_timing_engine.py:321:        🔧 FIXED: TRAP_ZONE double-message issue - now checks minutes_from_open explicitly
+src\ai\intelligence\options\intraday_micro_timing_engine.py:347:        # Get minutes from open for logging
+src\ai\intelligence\options\intraday_micro_timing_engine.py:348:        minutes_from_open = self._get_minutes_from_open(now)
+src\ai\intelligence\options\intraday_micro_timing_engine.py:384:        # 🔧 FIXED: TRAP ZONE - Only block if minutes_from_open <= 5
+src\ai\intelligence\options\intraday_micro_timing_engine.py:387:            if minutes_from_open <= 5:
+src\ai\intelligence\options\intraday_micro_timing_engine.py:393:                self.logger.info(f"🔴 TRAP ZONE active: {minutes_from_open:.1f}min from open - avoiding trades")
+src\ai\intelligence\options\intraday_micro_timing_engine.py:399:                reasons.append(f"⚠️ TRAP_ZONE window but {minutes_from_open:.1f}min from open - allowing as fallback")
+src\ai\intelligence\options\intraday_micro_timing_engine.py:401:                self.logger.warning(f"⚠️ TRAP_ZONE inconsistency: {minutes_from_open:.1f}min from open")
+src\ai\intelligence\options\intraday_micro_timing_engine.py:486:            "minutes_from_open": round(minutes_from_open, 1),
+src\ai\intelligence\options\intraday_micro_timing_engine.py:537:            # Double-check minutes_from_open to be safe
+src\ai\intelligence\options\intraday_micro_timing_engine.py:538:            if result["minutes_from_open"] <= 5:
+src\ai\intelligence\options\intraday_micro_timing_engine.py:551:                    "time": "15-120 min from open",
+src\ai\intelligence\options\intraday_micro_timing_engine.py:557:                    "time": "5-15 min from open",
+src\ai\intelligence\options\intraday_micro_timing_engine.py:563:                    "time": "180+ min from open",
+src\ai\intelligence\options\intraday_micro_timing_engine.py:569:                "TRAP_ZONE (0-5 min from open) ⚠️ ABSOLUTE NO-TRADE",
+src\ai\intelligence\options\intraday_micro_timing_engine.py:570:                "COOLDOWN (120-180 min from open)",
+src\ai\intelligence\options\intraday_micro_timing_engine.py:575:            "trap_fix": "🔧 TRAP_ZONE now checks minutes_from_open explicitly"
+src\ai\intelligence\options\intraday_micro_timing_engine.py:594:        minutes_from_open = self._get_minutes_from_open(now)
+src\ai\intelligence\options\intraday_micro_timing_engine.py:596:        in_trap_zone = 0 <= minutes_from_open < 5
+src\ai\intelligence\options\intraday_micro_timing_engine.py:597:        seconds_remaining = max(0, (5 - minutes_from_open) * 60) if in_trap_zone else 0
+src\ai\intelligence\options\intraday_micro_timing_engine.py:603:            "minutes_from_open": round(minutes_from_open, 1),
+src\ai\intelligence\options\intraday_micro_timing_engine.py:629:            "trap_fix": "🔧 TRAP_ZONE now checks minutes_from_open explicitly"
+src\ai\intelligence\options\intraday_micro_window.py:7:from dataclasses import dataclass
+src\ai\intelligence\options\intraday_micro_window.py:8:from datetime import time
+src\ai\intelligence\options\intraday_micro_window.py:9:from typing import List
+src\ai\intelligence\options\live_position_intelligence.py:3:from datetime import datetime, time
+src\ai\intelligence\options\live_position_intelligence.py:4:from typing import Dict, List
+src\ai\intelligence\options\live_position_manager.py:1:from typing import Dict
+src\ai\intelligence\options\live_position_manager.py:2:from ai.intelligence.options.deep_chart_reader import DeepChartState
+src\ai\intelligence\options\market_intent_engine.py:3:from datetime import time
+src\ai\intelligence\options\market_intent_engine.py:4:from typing import Dict, List, Optional
+src\ai\intelligence\options\options_money_brain old.py:11:from dataclasses import dataclass
+src\ai\intelligence\options\options_money_brain old.py:12:from typing import List, Dict, Any, Optional, Tuple
+src\ai\intelligence\options\options_money_brain old.py:13:from datetime import datetime, time
+src\ai\intelligence\options\options_money_brain old.py:18:from src.ai.app.core.runtime_bridge import runtime_bridge
+src\ai\intelligence\options\options_money_brain old.py:24:    from src.ai.intelligence.options.option_price_validator import OptionPriceValidator
+src\ai\intelligence\options\options_money_brain old.py:32:    from src.ai.intelligence.options.order_book_depth import OrderBookDepthAnalyzer
+src\ai\intelligence\options\options_money_brain old.py:40:    from src.ai.intelligence.options.options_strike_selector import strike_selector
+src\ai\intelligence\options\options_money_brain old.py:48:    from src.ai.intelligence.agents.structure_decision_engine import StructureDecisionEngine
+src\ai\intelligence\options\options_money_brain old.py:57:    from src.ai.zen.zen_decision_engine import ZenDecisionEngine
+src\ai\intelligence\options\options_money_brain old.py:66:    from src.ai.intelligence.options.technical_levels import TechnicalLevels
+src\ai\intelligence\options\options_money_brain old.py:244:                from src.ai.memory.structured_memory_engine import structured_memory_engine
+src\ai\intelligence\options\options_money_brain old.py:521:        print(f"   Trade Mode from edge: {trade_mode}")
+src\ai\intelligence\options\options_money_brain old.py:791:                print(f"   ✅ Real {option_type} price from chain: ₹{ltp:.2f}")
+src\ai\intelligence\options\options_money_brain old.py:800:                        print(f"   ✅ Real {option_type} price from flat chain: ₹{ltp:.2f}")
+src\ai\intelligence\options\options_money_brain old.py:808:                    print(f"   ✅ Real {option_type} price from adapter: ₹{ltp:.2f}")
+src\ai\intelligence\options\options_money_brain old.py:998:                volume=volume, direction=trend, iv_from_chain=iv
+src\ai\intelligence\options\options_money_brain.py:9:from dataclasses import dataclass
+src\ai\intelligence\options\options_money_brain.py:10:from typing import List, Dict, Any, Optional, Tuple
+src\ai\intelligence\options\options_money_brain.py:11:from datetime import datetime, time
+src\ai\intelligence\options\options_money_brain.py:16:from src.ai.app.core.runtime_bridge import runtime_bridge
+src\ai\intelligence\options\options_money_brain.py:22:    from src.ai.intelligence.options.option_price_validator import OptionPriceValidator
+src\ai\intelligence\options\options_money_brain.py:30:    from src.ai.intelligence.options.order_book_depth import OrderBookDepthAnalyzer
+src\ai\intelligence\options\options_money_brain.py:38:    from src.ai.intelligence.options.options_strike_selector import strike_selector
+src\ai\intelligence\options\options_money_brain.py:46:    from src.ai.intelligence.agents.structure_decision_engine import StructureDecisionEngine
+src\ai\intelligence\options\options_money_brain.py:55:    from src.ai.zen.zen_decision_engine import ZenDecisionEngine
+src\ai\intelligence\options\options_money_brain.py:64:    from src.ai.intelligence.options.technical_levels import TechnicalLevels
+src\ai\intelligence\options\options_money_brain.py:259:                from src.ai.memory.structured_memory_engine import structured_memory_engine
+src\ai\intelligence\options\options_money_brain.py:536:        print(f"   Trade Mode from edge: {trade_mode}")
+src\ai\intelligence\options\options_money_brain.py:806:                print(f"   ✅ Real {option_type} price from chain: ₹{ltp:.2f}")
+src\ai\intelligence\options\options_money_brain.py:815:                        print(f"   ✅ Real {option_type} price from flat chain: ₹{ltp:.2f}")
+src\ai\intelligence\options\options_money_brain.py:823:                    print(f"   ✅ Real {option_type} price from adapter: ₹{ltp:.2f}")
+src\ai\intelligence\options\options_money_brain.py:1013:                volume=volume, direction=trend, iv_from_chain=iv
+src\ai\intelligence\options\options_strike_selector.py:40:from typing import Dict, Any, List, Optional, Tuple
+src\ai\intelligence\options\options_strike_selector.py:47:    from scipy.stats import norm
+src\ai\intelligence\options\options_strike_selector.py:271:    def get_strike_window_from_chain(self, chain: List[Dict], spot: float) -> List[Dict]:
+src\ai\intelligence\options\options_strike_selector.py:273:        Get strike window from chain data (ATM ±5)
+src\ai\intelligence\options\options_strike_selector.py:279:        # Sort by distance from spot
+src\ai\intelligence\options\options_strike_selector.py:285:        print(f"   🎯 Strike window from chain: {len(window)} strikes")
+src\ai\intelligence\options\options_strike_selector.py:353:        - Distance from spot
+src\ai\intelligence\options\options_strike_selector.py:373:            window = self.get_strike_window_from_chain(chain, spot)
+src\ai\intelligence\options\options_strike_selector.py:783:                from datetime import datetime
+src\ai\intelligence\options\options_strike_selector.py:1024:            # Distance from spot (normalized)
+src\ai\intelligence\options\option_chain_observer.py:16:from dataclasses import dataclass, field
+src\ai\intelligence\options\option_chain_observer.py:17:from typing import Dict, List, Optional, Tuple
+src\ai\intelligence\options\option_chain_observer.py:18:from enum import Enum
+src\ai\intelligence\options\option_chain_observer.py:38:    """Directional bias from pattern detection"""
+src\ai\intelligence\options\option_chain_observer.py:158:        print(f"   🔥 Main method: analyze() (renamed from observe)")
+src\ai\intelligence\options\option_chain_observer.py:190:            strength += min(abs(call_oi_pct) / 20, 0.5)  # Max 0.5 from calls
+src\ai\intelligence\options\option_chain_observer.py:192:            strength += min(abs(put_oi_pct) / 20, 0.5)  # Max 0.5 from puts
+src\ai\intelligence\options\option_chain_observer.py:348:    # 🔥 MAIN METHOD: analyze() - Renamed from observe()
+src\ai\intelligence\options\option_chain_observer.py:389:            # Try to find spot from chain data
+src\ai\intelligence\options\option_chain_observer.py:394:            # If still None, try to get from LTP
+src\ai\intelligence\options\option_chain_observer.py:418:            logger.warning(f"Cannot detect spot from chain data for {symbol}")
+src\ai\intelligence\options\option_price_validator.py:30:from scipy.stats import norm
+src\ai\intelligence\options\option_price_validator.py:31:from scipy.optimize import brentq
+src\ai\intelligence\options\option_price_validator.py:32:from typing import Dict, Any, Optional, Tuple, List
+src\ai\intelligence\options\option_price_validator.py:33:from dataclasses import dataclass, field
+src\ai\intelligence\options\option_price_validator.py:34:from enum import Enum
+src\ai\intelligence\options\option_price_validator.py:36:from collections import OrderedDict, deque
+src\ai\intelligence\options\option_price_validator.py:38:from datetime import datetime
+src\ai\intelligence\options\option_price_validator.py:133:    """Complete validation result with all metrics from LIVE data"""
+src\ai\intelligence\options\option_price_validator.py:196:    Stores and retrieves historical IV data from LIVE market
+src\ai\intelligence\options\option_price_validator.py:197:    NO DUMMY DEFAULTS - All data comes from market
+src\ai\intelligence\options\option_price_validator.py:228:        """Update historical database with NEW IV from market"""
+src\ai\intelligence\options\option_price_validator.py:259:    Manages risk-free rate from LIVE RBI/NSE data
+src\ai\intelligence\options\option_price_validator.py:273:        Get current risk-free rate from LIVE API
+src\ai\intelligence\options\option_price_validator.py:288:        """Fetch rate from RBI API"""
+src\ai\intelligence\options\option_price_validator.py:298:            self.current_rate = self._get_from_nse_gsec()
+src\ai\intelligence\options\option_price_validator.py:310:    def _get_from_nse_gsec(self):
+src\ai\intelligence\options\option_price_validator.py:311:        """Fetch G-Sec yield from NSE"""
+src\ai\intelligence\options\option_price_validator.py:408:        print(f"   Risk-free rate: LIVE from RBI/NSE (FAIL=STOP)")
+src\ai\intelligence\options\option_price_validator.py:451:        """Calculate intrinsic value from LIVE spot and strike"""
+src\ai\intelligence\options\option_price_validator.py:627:        """Calculate Greeks from LIVE inputs"""
+src\ai\intelligence\options\option_price_validator.py:667:        # Calculate distance from spot
+src\ai\intelligence\options\option_price_validator.py:726:        print(f"      Distance from spot: {distance_pct*100:.1f}%")
+src\ai\intelligence\options\option_price_validator.py:903:                iv_from_chain: float = None) -> ValidationResult:
+src\ai\intelligence\options\option_price_validator.py:971:        # Get percentile from ACTUAL history
+src\ai\intelligence\options\order_book_depth.py:11:from typing import Dict, Any, List, Tuple, Optional
+src\ai\intelligence\options\order_book_depth.py:12:from dataclasses import dataclass, field
+src\ai\intelligence\options\order_book_depth.py:13:from enum import Enum
+src\ai\intelligence\options\order_book_depth.py:15:from collections import deque
+src\ai\intelligence\options\order_book_depth.py:56:    """Directional bias from order book"""
+src\ai\intelligence\options\order_book_depth.py:462:        """Determine order imbalance bias from bid/ask ratio"""
+src\ai\intelligence\options\planning_conversation_engine.py:3:from datetime import datetime
+src\ai\intelligence\options\planning_conversation_engine.py:4:from typing import Dict, List, Optional
+src\ai\intelligence\options\planning_conversation_engine.py:42:        # 🔥 NEW: Extract central decision from context
+src\ai\intelligence\options\planning_conversation_engine.py:76:        # 🔥 NEW: Extract central decision from context if provided
+src\ai\intelligence\options\planning_memory.py:3:from datetime import datetime
+src\ai\intelligence\options\planning_memory.py:4:from typing import Dict, List, Optional
+src\ai\intelligence\options\planning_outcome_evaluator.py:3:from typing import Dict
+src\ai\intelligence\options\planning_ui_flow.py:3:from typing import Dict, List
+src\ai\intelligence\options\pre_market_planning_engine.py:3:from datetime import datetime
+src\ai\intelligence\options\pre_market_planning_engine.py:4:from typing import Dict, List, Optional
+src\ai\intelligence\options\price_path_rate_attractor_engine.py:3:from datetime import datetime
+src\ai\intelligence\options\price_path_rate_attractor_engine.py:4:from typing import Dict, List, Tuple
+src\ai\intelligence\options\price_path_rate_attractor_engine.py:137:                inv="trend acceptance away from vwap"
+src\ai\intelligence\options\profit_edge_definer.py:8:- Clarify WHERE edge comes from
+src\ai\intelligence\options\profit_edge_definer.py:12:from dataclasses import dataclass
+src\ai\intelligence\options\profit_edge_definer.py:13:from typing import List
+src\ai\intelligence\options\strategy_rejection_explainer.py:11:from typing import Dict, List
+src\ai\intelligence\options\strike_gravity_engine.py:15:from typing import Dict, Any, List, Optional, Tuple
+src\ai\intelligence\options\strike_gravity_engine.py:16:from dataclasses import dataclass
+src\ai\intelligence\options\strike_gravity_engine.py:17:from enum import Enum
+src\ai\intelligence\options\strike_gravity_engine.py:54:    migration_from: Optional[float]
+src\ai\intelligence\options\strike_gravity_engine.py:163:        # Base strength from OI dominance
+src\ai\intelligence\options\strike_gravity_engine.py:224:        migration_from = None
+src\ai\intelligence\options\strike_gravity_engine.py:234:                migration_from = prev_call_wall
+src\ai\intelligence\options\strike_gravity_engine.py:238:                migration_from = prev_put_wall
+src\ai\intelligence\options\strike_gravity_engine.py:268:            logger.info(f"🌍 Migration detected: {migration_from} → {migration_to} → +0.05 confidence boost")
+src\ai\intelligence\options\strike_gravity_engine.py:301:            "migration_from": migration_from,
+src\ai\intelligence\options\strike_gravity_engine.py:335:            "migration_from": None,
+src\ai\intelligence\options\strike_migration_tracker.py:12:from dataclasses import dataclass
+src\ai\intelligence\options\strike_migration_tracker.py:13:from typing import Dict, List
+src\ai\intelligence\options\structure_advisor.py:1:from typing import Dict
+src\ai\intelligence\options\structure_advisor.py:2:from ai.intelligence.options.chart_context_engine import ChartContext
+src\ai\intelligence\options\technical_levels.py:1:from typing import Dict, List, Optional
+src\ai\intelligence\options\time_of_day_regime.py:12:from dataclasses import dataclass
+src\ai\intelligence\options\time_of_day_regime.py:13:from datetime import time
+src\ai\intelligence\options\time_of_day_regime.py:14:from typing import List
+src\ai\intelligence\options\volume_build_up_detector.py:13:from dataclasses import dataclass
+src\ai\intelligence\options\volume_build_up_detector.py:14:from typing import List, Dict
+src\ai\intelligence\options\volume_truth_classifier.py:12:from dataclasses import dataclass
+src\ai\intelligence\options\volume_truth_classifier.py:13:from typing import List
+src\ai\intelligence\options\weekly_monthly_expiry_split.py:13:from dataclasses import dataclass
+src\ai\intelligence\options\weekly_monthly_expiry_split.py:14:from typing import List, Dict, Any
+src\ai\intelligence\options\weekly_monthly_expiry_split.py:264:        # Determine speed factor from days to expiry
+src\ai\intelligence\options\__init__.py:1:from .expiry_intelligence import ExpiryIntelligencesrc\ai\intelligence\options_money_engine\engine_core.py:1:from .iv_lie_detector import IVLieDetector
+src\ai\intelligence\options_money_engine\engine_core.py:2:from .theta_acceleration import ThetaAccelerationEngine
+src\ai\intelligence\options_money_engine\engine_core.py:3:from .crowd_pain_detector import CrowdPainDetector
+src\ai\intelligence\options_money_engine\engine_core.py:4:from .no_trade_governor import NoTradeGovernor
+src\ai\intelligence\options_money_engine\expiry_day_engine.py:1:from datetime import time
+src\ai\intelligence\planning\next_day_planning_desk.py:1:from typing import Optional, Dict, List
+src\ai\intelligence\planning\pre_market_checklist.py:1:from ai.intelligence.risk.portfolio_manager import PortfolioManager
+src\ai\intelligence\planning\pre_market_checklist.py:2:from ai.intelligence.money_memory.trade_journal_engine import TradeJournalEngine
+src\ai\intelligence\planning\pre_market_planning_engine.py:3:from datetime import datetime, time
+src\ai\intelligence\planning\pre_market_planning_engine.py:4:from ai.intelligence.money_memory.time_segment_memory import TimeSegmentMemory
+src\ai\intelligence\planning\pre_market_planning_engine.py:5:from ai.intelligence.risk.capital_mood_governor import CapitalMoodGovernor
+src\ai\intelligence\planning\pre_market_planning_engine.py:6:from ai.intelligence.risk.event_risk_governor import EventRiskGovernor
+src\ai\intelligence\planning\pre_market_planning_engine.py:29:        # 🔥 FIX: Safely load trades from journal if available
+src\ai\intelligence\planning\trader_planning_chat_engine.py:3:from typing import Dict, List
+src\ai\intelligence\planning\trader_planning_chat_engine.py:4:from datetime import datetime
+src\ai\intelligence\risk\capital_aggression_governor.py:3:from typing import Dict
+src\ai\intelligence\risk\capital_mood_governor.py:5:Mood is derived from recent performance, volatility regime, and trade success rate.
+src\ai\intelligence\risk\capital_mood_governor.py:11:from datetime import datetime, timedelta
+src\ai\intelligence\risk\capital_mood_governor.py:14:from typing import Dict, List, Optional
+src\ai\intelligence\risk\capital_mood_governor.py:91:        # Calculate win rate from recent trades
+src\ai\intelligence\risk\correlation_engine.py:13:from typing import List, Dict, Any, Tuple
+src\ai\intelligence\risk\correlation_engine.py:92:        Extract root symbol from derivative symbols
+src\ai\intelligence\risk\event_risk_governor.py:7:from typing import Optional, Dict, Any
+src\ai\intelligence\risk\event_risk_governor.py:8:from datetime import datetime
+src\ai\intelligence\risk\execution_safety_gate.py:27:from typing import Dict, Any, Tuple, Optional
+src\ai\intelligence\risk\execution_safety_gate.py:31:from datetime import datetime
+src\ai\intelligence\risk\execution_safety_gate.py:34:from src.ai.app.core.runtime_bridge import runtime_bridge
+src\ai\intelligence\risk\execution_safety_gate.py:258:            risk_payload: Output from RiskSizingEngine
+src\ai\intelligence\risk\execution_safety_gate.py:329:            # 🛑 CHECK 5: Get available capital from context or portfolio
+src\ai\intelligence\risk\execution_safety_gate.py:379:            # Get volatility from context for adaptive stop check
+src\ai\intelligence\risk\execution_safety_gate.py:446:        """Get available capital from portfolio or context"""
+src\ai\intelligence\risk\execution_safety_gate.py:457:        """Get total capital from portfolio or context"""
+src\ai\intelligence\risk\expiry_governor.py:7:from typing import Optional, Dict, Any, List
+src\ai\intelligence\risk\move_estimator.py:18:from typing import Dict, Any, Optional
+src\ai\intelligence\risk\portfolio_manager old.py:10:from datetime import datetime
+src\ai\intelligence\risk\portfolio_manager old.py:11:from typing import Dict, List, Optional
+src\ai\intelligence\risk\portfolio_manager old.py:18:    Does NOT own active position list – reads from RuntimeBridge when needed.
+src\ai\intelligence\risk\portfolio_manager.py:8:from datetime import datetime
+src\ai\intelligence\risk\portfolio_manager.py:9:from typing import Dict, List, Optional
+src\ai\intelligence\risk\portfolio_manager.py:229:        # 🔥 CRITICAL: Save to closed_positions BEFORE deleting from active dict
+src\ai\intelligence\risk\portfolio_manager.py:239:        # Remove from active positions
+src\ai\intelligence\risk\position_lifecycle_brain.py:11:from typing import Dict, List, Optional
+src\ai\intelligence\risk\position_lifecycle_brain.py:12:from datetime import datetime
+src\ai\intelligence\risk\position_lifecycle_brain.py:60:                from src.ai.memory.structured_memory_engine import structured_memory_engine
+src\ai\intelligence\risk\position_lifecycle_brain.py:260:        """Load closed positions from JSON file into memory."""
+src\ai\intelligence\risk\position_lifecycle_brain.py:265:                print(f"📂 Loaded {len(self._closed_positions)} closed positions from {self.persistence_file}")
+src\ai\intelligence\risk\position_lifecycle_brain.py:286:        """Calculate win rate, total PnL, etc. from closed positions."""
+src\ai\intelligence\risk\regime_governor.py:15:from typing import Dict, Any, List, Optional
+src\ai\intelligence\risk\regime_governor.py:16:from enum import Enum
+src\ai\intelligence\risk\regime_governor.py:418:            # Try to guess from strategy string
+src\ai\intelligence\risk\risk_sizing_engine.py:5:and properly handles confidence from structure_decision
+src\ai\intelligence\risk\risk_sizing_engine.py:14:MONEY MEMORY INTEGRATION: Risk multiplier from SelfImprovementController
+src\ai\intelligence\risk\risk_sizing_engine.py:15:🔥 CONFIDENCE EVOLUTION: Risk multiplier from ConfidenceEvolutionEngine
+src\ai\intelligence\risk\risk_sizing_engine.py:20:from typing import Dict, Any, Optional
+src\ai\intelligence\risk\risk_sizing_engine.py:24:from src.ai.app.core.runtime_bridge import runtime_bridge
+src\ai\intelligence\risk\risk_sizing_engine.py:43:    🔥 MONEY MEMORY INTEGRATION: Risk multiplier from SelfImprovementController
+src\ai\intelligence\risk\risk_sizing_engine.py:44:    🔥 CONFIDENCE EVOLUTION: Risk multiplier from ConfidenceEvolutionEngine
+src\ai\intelligence\risk\risk_sizing_engine.py:108:        12. 🔥 MONEY MEMORY: Risk multiplier from SelfImprovementController
+src\ai\intelligence\risk\risk_sizing_engine.py:109:        13. 🔥 CONFIDENCE EVOLUTION: Risk multiplier from ConfidenceEvolutionEngine
+src\ai\intelligence\risk\risk_sizing_engine.py:113:            # 🔥 FIX: Get confidence from structure_decision or intel (NOW USING EDGE AS CONFIDENCE)
+src\ai\intelligence\risk\risk_sizing_engine.py:116:            # 🔥 NEW: Get edge from context or intel
+src\ai\intelligence\risk\risk_sizing_engine.py:119:            # 🔥 NEW: Get regime multiplier from intel (passed from scan_loop)
+src\ai\intelligence\risk\risk_sizing_engine.py:122:            # 🔥 MONEY MEMORY: Get advice from context
+src\ai\intelligence\risk\risk_sizing_engine.py:125:            # 🔥 CONFIDENCE EVOLUTION: Get confidence multiplier from context
+src\ai\intelligence\risk\risk_sizing_engine.py:128:            # 🔥 TRADE MODE: Get trade_mode from structure_decision
+src\ai\intelligence\risk\risk_sizing_engine.py:132:            # 🔥 CRITICAL FIX: Get instrument type, symbol, and asset class from context FIRST
+src\ai\intelligence\risk\risk_sizing_engine.py:161:            # Apply confidence level adjustment from Money Memory
+src\ai\intelligence\risk\risk_sizing_engine.py:307:            # Try to get margin from broker adapter first
+src\ai\intelligence\risk\risk_sizing_engine.py:311:                    logger.debug(f"   📊 Got margin from broker: ₹{margin_per_lot:,.0f} per lot")
+src\ai\intelligence\risk\risk_sizing_engine.py:313:                    logger.warning(f"   ⚠️ Failed to get margin from broker: {e}")
+src\ai\intelligence\risk\silence_mode_controller.py:15:from datetime import datetime
+src\ai\intelligence\risk\trade_lifecycle_intelligence.py:10:from typing import Dict, Any, List, Optional
+src\ai\intelligence\risk\trade_lifecycle_intelligence.py:11:from datetime import datetime
+src\ai\intelligence\risk\trade_lifecycle_intelligence.py:114:                # Remove from active if present
+src\ai\intelligence\runtime\action_gate.py:1:from src.intelligence.debug_imports import trace
+src\ai\intelligence\runtime\ai_mode_governor.py:1:from enum import Enum
+src\ai\intelligence\runtime\ai_mode_governor.py:2:from datetime import datetime, time
+src\ai\intelligence\runtime\ai_runtime_router.py:5:from src.runtime.ai_mode_governor import get_mode
+src\ai\intelligence\runtime\ai_runtime_router.py:6:from src.intelligence.context.context_builder import build_context
+src\ai\intelligence\runtime\ai_runtime_router.py:7:from src.intelligence.options.options_money_brain import OptionsMoneyBrain
+src\ai\intelligence\runtime\ai_runtime_router.py:8:from src.intelligence.core.trade_intelligence_orchestrator import TradeIntelligenceOrchestrator
+src\ai\intelligence\runtime\ai_runtime_router.py:9:from src.intelligence.live.live_trade_support_facade import LiveTradeSupportFacade
+src\ai\intelligence\runtime\ai_runtime_router.py:10:from src.runtime.groq_connector import ask as groq_ask
+src\ai\intelligence\runtime\ai_runtime_router.py:11:from src.runtime.chatgpt_connector import ask_live_discussion
+src\ai\intelligence\runtime\ai_runtime_router.py:12:from src.intelligence.trade_governor import sanitize_chatgpt_response
+src\ai\intelligence\runtime\ai_runtime_router.py:13:from src.intelligence.debug_imports import trace
+src\ai\intelligence\runtime\alert_policy.py:1:from src.intelligence.debug_imports import trace
+src\ai\intelligence\runtime\chatgpt_connector.py:4:from openai import OpenAI
+src\ai\intelligence\runtime\chatgpt_connector.py:46:        payload: Trade payload from ExecutionPayloadBuilder
+src\ai\intelligence\runtime\chatgpt_planner.py:2:from openai import OpenAI
+src\ai\intelligence\runtime\execution_router.py:7:from datetime import datetime
+src\ai\intelligence\runtime\execution_router.py:8:from typing import Dict, Any, Optional
+src\ai\intelligence\runtime\execution_router.py:14:    from src.ai.intelligence.money_memory.self_improvement_controller import SelfImprovementController
+src\ai\intelligence\runtime\execution_router.py:69:            # Simulate trade result (in real system, this would come from broker)
+src\ai\intelligence\runtime\groq_live_reasoner.py:5:from typing import List, Dict, Any, Optional
+src\ai\intelligence\runtime\groq_live_reasoner.py:9:from typing import Dict, Any, Optional
+src\ai\intelligence\runtime\groq_live_reasoner.py:50:                from groq import Groq
+src\ai\intelligence\runtime\live_trade_controller.py:1:from ai.intelligence.strategy_brain.master_strategy_orchestrator import MasterStrategyOrchestrator
+src\ai\intelligence\runtime\live_trade_controller.py:2:from ai.intelligence.execution.kotak_neo_adapter import KotakNeoAdapter
+src\ai\intelligence\runtime\live_trade_controller.py:3:from ai.intelligence.risk.execution_safety_gate import ExecutionSafetyGate
+src\ai\intelligence\runtime\live_trade_controller.py:4:from ai.intelligence.memory.trade_memory_engine import TradeMemoryEngine
+src\ai\intelligence\runtime\live_trade_controller.py:5:from ai.intelligence.runtime.ai_mode_governor import AIModeGovernor
+src\ai\intelligence\runtime\llm_router_master.py:1:from datetime import datetime
+src\ai\intelligence\runtime\market_router.py:1:from datetime import datetime
+src\ai\intelligence\runtime\opportunity_heatmap.py:1:from collections import deque, defaultdict
+src\ai\intelligence\runtime\opportunity_heatmap.py:2:from datetime import datetime
+src\ai\intelligence\runtime\opportunity_heatmap.py:3:from ai.intelligence.debug_imports import trace
+src\ai\intelligence\runtime\scan_engine.py:3:# 🔥 V6.12: REMOVED all heavy deps from __init__, added initialize_runtime(), lazy loading
+src\ai\intelligence\runtime\scan_engine.py:6:from datetime import datetime
+src\ai\intelligence\runtime\scan_engine.py:7:from typing import Dict, Any, Optional
+src\ai\intelligence\runtime\scan_engine.py:13:from src.ai.intelligence.risk.portfolio_manager import get_portfolio_manager
+src\ai\intelligence\runtime\scan_engine.py:14:from src.ai.intelligence.risk.execution_safety_gate import ExecutionSafetyGate
+src\ai\intelligence\runtime\scan_engine.py:93:            from src.ai.execution.broker_execution_connector import BrokerExecutionConnector
+src\ai\intelligence\runtime\scan_engine.py:99:            from src.ai.intelligence.risk.position_lifecycle_brain import get_position_lifecycle_brain
+src\ai\intelligence\runtime\scan_engine.py:135:    # Core processing logic (unchanged from previous version)
+src\ai\intelligence\runtime\scan_engine.py:173:            from src.ai.app.core.runtime_bridge import runtime_bridge
+src\ai\intelligence\runtime\scan_engine.py:266:                    from src.ai.app.core.runtime_bridge import runtime_bridge
+src\ai\intelligence\runtime\scan_engine.py:439:                        from src.ai.app.core.runtime_bridge import runtime_bridge
+src\ai\intelligence\runtime\scan_engine.py:460:                    from src.ai.execution.broker_execution_connector import broker_execution_connector
+src\ai\intelligence\runtime\scan_engine.py:488:                    from src.ai.intelligence.money_memory.self_improvement_controller import SelfImprovementController
+src\ai\intelligence\runtime\scan_engine.py:571:                    from src.ai.app.core.runtime_bridge import runtime_bridge
+src\ai\intelligence\runtime\scan_loop.py:15:from datetime import datetime
+src\ai\intelligence\runtime\scan_loop.py:16:from typing import Dict, Any, List, Optional, Tuple
+src\ai\intelligence\runtime\scan_loop.py:17:from types import ModuleType
+src\ai\intelligence\runtime\scan_loop.py:18:from collections import deque
+src\ai\intelligence\runtime\scan_loop.py:49:    'src.ai.intelligence.agents.structure_decision_engine': {
+src\ai\intelligence\runtime\scan_loop.py:53:    'src.ai.intelligence.agents.zen_decision_engine': {
+src\ai\intelligence\runtime\scan_loop.py:57:    'src.ai.intelligence.options.technical_levels': {
+src\ai\intelligence\runtime\scan_loop.py:61:    'src.ai.intelligence.agents.sentiment_agent': {'SentimentAgent': DummyBaseAgent},
+src\ai\intelligence\runtime\scan_loop.py:62:    'src.ai.intelligence.agents.strategy_agent': {'StrategyAgent': DummyBaseAgent},
+src\ai\intelligence\runtime\scan_loop.py:63:    'src.ai.intelligence.agents.technical_agent': {'TechnicalAgent': DummyBaseAgent},
+src\ai\intelligence\runtime\scan_loop.py:64:    'src.ai.intelligence.agents.base_agent': {'BaseAgent': DummyBaseAgent},
+src\ai\intelligence\runtime\scan_loop.py:79:logging.getLogger('src.ai.intelligence.agents.structure_decision_engine').addHandler(logging.NullHandler())
+src\ai\intelligence\runtime\scan_loop.py:87:    from src.ai.app.core.runtime_bridge import runtime_bridge
+src\ai\intelligence\runtime\scan_loop.py:100:    from app.core.event_bus import event_bus
+src\ai\intelligence\runtime\scan_loop.py:101:    from app.core.events import POSITION_REDUCED
+src\ai\intelligence\runtime\scan_loop.py:103:    print("✅ Event bus loaded from app.core")
+src\ai\intelligence\runtime\scan_loop.py:106:        from src.ai.app.core.event_bus import event_bus
+src\ai\intelligence\runtime\scan_loop.py:107:        from src.ai.app.core.events import POSITION_REDUCED
+src\ai\intelligence\runtime\scan_loop.py:109:        print("✅ Event bus loaded from src.ai.app.core")
+src\ai\intelligence\runtime\scan_loop.py:345:            from src.config.config import (
+src\ai\intelligence\runtime\scan_loop.py:373:            from src.ai.execution.market_session_manager import market_session
+src\ai\intelligence\runtime\scan_loop.py:374:            from src.ai.execution.holiday_event_distortion import distortion_engine
+src\ai\intelligence\runtime\scan_loop.py:389:            from src.ai.execution.kotak_neo_adapter import KotakNeoTerminal
+src\ai\intelligence\runtime\scan_loop.py:399:            from src.data_sources.nse_fetcher import NSEFetcher
+src\ai\intelligence\runtime\scan_loop.py:409:            from src.ai.intelligence.runtime.scan_engine import ScanEngine
+src\ai\intelligence\runtime\scan_loop.py:419:            from src.ai.intelligence.context.context_builder import ContextBuilder
+src\ai\intelligence\runtime\scan_loop.py:429:            from src.ai.intelligence.options.options_money_brain import options_money_brain
+src\ai\intelligence\runtime\scan_loop.py:439:            from src.ai.intelligence.central_brain import CentralDecisionBrain, central_brain
+src\ai\intelligence\runtime\scan_loop.py:450:            from src.ai.intelligence.strategy_brain.entry_exit_planner import EntryExitPlanner
+src\ai\intelligence\runtime\scan_loop.py:460:            from src.ai.intelligence.risk.risk_sizing_engine import RiskSizingEngine
+src\ai\intelligence\runtime\scan_loop.py:470:            from src.ai.fusion_engine.trading_engine import TradingEngine
+src\ai\intelligence\runtime\scan_loop.py:480:            from src.ai.execution.paper_broker import PaperBroker
+src\ai\intelligence\runtime\scan_loop.py:490:            from src.ai.intelligence.risk.portfolio_manager import PortfolioManager
+src\ai\intelligence\runtime\scan_loop.py:500:            from src.ai.intelligence.risk.position_lifecycle_brain import PositionLifecycleBrain
+src\ai\intelligence\runtime\scan_loop.py:1085:                print("❌ No result from scan engine")
+src\ai\intelligence\runtime\ui_signal_bridge.py:8:from datetime import datetime
+src\ai\intelligence\runtime\ui_signal_bridge.py:9:from typing import Dict, Any, Optional
+src\ai\intelligence\runtime\ui_signal_bridge.py:10:from threading import Lock
+src\ai\intelligence\runtime\ui_signal_bridge.py:11:from collections import deque  # 🔴 ADDED
+src\ai\intelligence\runtime\ui_signal_bridge.py:70:        Pull snapshot from bridge
+src\ai\intelligence\runtime\ui_signal_bridge.py:197:                    last_time = datetime.fromisoformat(last_update.replace('Z', '+00:00'))
+src\ai\intelligence\strategy_brain\base_strategy.py:2:Base Strategy Class – All strategies inherit from this
+src\ai\intelligence\strategy_brain\base_strategy.py:5:from abc import ABC, abstractmethod
+src\ai\intelligence\strategy_brain\base_strategy.py:6:from typing import Dict, Any, List
+src\ai\intelligence\strategy_brain\commodity_strategy_engine.py:187:            from src.ai.intelligence.options.options_strike_selector import strike_selector
+src\ai\intelligence\strategy_brain\commodity_strategy_engine.py:238:        """Calculate edge from options data and determine direction"""
+src\ai\intelligence\strategy_brain\dry_run_engine.py:3:from ai.intelligence.money_brain.master_money_orchestrator import MasterMoneyOrchestrator
+src\ai\intelligence\strategy_brain\dry_run_engine.py:4:from ai.intelligence.strategy_brain.master_strategy_orchestrator import MasterStrategyOrchestrator
+src\ai\intelligence\strategy_brain\entry_exit_planner old.py:6:🔥 FIXED: Accepts decision parameter from MoneyBrain
+src\ai\intelligence\strategy_brain\entry_exit_planner old.py:13:from typing import Dict, Any, Optional
+src\ai\intelligence\strategy_brain\entry_exit_planner old.py:16:from src.ai.intelligence.risk.move_estimator import move_estimator
+src\ai\intelligence\strategy_brain\entry_exit_planner old.py:17:from src.ai.app.core.runtime_bridge import runtime_bridge
+src\ai\intelligence\strategy_brain\entry_exit_planner old.py:41:        # PRIORITY 1: Use trade_plan from decision (MoneyBrain)
+src\ai\intelligence\strategy_brain\entry_exit_planner old.py:55:                    print(f"   ⚠️ Stop loss capped from {original_sl:.2f} to {sl:.2f} (max {MAX_STOP_PCT*100:.1f}%)")
+src\ai\intelligence\strategy_brain\entry_exit_planner old.py:63:                print(f"   ✅ Using trade_plan from MoneyBrain")
+src\ai\intelligence\strategy_brain\entry_exit_planner old.py:107:                    print(f"   ⚠️ Stop loss capped from {original_sl:.2f} to {sl:.2f} (max {MAX_STOP_PCT*100:.1f}%)")
+src\ai\intelligence\strategy_brain\entry_exit_planner old.py:135:                    "reasoning": f"Direct from decision: Edge={decision.get('edge_strength', 0):.2f}",
+src\ai\intelligence\strategy_brain\entry_exit_planner old.py:179:                print(f"   ⚠️ Stop loss capped from {original_sl:.2f} to {stop_loss:.2f} (max {MAX_STOP_PCT*100:.1f}%)")
+src\ai\intelligence\strategy_brain\entry_exit_planner.py:6:🔥 FIXED: Accepts decision parameter from MoneyBrain
+src\ai\intelligence\strategy_brain\entry_exit_planner.py:13:from typing import Dict, Any, Optional
+src\ai\intelligence\strategy_brain\entry_exit_planner.py:16:from src.ai.intelligence.risk.move_estimator import move_estimator
+src\ai\intelligence\strategy_brain\entry_exit_planner.py:17:from src.ai.app.core.runtime_bridge import runtime_bridge
+src\ai\intelligence\strategy_brain\entry_exit_planner.py:41:        # PRIORITY 1: Use trade_plan from decision (MoneyBrain)
+src\ai\intelligence\strategy_brain\entry_exit_planner.py:55:                    print(f"   ⚠️ Stop loss capped from {original_sl:.2f} to {sl:.2f} (max {MAX_STOP_PCT*100:.1f}%)")
+src\ai\intelligence\strategy_brain\entry_exit_planner.py:63:                print(f"   ✅ Using trade_plan from MoneyBrain")
+src\ai\intelligence\strategy_brain\entry_exit_planner.py:107:                    print(f"   ⚠️ Stop loss capped from {original_sl:.2f} to {sl:.2f} (max {MAX_STOP_PCT*100:.1f}%)")
+src\ai\intelligence\strategy_brain\entry_exit_planner.py:135:                    "reasoning": f"Direct from decision: Edge={decision.get('edge_strength', 0):.2f}",
+src\ai\intelligence\strategy_brain\entry_exit_planner.py:179:                print(f"   ⚠️ Stop loss capped from {original_sl:.2f} to {stop_loss:.2f} (max {MAX_STOP_PCT*100:.1f}%)")
+src\ai\intelligence\strategy_brain\index_strategy_engine.py:3:from typing import Dict, Any, Optional
+src\ai\intelligence\strategy_brain\index_strategy_engine.py:8:    from .strategies.vwap_reversal import VWAPReversalStrategy
+src\ai\intelligence\strategy_brain\index_strategy_engine.py:80:            # Approximate VWAP from price data
+src\ai\intelligence\strategy_brain\master_strategy_orchestrator.py:3:from typing import Dict, Any, Optional, List
+src\ai\intelligence\strategy_brain\master_strategy_orchestrator.py:4:from datetime import datetime
+src\ai\intelligence\strategy_brain\master_strategy_orchestrator.py:9:from .segment_strategy_router import SegmentStrategyRouter
+src\ai\intelligence\strategy_brain\master_strategy_orchestrator.py:10:from .strategy_confidence_engine import StrategyConfidenceEngine
+src\ai\intelligence\strategy_brain\master_strategy_orchestrator.py:11:from .strike_selection_engine import StrikeSelectionEngine
+src\ai\intelligence\strategy_brain\master_strategy_orchestrator.py:12:from .entry_exit_planner import EntryExitPlanner
+src\ai\intelligence\strategy_brain\master_strategy_orchestrator.py:13:from .position_sizing_engine import PositionSizingEngine
+src\ai\intelligence\strategy_brain\master_strategy_orchestrator.py:14:from .strategy_explainability_engine import StrategyExplainabilityEngine
+src\ai\intelligence\strategy_brain\master_strategy_orchestrator.py:17:from .base_strategy import BaseStrategy
+src\ai\intelligence\strategy_brain\master_strategy_orchestrator.py:21:    from .strategies.vwap_reversal import VWAPReversalStrategy
+src\ai\intelligence\strategy_brain\master_strategy_orchestrator.py:22:    from .strategies.wyckoff_spring import WyckoffSpringStrategy
+src\ai\intelligence\strategy_brain\master_strategy_orchestrator.py:30:from .index_strategy_engine import IndexStrategyEngine
+src\ai\intelligence\strategy_brain\master_strategy_orchestrator.py:31:from .equity_strategy_engine import EquityStrategyEngine
+src\ai\intelligence\strategy_brain\master_strategy_orchestrator.py:32:from .commodity_strategy_engine import CommodityStrategyEngine
+src\ai\intelligence\strategy_brain\master_strategy_orchestrator.py:33:from .currency_strategy_engine import CurrencyStrategyEngine
+src\ai\intelligence\strategy_brain\master_strategy_orchestrator.py:129:        Calculate edge from all applicable strategies and aggregate
+src\ai\intelligence\strategy_brain\master_strategy_orchestrator.py:159:                    edge = self._get_edge_from_engine(strategy, data, asset_class)
+src\ai\intelligence\strategy_brain\master_strategy_orchestrator.py:205:    def _get_edge_from_engine(self, engine, data, asset_class):
+src\ai\intelligence\strategy_brain\master_strategy_orchestrator.py:206:        """Extract edge from engine if possible"""
+src\ai\intelligence\strategy_brain\master_strategy_orchestrator.py:264:        Input: FULL context snapshot from ScanLoop
+src\ai\intelligence\strategy_brain\master_strategy_orchestrator.py:285:            # 🆕 3. CALCULATE AGGREGATE EDGE FROM ALL STRATEGIES
+src\ai\intelligence\strategy_brain\master_strategy_orchestrator.py:429:        """Get trade plan from entry/exit engine"""
+src\ai\intelligence\strategy_brain\master_strategy_orchestrator.py:444:        """Get position size from sizing engine"""
+src\ai\intelligence\strategy_brain\segment_strategy_router.py:1:from .index_strategy_engine import IndexStrategyEngine
+src\ai\intelligence\strategy_brain\segment_strategy_router.py:2:from .commodity_strategy_engine import CommodityStrategyEngine
+src\ai\intelligence\strategy_brain\segment_strategy_router.py:3:from .equity_strategy_engine import EquityStrategyEngine
+src\ai\intelligence\strategy_brain\strategies\vwap_reversal.py:6:from typing import Dict, Any
+src\ai\intelligence\strategy_brain\strategies\vwap_reversal.py:7:from ..base_strategy import BaseStrategy
+src\ai\intelligence\strategy_brain\strategies\vwap_reversal.py:35:        Detect if price broke out from VWAP
+src\ai\intelligence\strategy_brain\strategies\wyckoff_spring.py:6:from typing import Dict, Any, List
+src\ai\intelligence\strategy_brain\strategies\wyckoff_spring.py:7:from ..base_strategy import BaseStrategy
+src\ai\intelligence\strategy_brain\strategies\wyckoff_spring.py:25:        Identify trading range from recent price action
+src\ai\intelligence\strategy_brain\strategies\__init__.py:7:from .vwap_reversal import VWAPReversalStrategy
+src\ai\intelligence\strategy_brain\strategies\__init__.py:8:from .wyckoff_spring import WyckoffSpringStrategy
+src\ai\intelligence\strategy_brain\strategy_confidence_engine.py:78:            "edge": 0.8,                 # from Money Edge Brain
+src\ai\intelligence\strategy_brain\strategy_confidence_engine.py:79:            "strategy_fit": 0.9,         # from Strategy Engine  
+src\ai\intelligence\strategy_brain\strategy_confidence_engine.py:80:            "strike_quality": 0.85,      # from Strike Engine
+src\ai\intelligence\strategy_brain\strategy_confidence_engine.py:81:            "risk_control": 0.95,        # from Risk Engine
+src\ai\intelligence\strategy_brain\strategy_confidence_engine.py:82:            "lstm_prob": 0.75,           # from LSTM
+src\ai\intelligence\strategy_brain\strategy_confidence_engine.py:83:            "zen_clarity": 0.8,          # from Zen
+src\ai\intelligence\strategy_brain\strategy_confidence_engine.py:84:            "quantum_alignment": 0.7     # from Quantum
+src\ai\intelligence\strategy_brain\strategy_explainability_engine.py:64:        - decision: output from StrategyConfidenceEngine
+src\ai\intelligence\strategy_brain\strategy_explainability_engine.py:139:                f"DISTANCE FROM SPOT: {strike.get('distance', 'N/A')}"
+src\ai\intelligence\strategy_brain\strike_selection_engine.py:3:from dataclasses import dataclass
+src\ai\intelligence\strategy_brain\strike_selection_engine.py:4:from typing import Dict, List, Optional, Any, Union  # <-- UNION ADDED HERE
+src\ai\intelligence\strategy_brain\strike_selection_engine.py:321:            "distance_from_spot": round(abs(strike - spot), 2),
+src\ai\intelligence\strategy_brain\trade_horizon_engine.py:3:from datetime import datetime, time
+src\ai\intelligence\strategy_brain\trade_horizon_engine.py:4:from typing import Dict, Any, Tuple, Optional
+src\ai\intelligence\strategy_brain\__init__.py:10:from .master_strategy_orchestrator import MasterStrategyOrchestrator
+src\ai\intelligence\system_guardian\authority\index_strategy_engine.py:3:from .option_structure_factory import OptionStructureFactory
+src\ai\intelligence\system_guardian\authority\index_strategy_engine.py:4:from .entry_exit_planner import EntryExitPlanner
+src\ai\intelligence\system_guardian\authority\index_strategy_engine.py:5:from .position_sizing_engine import PositionSizingEngine
+src\ai\intelligence\system_guardian\authority\master_strategy_orchestrator.py:3:from .segment_strategy_router import SegmentStrategyRouter
+src\ai\intelligence\system_guardian\authority\master_strategy_orchestrator.py:4:from .strategy_confidence_engine import StrategyConfidenceEngine
+src\ai\intelligence\system_guardian\authority\master_strategy_orchestrator.py:5:from .strategy_explainability_engine import StrategyExplainabilityEngine
+src\ai\intelligence\system_guardian\authority\segment_strategy_router.py:3:from .index_strategy_engine import IndexStrategyEngine
+src\ai\intelligence\system_guardian\authority\segment_strategy_router.py:4:from .commodity_strategy_engine import CommodityStrategyEngine
+src\ai\intelligence\system_guardian\authority\segment_strategy_router.py:5:from .equity_strategy_engine import EquityStrategyEngine
+src\ai\intelligence\system_guardian\authority\segment_strategy_router.py:6:from .currency_strategy_engine import CurrencyStrategyEngine
+src\ai\intelligence\system_guardian\authority\__init__.py:10:from .master_strategy_orchestrator import MasterStrategyOrchestrator
+src\ai\intelligence\system_guardian\engine\contract_registry.py:3:from typing import Protocol
+src\ai\intelligence\system_guardian\engine\__init__.py:1:from .system_guardian import AISystemGuardian
+src\ai\intelligence\tests\test_agents_imports.py:2:    from ai.intelligence.agents.base_agent import BaseAgent
+src\ai\intelligence\tests\test_agents_imports.py:3:    from ai.intelligence.agents.technical_agent import TechnicalAgent
+src\ai\intelligence\tests\test_agents_imports.py:4:    from ai.intelligence.agents.strike_selection_agent import StrikeSelectionAgent
+src\ai\intelligence\tests\test_agents_imports.py:5:    from ai.intelligence.agents.structure_decision_engine import StructureDecisionEngine
+src\ai\intelligence\tests\test_agents_imports.py:6:    from ai.intelligence.agents.nasa_options_algorithms import NASAOptionsAlgorithms
+src\ai\intelligence\tests\test_ai_orchestrator.py:2:from ai.intelligence.ai_orchestrator.ai_orchestrator import AIIntelligenceOrchestrator as AIOrchestrator
+src\ai\intelligence\tests\test_base_agent.py:1:from ai.intelligence.agents.technical_agent import TechnicalAgent
+src\ai\intelligence\tests\test_execution_router.py:2:from ai.intelligence.execution.execution_router import ExecutionRouter
+src\ai\intelligence\tests\test_nasa_algorithms.py:7:from ai.intelligence.agents.nasa_options_algorithms import NASAOptionsAlgorithms
+src\ai\intelligence\tests\test_risk_execution.py:6:from datetime import time
+src\ai\intelligence\tests\test_risk_execution.py:7:from ai.intelligence.risk.risk_sizing_engine import RiskSizingEngine
+src\ai\intelligence\tests\test_risk_execution.py:8:from ai.intelligence.risk.execution_safety_gate import ExecutionSafetyGate
+src\ai\intelligence\tests\test_risk_execution.py:35:    # ---- Mock intel (from Step-1 output)
+src\ai\intelligence\tests\test_risk_sizing.py:15:from ai.intelligence.risk.risk_sizing_engine import create_risk_sizing_engine
+src\ai\intelligence\tests\test_risk_sizing.py:16:from ai.intelligence.risk.execution_safety_gate import create_execution_safety_gate
+src\ai\intelligence\tests\test_strategy_router.py:2:from ai.strategies.strategy_router import StrategyRouter
+src\ai\intelligence\tests\test_strategy_router.py:3:from typing import Dict
+src\ai\intelligence\tests\test_strike_selection_agent.py:1:from ai.intelligence.agents.strike_selection_agent import StrikeSelectionAgent
+src\ai\intelligence\tests\test_structure_decision_engine.py:1:from ai.intelligence.agents.structure_decision_engine import StructureDecisionEngine
+src\ai\intelligence\tests\test_technical_agent.py:1:from ai.intelligence.agents.technical_agent import TechnicalAgent
+src\ai\intelligence\tests\test_wiring.py:15:from datetime import datetime, time
+src\ai\intelligence\tests\test_wiring.py:18:from ai.fusion_engine.fusion_context_manager import FusionContextManager
+src\ai\intelligence\tests\test_wiring.py:19:from ai.intelligence.options_money_brain import OptionsMoneyBrain, OptionsBrainResult
+src\ai\intelligence\tests\test_wiring.py:20:from ai.intelligence.agents.structure_decision_engine import StructureDecisionEngine
+src\ai\intelligence\ui\trading_dashboard.py:1:from PyQt5.QtWidgets import *
+src\ai\intelligence\voice\voice_copilot.py:1:from typing import List, Dict, Any, Optional
+src\ai\intelligence\voice\voice_copilot.py:2:from ai.intelligence.voice.voice_listener import VoiceListener
+src\ai\intelligence\voice\voice_copilot.py:3:from ai.intelligence.voice.voice_command_router import VoiceCommandRouter
+src\ai\intelligence\voice\voice_copilot.py:4:from ai.intelligence.copilot.trader_copilot import TraderCopilot
+src\ai\lstm_models\adaptive_lstm.py:9:from datetime import datetime
+src\ai\lstm_models\anomaly_detector.py:6:from datetime import datetime
+src\ai\lstm_models\anomaly_detector.py:37:                'characteristics': 'Price jumps from previous close',
+src\ai\lstm_models\anomaly_detector.py:119:        from pandas_ta import bbands, rsi, adx
+src\ai\lstm_models\anomaly_detector.py:151:            breakout_probability -= 0.1  # Less likely to break from max pain
+src\ai\lstm_models\attention_lstm.py:5:from datetime import datetime
+src\ai\lstm_models\attention_lstm.py:18:from src import BaseLSTM
+src\ai\lstm_models\attention_lstm.py:19:from typing import Any, Dict, List, Optional, Tuple, Union
+src\ai\lstm_models\base_lstm.py:11:from typing import Optional
+src\ai\lstm_models\commodity_fno_lstm.py:4:from datetime import datetime
+src\ai\lstm_models\commodity_fno_lstm.py:22:from src\1 import BaseLSTM
+src\ai\lstm_models\commodity_lstm.py:13:from typing import Dict, Optional
+src\ai\lstm_models\commodity_lstm.py:15:from datetime import datetime
+src\ai\lstm_models\commodity_lstm.py:16:from enum import Enum
+src\ai\lstm_models\commodity_lstm.py:19:from src\1 import (
+src\ai\lstm_models\commodity_lstm.py:136:        # Extract month from features (assuming index 0 is month)
+src\ai\lstm_models\correlation_engine.py:6:from datetime import datetime
+src\ai\lstm_models\correlation_engine.py:70:                # Get prediction from asset-specific LSTM
+src\ai\lstm_models\data_preprocessor.py:14:from typing import Dict, List, Tuple, Optional, Union
+src\ai\lstm_models\data_preprocessor.py:15:from datetime import datetime, timedelta
+src\ai\lstm_models\data_preprocessor.py:17:from sklearn.preprocessing import StandardScaler, MinMaxScaler, RobustScaler
+src\ai\lstm_models\data_preprocessor.py:18:from sklearn.impute import SimpleImputer
+src\ai\lstm_models\data_preprocessor.py:554:        from sklearn.ensemble import RandomForestRegressor
+src\ai\lstm_models\equity_lstm.py:3:from datetime import datetime
+src\ai\lstm_models\equity_lstm.py:24:from typing import Dict, Any, Optional
+src\ai\lstm_models\equity_lstm.py:29:    from src\1 import BaseLSTM
+src\ai\lstm_models\equity_lstm.py:433:    print(f"✅ Loaded pretrained model from {model_path}")
+src\ai\lstm_models\feature_selector.py:14:from typing import Dict, List, Tuple, Optional, Any
+src\ai\lstm_models\feature_selector.py:15:from sklearn.feature_selection import (
+src\ai\lstm_models\feature_selector.py:17:    RFE, RFECV, SelectFromModel
+src\ai\lstm_models\feature_selector.py:19:from sklearn.ensemble import RandomForestRegressor, GradientBoostingRegressor
+src\ai\lstm_models\feature_selector.py:20:from sklearn.linear_model import Lasso, Ridge
+src\ai\lstm_models\feature_selector.py:23:from datetime import datetime
+src\ai\lstm_models\feature_selector.py:70:        # 2. Get feature importance from multiple methods
+src\ai\lstm_models\feature_selector.py:211:        """Combine importance scores from multiple methods."""
+src\ai\lstm_models\feature_selector.py:393:                # Try to find a feature from this category
+src\ai\lstm_models\feature_selector.py:409:        """Get list of all possible features (would be loaded from config)."""
+src\ai\lstm_models\feature_selector.py:410:        # This would typically load from a feature registry
+src\ai\lstm_models\feature_selector.py:554:                # Get top 20 features from each method
+src\ai\lstm_models\index_lstm.py:4:from datetime import datetime
+src\ai\lstm_models\index_lstm.py:14:from src\1 import BaseLSTM
+src\ai\lstm_models\index_lstm.py:16:from typing import Any, Dict, List, Optional, Tuple, Union
+src\ai\lstm_models\inference_engine.py:14:from typing import Dict, List, Optional, Union
+src\ai\lstm_models\inference_engine.py:16:from datetime import datetime
+src\ai\lstm_models\instrument_specific_lstm.py:13:from typing import Dict, List, Optional, Any
+src\ai\lstm_models\instrument_specific_lstm.py:15:from datetime import datetime, timedelta
+src\ai\lstm_models\instrument_specific_lstm.py:24:        from src\1 import EquityLSTM
+src\ai\lstm_models\instrument_specific_lstm.py:25:        from src\1 import CommodityLSTM
+src\ai\lstm_models\instrument_specific_lstm.py:26:        from src\1 import OptionsLSTM
+src\ai\lstm_models\instrument_specific_lstm.py:27:        from src\1 import IndexLSTM
+src\ai\lstm_models\instrument_specific_lstm.py:28:        from src\1 import MultiTimeframeLSTM
+src\ai\lstm_models\instrument_specific_lstm.py:51:        Get prediction from appropriate LSTM model for instrument
+src\ai\lstm_models\market_regime_detector.py:6:from datetime import datetime
+src\ai\lstm_models\market_regime_detector.py:74:        from pandas_ta import adx
+src\ai\lstm_models\model_utils.py:3:from datetime import datetime
+src\ai\lstm_models\model_utils.py:17:from typing import Dict, List, Tuple, Optional
+src\ai\lstm_models\model_utils.py:18:from sklearn.metrics import mean_squared_error, mean_absolute_error, r2_score
+src\ai\lstm_models\model_utils.py:20:from plotly.subplots import make_subplots
+src\ai\lstm_models\multi_timeframe_lstm.py:6:from datetime import datetime
+src\ai\lstm_models\multi_timeframe_lstm.py:69:        # Get predictions from each timeframe
+src\ai\lstm_models\online_learner.py:6:from datetime import datetime
+src\ai\lstm_models\online_learner.py:15:    Real-time learning from live trades.
+src\ai\lstm_models\online_learner.py:58:    def learn_from_mistakes(self):
+src\ai\lstm_models\online_learner.py:60:        Learn specifically from losing trades.
+src\ai\lstm_models\online_learner.py:67:        # Prepare batch from losing trades
+src\ai\lstm_models\online_learner.py:85:                    param.grad = param.grad * 2.0  # Double learning from mistakes
+src\ai\lstm_models\online_learner.py:120:                # Learn from these trades
+src\ai\lstm_models\online_learner.py:121:                self._learn_from_regime_trades(trades, regime)
+src\ai\lstm_models\options_lstm.py:13:from typing import Dict, Optional
+src\ai\lstm_models\options_lstm.py:15:from datetime import datetime
+src\ai\lstm_models\options_lstm.py:18:from src\1 import OptionsTimeIntelligence
+src\ai\lstm_models\options_time_intelligence.py:14:from datetime import datetime, timedelta, time
+src\ai\lstm_models\options_time_intelligence.py:15:from typing import Dict, List, Tuple, Optional, Any
+src\ai\lstm_models\options_time_intelligence.py:19:from dataclasses import dataclass
+src\ai\lstm_models\options_time_intelligence.py:20:from enum import Enum
+src\ai\lstm_models\options_time_intelligence.py:186:        # This would load from NSE/BSE API or file
+src\ai\lstm_models\options_time_intelligence.py:286:        # 2. Empirical theta from decay curve
+src\ai\lstm_models\options_time_intelligence.py:319:        """Interpolate theta decay from curve."""
+src\ai\lstm_models\performance_analyzer.py:14:from typing import Dict, List, Tuple, Optional, Any
+src\ai\lstm_models\performance_analyzer.py:17:from datetime import datetime
+src\ai\lstm_models\performance_analyzer.py:143:        from sklearn.metrics import (
+src\ai\lstm_models\performance_analyzer.py:285:        from scipy import stats
+src\ai\lstm_models\performance_analyzer.py:290:        from statsmodels.tsa.stattools import acf
+src\ai\lstm_models\performance_analyzer.py:325:        from sklearn.linear_model import LinearRegression
+src\ai\lstm_models\performance_analyzer.py:337:        from sklearn.inspection import permutation_importance
+src\ai\lstm_models\performance_analyzer.py:574:                    from scipy import stats
+src\ai\lstm_models\performance_analyzer.py:599:        """Generate insights from performance analysis."""
+src\ai\lstm_models\performance_analyzer.py:775:        from statsmodels.tsa.stattools import adfuller
+src\ai\lstm_models\performance_analyzer.py:853:            from sklearn.metrics import r2_score
+src\ai\lstm_models\performance_analyzer.py:864:        from scipy import stats
+src\ai\lstm_models\time_intelligence_integration.py:13:from datetime import datetime, timedelta
+src\ai\lstm_models\time_intelligence_integration.py:14:from typing import Dict, List, Optional, Union
+src\ai\lstm_models\time_intelligence_integration.py:18:from src\1 import (
+src\ai\lstm_models\time_intelligence_integration.py:24:from src\1 import OptionsTimeIntelligence, EnhancedOptionsLSTM
+src\ai\lstm_models\time_intelligence_integration.py:25:from src\1 import CommodityTimeIntelligence, CommoditySeasonalLSTM
+src\ai\lstm_models\time_intelligence_integration.py:26:from src\1 import (
+src\ai\lstm_models\time_intelligence_integration.py:157:        # Get current IV (from features or context)
+src\ai\lstm_models\time_intelligence_integration.py:231:        from src\1 import CommodityType
+src\ai\lstm_models\time_utils.py:12:from datetime import datetime, timedelta
+src\ai\lstm_models\time_utils.py:13:from typing import Dict, Optional
+src\ai\lstm_models\training_pipeline.py:13:from torch.utils.data import DataLoader, TensorDataset
+src\ai\lstm_models\training_pipeline.py:16:from typing import Dict, List, Tuple, Optional, Any
+src\ai\lstm_models\training_pipeline.py:18:from datetime import datetime
+src\ai\lstm_models\training_pipeline.py:75:        Prepare data loaders from numpy arrays.
+src\ai\lstm_models\training_pipeline.py:247:            print(f"Loaded best model from {save_path}")
+src\ai\lstm_models\transformer_lstm.py:4:from datetime import datetime
+src\ai\lstm_models\uncertainty_estimator.py:6:from datetime import datetime
+src\ai\lstm_models\uncertainty_estimator.py:76:        Calculate confidence score from uncertainty.
+src\ai\lstm_models\__init__.py:6:from datetime import datetime
+src\ai\master\master_ai_governor.py:1:from typing import Dict, Any, List
+src\ai\master\master_ai_governor.py:2:from datetime import datetime
+src\ai\master\master_ai_governor.py:8:from src.ai.governance.execution_governance_hub import (
+src\ai\master\master_ai_governor.py:16:from src.ai.intelligence.risk.regime_governor import (
+src\ai\master\master_ai_governor.py:20:from src.ai.intelligence.risk.event_risk_governor import (
+src\ai\master\master_ai_governor.py:24:from src.ai.intelligence.risk.correlation_engine import (
+src\ai\master\master_ai_governor.py:28:from src.ai.intelligence.risk.expiry_governor import (
+src\ai\master\master_ai_governor.py:32:from src.ai.intelligence.risk.capital_aggression_governor import (
+src\ai\master\master_ai_governor.py:40:from src.ai.governance.capital_engine import (
+src\ai\master\master_ai_governor.py:44:from src.ai.governance.margin_engine import (
+src\ai\master\master_ai_governor.py:48:from src.ai.governance.cost_model_engine import (
+src\ai\master\master_ai_governor.py:52:from src.ai.governance.execution_audit_layer import (
+src\ai\master\master_ai_governor.py:60:from src.ai.position.position_lifecycle_governor import (
+src\ai\master\master_ai_governor.py:68:from src.ai.app.core.runtime_bridge import (
+src\ai\memory\structured_memory_engine.py:1:from typing import Dict, Any, List
+src\ai\memory\structured_memory_engine.py:2:from datetime import datetime
+src\ai\memory\structured_memory_engine.py:11:    from src.ai.intelligence.money_memory.market_memory import (
+src\ai\memory\structured_memory_engine.py:23:    from src.ai.intelligence.money_memory.self_improvement_controller import (
+src\ai\memory\structured_memory_engine.py:35:    from src.ai.intelligence.money_memory.performance_tracker import (
+src\ai\memory\structured_memory_engine.py:47:    from src.ai.intelligence.money_memory.pattern_recognition_brain import (
+src\ai\memory\structured_memory_engine.py:59:    from src.ai.intelligence.money_memory.confidence_calibrator import (
+src\ai\memory\structured_memory_engine.py:71:    from src.ai.intelligence.money_memory.confidence_evolution_engine import (
+src\ai\memory\structured_memory_engine.py:83:from src.ai.master.master_ai_governor import (
+src\ai\memory\structured_memory_engine.py:91:from src.ai.app.core.runtime_bridge import (
+src\ai\memory\structured_memory_engine.py:314:                    self.pattern_brain.learn_from_trade(
+src\ai\paper\paper_trading_arena.py:1:from typing import Dict, Any, List
+src\ai\paper\paper_trading_arena.py:2:from datetime import datetime
+src\ai\paper\paper_trading_arena.py:10:from src.ai.research.strategy_research_lab import (
+src\ai\paper\paper_trading_arena.py:18:from src.ai.research.strategy_promotion_engine import (
+src\ai\paper\paper_trading_arena.py:26:from src.ai.memory.structured_memory_engine import (
+src\ai\paper\paper_trading_arena.py:34:from src.ai.master.master_ai_governor import (
+src\ai\paper\paper_trading_arena.py:42:from src.ai.governance.cost_model_engine import (
+src\ai\paper\paper_trading_arena.py:46:from src.ai.governance.margin_engine import (
+src\ai\paper\paper_trading_arena.py:54:from src.ai.app.core.runtime_bridge import (
+src\ai\position\position_lifecycle_governor.py:1:from datetime import datetime
+src\ai\position\position_lifecycle_governor.py:2:from copy import deepcopy
+src\ai\position\position_lifecycle_governor.py:9:from src.ai.app.core.event_bus import (
+src\ai\position\position_lifecycle_governor.py:17:from src.ai.app.core.runtime_bridge import (
+src\ai\position\position_lifecycle_governor.py:25:from src.ai.memory.structured_memory_engine import (
+src\ai\position\position_lifecycle_governor.py:33:from src.ai.intelligence.risk.portfolio_manager import (
+src\ai\quantum\market_scanner.py:16:from datetime import datetime, timedelta
+src\ai\quantum\market_scanner.py:18:from typing import Dict, List, Optional, Tuple
+src\ai\quantum\market_scanner.py:92:        # Simulate market data (in real app, fetch from API)
+src\ai\quantum\market_scanner.py:233:        # In real app, fetch from news/social media APIs
+src\ai\quantum\quantum_core.py:16:from typing import Dict, List, Tuple, Optional, Any
+src\ai\quantum\quantum_core.py:17:from scipy import linalg
+src\ai\quantum\quantum_core.py:18:from typing import Dict, List, Tuple, Optional
+src\ai\quantum\quantum_core.py:19:from dataclasses import dataclass
+src\ai\quantum\quantum_core.py:20:from datetime import datetime
+src\ai\quantum\quantum_core.py:73:    derives actionable trading signals from expectation values.
+src\ai\quantum\quantum_groq_integration.py:16:from dataclasses import dataclass
+src\ai\quantum\quantum_groq_integration.py:17:from datetime import datetime
+src\ai\quantum\quantum_groq_integration.py:18:from typing import Dict, Any, List, Optional
+src\ai\quantum\quantum_groq_integration.py:20:from src.ai.quantum.quantum_core import QuantumMarketSentiment, QuantumPortfolioOptimizer, QuantumRiskAnalyzer
+src\ai\quantum\quantum_pattern_recognizer.py:4:from typing import Dict
+src\ai\quantum\__init__.py:9:from src.ai.quantum.quantum_core import (
+src\ai\quantum\__init__.py:17:from src.ai.quantum.market_scanner import QuantumMarketScanner
+src\ai\quantum\__init__.py:18:from src.ai.quantum.quantum_groq_integration import QuantumGroqAnalyzer
+src\ai\research\live_execution_promotion_bridge.py:1:from typing import Dict, Any
+src\ai\research\live_execution_promotion_bridge.py:2:from datetime import datetime
+src\ai\research\live_execution_promotion_bridge.py:8:from src.ai.research.strategy_promotion_engine import (
+src\ai\research\live_execution_promotion_bridge.py:16:from src.ai.governance.execution_governance_hub import (
+src\ai\research\live_execution_promotion_bridge.py:24:from src.ai.master.master_ai_governor import (
+src\ai\research\live_execution_promotion_bridge.py:32:from src.ai.broker.broker_execution_connector import (
+src\ai\research\live_execution_promotion_bridge.py:40:from src.ai.memory.structured_memory_engine import (
+src\ai\research\live_execution_promotion_bridge.py:48:from src.ai.app.core.runtime_bridge import (
+src\ai\research\strategy_promotion_engine.py:1:from typing import Dict, Any
+src\ai\research\strategy_promotion_engine.py:2:from datetime import datetime
+src\ai\research\strategy_promotion_engine.py:8:from src.ai.research.strategy_research_lab import (
+src\ai\research\strategy_promotion_engine.py:16:from src.ai.master.master_ai_governor import (
+src\ai\research\strategy_promotion_engine.py:24:from src.ai.memory.structured_memory_engine import (
+src\ai\research\strategy_promotion_engine.py:32:from src.ai.governance.execution_governance_hub import (
+src\ai\research\strategy_promotion_engine.py:40:from src.ai.app.core.runtime_bridge import (
+src\ai\research\strategy_research_lab.py:1:from typing import Dict, Any, List
+src\ai\research\strategy_research_lab.py:2:from datetime import datetime
+src\ai\research\strategy_research_lab.py:9:from src.ai.memory.structured_memory_engine import (
+src\ai\research\strategy_research_lab.py:17:from src.ai.master.master_ai_governor import (
+src\ai\research\strategy_research_lab.py:25:from src.ai.cognition.groq_cognitive_layer import (
+src\ai\research\strategy_research_lab.py:33:from src.ai.app.core.runtime_bridge import (
+src\ai\trader\trader_ai_desk.py:1:from typing import Dict, Any, List
+src\ai\trader\trader_ai_desk.py:2:from datetime import datetime
+src\ai\trader\trader_ai_desk.py:8:from src.ai.cognition.groq_cognitive_layer import (
+src\ai\trader\trader_ai_desk.py:16:from src.ai.master.master_ai_governor import (
+src\ai\trader\trader_ai_desk.py:24:from src.ai.governance.execution_governance_hub import (
+src\ai\trader\trader_ai_desk.py:28:from src.ai.governance.capital_engine import (
+src\ai\trader\trader_ai_desk.py:32:from src.ai.governance.margin_engine import (
+src\ai\trader\trader_ai_desk.py:36:from src.ai.governance.cost_model_engine import (
+src\ai\trader\trader_ai_desk.py:40:from src.ai.governance.execution_audit_layer import (
+src\ai\trader\trader_ai_desk.py:48:from src.ai.position.position_lifecycle_governor import (
+src\ai\trader\trader_ai_desk.py:56:from src.ai.app.core.runtime_bridge import (
+src\ai\utils\market_calendar.py:1:from datetime import datetime
+src\ai\utils\market_hours_checker.py:6:from datetime import datetime, time, timedelta
+src\ai\utils\market_hours_checker.py:7:from typing import Dict, List, Tuple
+src\ai\utils\market_hours_checker.py:70:        # In real system, load from API/DB
+src\ai\zen\zen_decision_engine.py:15:from datetime import datetime
+src\ai\zen\__init__.py:6:from datetime import datetime
+src\data\option_chain_cache.py:32:        # Fetch from API and cache
+src\data_sources\base_fetcher.py:15:from datetime import datetime
+src\data_sources\base_fetcher.py:16:from typing import Dict
+src\data_sources\interfaces.py:13:from abc import ABC, abstractmethod
+src\data_sources\interfaces.py:14:from typing import Dict, List, Optional, Any
+src\data_sources\interfaces.py:15:from datetime import datetime
+src\data_sources\interfaces.py:22:        """Fetch data from source"""
+src\data_sources\manager.py:6:from datetime import datetime
+src\data_sources\manager.py:14:from src\1 import DataFetcherFactory
+src\data_sources\manager.py:15:from src\1 import IDataFetcher
+src\data_sources\manager.py:16:from typing import Dict, List, Any
+src\data_sources\manager.py:25:    def fetch_from_source(self, source: str, identifier: str = None) -> Dict:
+src\data_sources\manager.py:26:        """Fetch data from specific source"""
+src\data_sources\manager.py:32:    def fetch_from_all_sources(self, identifier: str = None) -> Dict[str, Dict]:
+src\data_sources\manager.py:33:        """Fetch data from all sources concurrently"""
+src\data_sources\nse_fetcher.py:6:- Fetch market news from FREE sources
+src\data_sources\nse_fetcher.py:10:- NOT for live trading data (live data comes from Kotak Neo)
+src\data_sources\nse_fetcher.py:17:from datetime import datetime, timedelta
+src\data_sources\nse_fetcher.py:18:from typing import Dict, Any, List, Optional
+src\data_sources\nse_fetcher.py:27:    Fetches market news from FREE sources for AWARENESS only.
+src\data_sources\nse_fetcher.py:28:    Live trading data comes from Kotak Neo adapter.
+src\data_sources\nse_fetcher.py:156:    # 📰 MAIN NEWS METHOD - AGGREGATES FROM ALL FREE SOURCES
+src\data_sources\nse_fetcher.py:161:        Fetch latest market news from FREE RSS feeds.
+src\data_sources\nse_fetcher.py:172:            # Fetch from all feeds concurrently
+src\data_sources\nse_fetcher.py:175:                # Fetch 5 items from each source
+src\data_sources\nse_fetcher.py:190:            logger.info(f"📰 Fetched {len(news_items)} market news items from FREE sources")
+src\data_sources\nse_fetcher.py:310:        Since RSS doesn't support search, we filter from all news.
+src\data_sources\__init__.py:1:"""Data Sources PackageClean version – no root-level imports allowed."""from src.data_sources.nse_fetcher import NSEFetcherfrom src.data_sources.base_fetcher import BSEFetcherclass BaseFetcher:    def fetch_ohlcv(self, symbol, timeframe):        raise NotImplementedError    def fetch_historical(self, symbol, days=30):        raise NotImplementedError__all__ = ["BaseFetcher", "NSEFetcher", "BSEFetcher"]src\future improvments\self_healing_system.py:57:            self.restore_from_backup()
+tools\system_audit_engine.py:5:from collections import defaultdict
+tools\system_audit_engine.py:6:from datetime import datetime
+tools\system_audit_engine.py:235:            elif isinstance(node, ast.ImportFrom):
+tools\wiring_audit.py:3:from pathlib import Path
+tools\wiring_audit.py:6:from collections import defaultdict
+tools\wiring_audit.py:75:            elif isinstance(node, ast.ImportFrom):

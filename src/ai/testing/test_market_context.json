@@ -1,0 +1,43 @@
+{
+  "symbol": "NIFTY",
+  "spot": 22850.0,
+  "ohlc": {
+    "open": 22400,
+    "high": 22950,
+    "low": 22350,
+    "close": 22850,
+    "change": 450,
+    "change_percent": 2.01
+  },
+  "expiry": "2026-05-29",
+  "days_to_expiry": 2,
+  "flow": 950000,
+  "momentum": 0.028,
+  "ai_context": {
+    "suggested_action": "BUY_CE",
+    "confidence": 0.97,
+    "edge_score": 0.94,
+    "probability_of_profit": 0.92,
+    "reasoning": ["Strong bullish trend", "High flow", "Low IV"]
+  },
+  "chain": [
+    {"strike": 22300, "type": "CE", "ltp": 650, "bid": 648, "ask": 652, "oi": 180000, "volume": 95000, "iv": 15.2},
+    {"strike": 22300, "type": "PE", "ltp": 25, "bid": 24, "ask": 26, "oi": 50000, "volume": 30000, "iv": 18.0},
+    {"strike": 22400, "type": "CE", "ltp": 570, "bid": 568, "ask": 572, "oi": 200000, "volume": 110000, "iv": 14.8},
+    {"strike": 22400, "type": "PE", "ltp": 35, "bid": 34, "ask": 36, "oi": 55000, "volume": 32000, "iv": 17.5},
+    {"strike": 22500, "type": "CE", "ltp": 490, "bid": 488, "ask": 492, "oi": 220000, "volume": 130000, "iv": 14.2},
+    {"strike": 22500, "type": "PE", "ltp": 48, "bid": 47, "ask": 49, "oi": 60000, "volume": 35000, "iv": 17.0},
+    {"strike": 22600, "type": "CE", "ltp": 410, "bid": 408, "ask": 412, "oi": 240000, "volume": 140000, "iv": 13.5},
+    {"strike": 22600, "type": "PE", "ltp": 65, "bid": 64, "ask": 66, "oi": 70000, "volume": 40000, "iv": 16.2},
+    {"strike": 22700, "type": "CE", "ltp": 330, "bid": 328, "ask": 332, "oi": 260000, "volume": 150000, "iv": 12.9},
+    {"strike": 22700, "type": "PE", "ltp": 90, "bid": 89, "ask": 91, "oi": 80000, "volume": 45000, "iv": 15.5},
+    {"strike": 22800, "type": "CE", "ltp": 250, "bid": 248, "ask": 252, "oi": 280000, "volume": 160000, "iv": 12.2},
+    {"strike": 22800, "type": "PE", "ltp": 125, "bid": 124, "ask": 126, "oi": 90000, "volume": 50000, "iv": 14.8},
+    {"strike": 22850, "type": "CE", "ltp": 167, "bid": 162, "ask": 166, "oi": 300000, "volume": 180000, "iv": 11.8},
+    {"strike": 22850, "type": "PE", "ltp": 155, "bid": 154, "ask": 156, "oi": 95000, "volume": 55000, "iv": 14.5},
+    {"strike": 22900, "type": "CE", "ltp": 90, "bid": 89, "ask": 91, "oi": 220000, "volume": 140000, "iv": 11.2},
+    {"strike": 22900, "type": "PE", "ltp": 210, "bid": 208, "ask": 212, "oi": 110000, "volume": 65000, "iv": 15.0},
+    {"strike": 23000, "type": "CE", "ltp": 35, "bid": 34, "ask": 36, "oi": 150000, "volume": 90000, "iv": 10.8},
+    {"strike": 23000, "type": "PE", "ltp": 310, "bid": 308, "ask": 312, "oi": 130000, "volume": 75000, "iv": 16.0}
+  ]
+}

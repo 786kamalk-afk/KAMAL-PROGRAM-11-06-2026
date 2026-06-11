@@ -1,0 +1,72 @@
+from datetime import datetime
+
+class PostMarketReviewEngine:
+    """
+    Reads TradeLedger + writes learning summaries.
+    No execution. No strategy mutation.
+    """
+
+    def __init__(self, ledger, memory_writer):
+        self.ledger = ledger
+        self.memory_writer = memory_writer
+
+    def summarize_day(self):
+        trades = self.ledger.trades
+        if not trades:
+            return {
+                "date": datetime.now().date().isoformat(),
+                "summary": "No trades taken. Discipline maintained.",
+                "lessons": ["No forced trades", "Capital preserved"]
+            }
+
+        wins = [t for t in trades if t["pnl"] > 0]
+        losses = [t for t in trades if t["pnl"] <= 0]
+
+        summary = {
+            "date": datetime.now().date().isoformat(),
+            "trades": len(trades),
+            "wins": len(wins),
+            "losses": len(losses),
+            "net_pnl": sum(t["pnl"] for t in trades),
+            "common_exit_reason": self._most_common(
+                [t["exit_reason"] for t in trades if t["exit_reason"]]
+            ),
+            "confidence_vs_outcome": self._confidence_correlation(trades),
+        }
+
+        lessons = self._derive_lessons(trades)
+        return {"summary": summary, "lessons": lessons}
+
+    def write_memory(self):
+        review = self.summarize_day()
+        self.memory_writer.write({
+            "type": "POST_MARKET_REVIEW",
+            "content": review
+        })
+        return review
+
+    # -------------------------
+    # HELPERS
+    # -------------------------
+    def _most_common(self, items):
+        return max(set(items), key=items.count) if items else None
+
+    def _confidence_correlation(self, trades):
+        if not trades:
+            return "N/A"
+        high_conf = [t for t in trades if t["confidence"]["edge"] >= 0.65]
+        if not high_conf:
+            return "Low confidence trades dominated"
+        win_rate = sum(1 for t in high_conf if t["pnl"] > 0) / len(high_conf)
+        return f"{round(win_rate*100,2)}% win rate on high-confidence trades"
+
+    def _derive_lessons(self, trades):
+        lessons = []
+        for t in trades:
+            if t["pnl"] < 0 and t["confidence"]["edge"] < 0.6:
+                lessons.append("Avoid marginal edge trades")
+            if t["exit_reason"] == "STOP_LOSS":
+                lessons.append("SL discipline maintained")
+            if t["pnl"] > 0 and t["confidence"]["edge"] >= 0.7:
+                lessons.append("High edge setups working")
+        return list(set(lessons))[:5]

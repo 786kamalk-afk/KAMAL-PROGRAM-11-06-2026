@@ -1,0 +1,10 @@
+Microsoft Windows [Version 10.0.19045.6456]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\LENOVO\Desktop\algo trader new>python -c "from src.ai.intelligence.money_memory.trade_memory_store import TradeMemoryStore; print(TradeMemoryStore().get_stats())"
+✅ MONEY MEMORY BRAIN PACKAGE LOADED
+🧠 AI SELF-LEARNING SYSTEM READY
+📁 TradeMemoryStore using database: C:\Users\LENOVO\Desktop\algo trader new\trade_memory.db
+{'total_trades': 1, 'wins': 1, 'losses': 0, 'win_rate': 100.0, 'unique_strategies': 1, 'segments_traded': 1, 'memory_size': '0.5KB', 'database_path': 'C:\\Users\\LENOVO\\Desktop\\algo trader new\\trade_memory.db'}
+
+C:\Users\LENOVO\Desktop\algo trader new>
